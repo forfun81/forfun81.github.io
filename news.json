@@ -39,43 +39,67 @@
   ],
   "movies": [
     {
+      "title": "Dang, Henry Cavill’s Photos Prove He Can Make A  Thanksgiving Meal Fit For A Texan",
+      "link": "https://www.cinemablend.com/movies/henry-cavill-photos-show-texas-inspired-thanksgiving-meal",
+      "desc": "This Brit can do Thanksgiving right!",
+      "img": "https://cdn.mos.cms.futurecdn.net/RbtGXye8TtkGn7hMXYbodW-1920-80.png"
+    },
+    {
+      "title": "Scarlett Johansson Opens Up About How Having Kids Has Affected Her As An Actor",
+      "link": "https://www.cinemablend.com/movies/scarlett-johansson-having-kids-affected-her-actor",
+      "desc": "I never would have guessed.",
+      "img": "https://cdn.mos.cms.futurecdn.net/3fcQfYNbjyHwfVcHVRyrWo-1920-80.jpg"
+    },
+    {
+      "title": "I’ve Been Waiting For Ocean’s 14 Updates, So I’m Glad Two More Franchise Vets Are Down To Return",
+      "link": "https://www.cinemablend.com/movies/oceans-14-updates-glad-two-franchise-vets-down-return-scott-caan-casey-affleck",
+      "desc": "The crew is re-assembling!",
+      "img": "https://cdn.mos.cms.futurecdn.net/ua7V7D7fsHfzT6Tpc28Jie-1920-80.png"
+    },
+    {
+      "title": "Designer Of Mckenna Grace's Amazing Hunger Games Wing Dress Confirms It's Gonna Be Pricey For Anyone Wanting To Cosplay",
+      "link": "https://www.cinemablend.com/movies/designer-mckenna-grace-hunger-games-wing-dress-reveals-high-cost",
+      "desc": "Looking like a Capitol darling sure is pricey.",
+      "img": "https://cdn.mos.cms.futurecdn.net/Qm2MycfpTeFbhRRunzR2L9-1920-80.jpg"
+    },
+    {
+      "title": "People Keep Comparing Hexed’s Beef To The Cheshire Cat, But He Reminds Me Of A Back To The Future Character",
+      "link": "https://www.cinemablend.com/movies/people-comparing-hexed-beef-cheshire-cat-reminds-me-back-to-the-future-character",
+      "desc": "Great Scott, I did not see that coming!",
+      "img": "https://cdn.mos.cms.futurecdn.net/7VZ3ShfG4kLHMKyYbWUsvJ-1920-80.jpg"
+    },
+    {
       "title": "What’s It Really Like Directing A James Bond Movie? Denis Villeneuve’s Take Is Stressing Me Out",
       "link": "https://www.cinemablend.com/movies/denis-villeneuve-shares-stressful-take-directing-james-bond-movie",
       "desc": "This is leaving me as shaken as a martini.",
       "img": "https://cdn.mos.cms.futurecdn.net/BbRLpz6XjUay6HvqtCdsca-1920-80.jpg"
-    },
-    {
-      "title": "Ever Wondered Why Robert Pattinson Isn't Batman Bulky? His Take Is Not What I Expected",
-      "link": "https://www.cinemablend.com/movies/why-robert-pattinson-isnt-batman-bulky-his-take-not-what-i-expected",
-      "desc": "If you can believe it, Robert Pattinson put a ridiculous amount of work into getting Batman-ready.",
-      "img": "https://cdn.mos.cms.futurecdn.net/eLmqm32HrfTjGDdwDjw4mP-1920-80.jpg"
-    },
-    {
-      "title": "I Just Realized Hollywood Has Spent Hundreds Of Millions Trying To Get Matt Damon Home In Movies",
-      "link": "https://www.cinemablend.com/movies/i-just-realized-hollywood-has-spent-hundreds-of-millions-trying-to-get-matt-damon-home-in-movies",
-      "desc": "Forget frequent-flyer miles. Somebody needs to buy this man a lifetime travel pass.",
-      "img": "https://cdn.mos.cms.futurecdn.net/3nAFwaWuRBGQakLCBnoQHN-1920-80.jpg"
-    },
-    {
-      "title": "Much Has Already Been Said About Taxi Driver...I'm Here To Say Why It Still Matters In 2026",
-      "link": "https://www.cinemablend.com/movies/much-has-already-been-said-about-taxi-driver-here-say-some-more-robert-deniro-martin-scorsese",
-      "desc": "\"Here is a man who would not take it anymore.\"",
-      "img": "https://cdn.mos.cms.futurecdn.net/nThXAb79SFPfQG5GUWoknB-1920-80.jpg"
-    },
-    {
-      "title": "Olaf 'Dying' In The Middle Of A Theme Park Group Performance Is Bringing Me Even More Joy",
-      "link": "https://www.cinemablend.com/theme-parks/olaf-dying-middle-theme-park-group-performance-bringing-me-even-more-joy-disneyland-paris",
-      "desc": "Another day, another Olaf robot malfunction.",
-      "img": "https://cdn.mos.cms.futurecdn.net/N73Z2Zz2hvZozCTfTYWnt-1920-80.jpg"
-    },
-    {
-      "title": "People Give Milo Manheim Flak For Not Admitting To Tangled Casting Sooner, But Wait A Hot Minute!",
-      "link": "https://www.cinemablend.com/movies/people-milo-manheim-flak-not-admitting-tangled-flynn-casting-sooner-but-wait",
-      "desc": "Don't get the frying pans out over this.",
-      "img": "https://cdn.mos.cms.futurecdn.net/cJt9dSNRXjZnNuC8jYwuCR-1920-80.jpg"
     }
   ],
   "tech": [
+    {
+      "title": "This $419.99 Acer Swift Air 14 undercuts the $700 MacBook Neo",
+      "link": "https://www.tomshardware.com/pc-components/this-usd419-99-acer-swift-air-14-undercuts-the-usd700-macbook-neo-for-40-percent-off-you-get-a-120-hz-ips-display-aluminum-shell-and-21-hour-battery",
+      "desc": "Get 40% off a thin-and-light Acer Swift Air 14 with a 2K display and aluminum shell at $419.99",
+      "img": "https://cdn.mos.cms.futurecdn.net/NneacFcoovX5PXpzCJr9wA-1920-80.png"
+    },
+    {
+      "title": "This 2TB MSI Spatium SSD is only 7 cents per GB in terrific Cyber Monday deal",
+      "link": "https://www.tomshardware.com/pc-components/this-2tb-msi-spatium-m560-is-only-7-cents-per-gb-in-cyber-monday-deal-the-budget-friendly-pcie-5-0-nvme-ssd-deal-youve-been-waiting-for",
+      "desc": "The 2TB MSI Spatium M560 NVMe SSD at $279.99 might just be the best value in PCIe 5.0 storage right ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/y753sgp7FBsSvmZ4HJKvSB-1920-80.jpg"
+    },
+    {
+      "title": "Memory shortage could ease years earlier than RAM makers claim — TrendForce says RAM pricing will stabilize in 2027 and drop in 2028",
+      "link": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
+      "desc": "The Taiwan-based market research firm is bringing good news for gamers, enthusiasts, and PC builders...",
+      "img": "https://cdn.mos.cms.futurecdn.net/FSpmYWVM4titL3D7pdfTkj-1920-80.jpg"
+    },
+    {
+      "title": "Get a 34-inch 180Hz Samsung ultrawide gaming monitor at an all-time low $179 for Cyber Monday — Odyssey G5 hits a historic low",
+      "link": "https://www.tomshardware.com/monitors/gaming-monitors/get-a-34-inch-180hz-samsung-ultrawide-gaming-monitor-at-an-all-time-low-usd179-for-cyber-monday-odyssey-g5-hits-a-historic-low",
+      "desc": "Ditch that old, boring monitor for a big-screen experience and add Samsung's Odyssey G55H to your se...",
+      "img": "https://cdn.mos.cms.futurecdn.net/24VqucPx3SErdGa3onJJUh-1920-80.jpg"
+    },
     {
       "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
@@ -87,30 +111,6 @@
       "link": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
       "desc": "The Protector, a wearable ESP32-S3-powered pin packed with an LED matrix, is designed to be a 'water...",
       "img": "https://cdn.mos.cms.futurecdn.net/rLAwqmWTGm64TiTcuyy2rW-1920-80.jpg"
-    },
-    {
-      "title": "We built the best all-around DIY PC we could from Cyber Monday deals, and it's pretty sweet",
-      "link": "https://www.tomshardware.com/pc-components/we-built-the-best-all-around-diy-pc-we-could-from-cyber-monday-deals-and-its-pretty-sweet-get-core-ultra-7-270k-plus-cpu-power-and-rx-9070-xt-gaming-prowess-for-less-than-usd2500-this-black-friday-weekend",
-      "desc": "PC parts are more expensive than ever, but we dug through the best Cyber Monday deals around to buil...",
-      "img": "https://cdn.mos.cms.futurecdn.net/nGhkLfsxxcLiYTAXHTapZ5-1920-80.jpg"
-    },
-    {
-      "title": "Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
-      "desc": "Caveman employs mining rig for local AI, finds a PCIe x1 slot is more than enough — link only 10% bu...",
-      "img": "https://cdn.mos.cms.futurecdn.net/kqVBuGYgUcKMkyHTYZKSNC-1920-80.jpg"
-    },
-    {
-      "title": "Save $400 on this RTX 5070 Ti gaming laptop",
-      "link": "https://www.tomshardware.com/pc-components/save-usd400-on-this-rtx-5070-ti-gaming-laptop-msi-vector-16-hx-ai-with-intel-core-ultra-7-and-16gb-ddr5-ram-drops-to-usd1-599",
-      "desc": "You'll get 20% off on this RTX 5070 Ti gaming laptop from Newegg if you act quickly.",
-      "img": "https://cdn.mos.cms.futurecdn.net/yRfAmVtqMYsM8fMzuAh7yT-1920-80.jpg"
-    },
-    {
-      "title": "FCC approves Elon Musk’s 1-million-satellite 'Starmind' orbital data center plan",
-      "link": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
-      "desc": "The approval requires SpaceX to launch its first satellite by 2033 and complete the constellation by...",
-      "img": "https://cdn.mos.cms.futurecdn.net/SixcqdypU9u8pydsTqaoJc-1920-80.jpg"
     }
   ],
   "crypto": [
@@ -153,40 +153,40 @@
   ],
   "various": [
     {
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "desc": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentin...",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
+      "title": "Watch What Happens at LAX When There’s an Earthquake Too Big for a Plane to Land",
+      "link": "https://gizmodo.com/watch-what-happens-at-lax-when-theres-an-earthquake-too-big-for-a-plane-to-land-2000846418",
+      "desc": "Think about this video every time your plane lands in California.",
+      "img": "https://gizmodo.com/app/uploads/2021/03/d56gtzgkvm2irjmtbhzk-1024x576.jpg"
     },
     {
-      "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
-      "link": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
-      "desc": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show B...",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf95/live/94958660-ea70-11f1-99b6-a35a62fa4264.jpg"
+      "title": "We Might Get a ‘Hancock 2’ for Some Reason",
+      "link": "https://gizmodo.com/we-might-get-a-hancock-2-for-some-reason-2000846411",
+      "desc": "Will Smith has many sequels he'd like to make, and now you can add another 'Hancock' movie to that g...",
+      "img": "https://gizmodo.com/app/uploads/2026/11/hancock-hed-1280x854.jpg"
     },
     {
-      "title": "Woman, 21, dies in Staffordshire crash following police pursuit",
-      "link": "https://www.bbc.co.uk/news/articles/ckwy9rde8gyqo?at_medium=RSS&at_campaign=rss",
-      "desc": "Two forces are being investigated after Friday's late night crash on Rugeley Road in Hednesford.",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba67/live/c22de780-eb2d-11f1-8c00-ff7035d56586.jpg"
+      "title": "Anthropic’s ‘Overcaution’ Seems to Be Many Users’ ‘Sabotage’",
+      "link": "https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414",
+      "desc": "Listen, all y'all.",
+      "img": "https://gizmodo.com/app/uploads/2026/03/dario-amodei-legal-brief-1-1280x865.jpg"
     },
     {
-      "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
-      "link": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
-      "desc": "The first minister urged people to attend medical appointments after a leaked report highlighted avo...",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f59/live/5bfce680-eb39-11f1-b514-bbaea63b50f5.jpg"
+      "title": "Is ‘Avengers: Doomsday’ Afraid of Itself?",
+      "link": "https://gizmodo.com/is-avengers-doomsday-afraid-of-itself-2000846260",
+      "desc": "If you want more from 'Avengers: Doomsday' than team-ups and Doom, it's there, even if Marvel doesn'...",
+      "img": "https://gizmodo.com/app/uploads/2026/11/avengers-doomsday-cyke-hed-1280x853.jpg"
     },
     {
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "desc": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by t...",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg"
+      "title": "Denis Villeneuve Wishes ‘Dune: Part Three’ Had Its Own Weekend",
+      "link": "https://gizmodo.com/denis-villeneuve-wishes-dune-part-three-had-its-own-weekend-2000846318",
+      "desc": "The fans want their 'Dunesday,' but Villeneuve would've just settled for 'Dune: Part Three' having a...",
+      "img": "https://gizmodo.com/app/uploads/2026/03/Dune-Part-Three-Chalamet-1280x853.jpg"
     },
     {
-      "title": "'I don't know what I'd do without it': Is this the end for Poundland?",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
-      "desc": "With baskets loaded full of bargains, shoppers at the much-loved chain tell the BBC the high street ...",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f327/live/896fe430-eb18-11f1-99b6-a35a62fa4264.jpg"
+      "title": "Just Bought a Mac This Black Friday? This Security Bundle Is 50% Off Until Cyber Monday",
+      "link": "https://gizmodo.com/just-bought-a-mac-this-black-friday-this-security-bundle-is-50-off-until-cyber-monday-2000845368",
+      "desc": "New Macs get downloaded into trouble faster than most owners expect.",
+      "img": "https://gizmodo.com/app/uploads/2026/11/macbook-security-1280x853.jpg"
     }
   ]
 }
