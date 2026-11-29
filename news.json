@@ -39,6 +39,18 @@
   ],
   "movies": [
     {
+      "title": "After Blade Runner 2099’s Visuals Were Praised, I Flashed Back To Ridley Scott’s Take On How He Landed On The Franchise’s Look",
+      "link": "https://www.cinemablend.com/streaming-news/blade-runner-2099-visuals-praised-flashed-back-ridley-scott-talks-developing-franchise-look",
+      "desc": "This franchise's aesthetic still blows me away.",
+      "img": "https://cdn.mos.cms.futurecdn.net/eFCgn5Eqc2ASPb8TdFKNnj-1920-80.jpg"
+    },
+    {
+      "title": "Hershey's Cast And Crew DID NOT Mess Around When It Came To The Chocolate",
+      "link": "https://www.cinemablend.com/movies/hershey-cast-director-did-not-mess-around-chocolate-finn-wittrock-alexandra-daddario-mark-waters",
+      "desc": "They took the chocolate seriously.",
+      "img": "https://cdn.mos.cms.futurecdn.net/LBS7k2ATcce9uS3xtjHBkN-1920-80.jpg"
+    },
+    {
       "title": "Dang, Henry Cavill’s Photos Prove He Can Make A  Thanksgiving Meal Fit For A Texan",
       "link": "https://www.cinemablend.com/movies/henry-cavill-photos-show-texas-inspired-thanksgiving-meal",
       "desc": "This Brit can do Thanksgiving right!",
@@ -61,18 +73,6 @@
       "link": "https://www.cinemablend.com/movies/designer-mckenna-grace-hunger-games-wing-dress-reveals-high-cost",
       "desc": "Looking like a Capitol darling sure is pricey.",
       "img": "https://cdn.mos.cms.futurecdn.net/Qm2MycfpTeFbhRRunzR2L9-1920-80.jpg"
-    },
-    {
-      "title": "People Keep Comparing Hexed’s Beef To The Cheshire Cat, But He Reminds Me Of A Back To The Future Character",
-      "link": "https://www.cinemablend.com/movies/people-comparing-hexed-beef-cheshire-cat-reminds-me-back-to-the-future-character",
-      "desc": "Great Scott, I did not see that coming!",
-      "img": "https://cdn.mos.cms.futurecdn.net/7VZ3ShfG4kLHMKyYbWUsvJ-1920-80.jpg"
-    },
-    {
-      "title": "What’s It Really Like Directing A James Bond Movie? Denis Villeneuve’s Take Is Stressing Me Out",
-      "link": "https://www.cinemablend.com/movies/denis-villeneuve-shares-stressful-take-directing-james-bond-movie",
-      "desc": "This is leaving me as shaken as a martini.",
-      "img": "https://cdn.mos.cms.futurecdn.net/BbRLpz6XjUay6HvqtCdsca-1920-80.jpg"
     }
   ],
   "tech": [
@@ -153,40 +153,40 @@
   ],
   "various": [
     {
-      "title": "Watch What Happens at LAX When There’s an Earthquake Too Big for a Plane to Land",
-      "link": "https://gizmodo.com/watch-what-happens-at-lax-when-theres-an-earthquake-too-big-for-a-plane-to-land-2000846418",
-      "desc": "Think about this video every time your plane lands in California.",
-      "img": "https://gizmodo.com/app/uploads/2021/03/d56gtzgkvm2irjmtbhzk-1024x576.jpg"
+      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+      "desc": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but cou...",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f133/live/a42ff670-eb4a-11f1-867f-2ba50c8646d5.jpg"
     },
     {
-      "title": "We Might Get a ‘Hancock 2’ for Some Reason",
-      "link": "https://gizmodo.com/we-might-get-a-hancock-2-for-some-reason-2000846411",
-      "desc": "Will Smith has many sequels he'd like to make, and now you can add another 'Hancock' movie to that g...",
-      "img": "https://gizmodo.com/app/uploads/2026/11/hancock-hed-1280x854.jpg"
+      "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+      "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "desc": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg"
     },
     {
-      "title": "Anthropic’s ‘Overcaution’ Seems to Be Many Users’ ‘Sabotage’",
-      "link": "https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414",
-      "desc": "Listen, all y'all.",
-      "img": "https://gizmodo.com/app/uploads/2026/03/dario-amodei-legal-brief-1-1280x865.jpg"
+      "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
+      "link": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+      "desc": "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of read...",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffe0/live/38201be0-eb77-11f1-8286-4ffb05aaf6ea.jpg"
     },
     {
-      "title": "Is ‘Avengers: Doomsday’ Afraid of Itself?",
-      "link": "https://gizmodo.com/is-avengers-doomsday-afraid-of-itself-2000846260",
-      "desc": "If you want more from 'Avengers: Doomsday' than team-ups and Doom, it's there, even if Marvel doesn'...",
-      "img": "https://gizmodo.com/app/uploads/2026/11/avengers-doomsday-cyke-hed-1280x853.jpg"
+      "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
+      "link": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
+      "desc": "The disgraced former newsreader denies his Observer interview is part of a campaign to rehab his ima...",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee7a/live/0b4bb910-eba1-11f1-b583-3144d5b440d1.jpg"
     },
     {
-      "title": "Denis Villeneuve Wishes ‘Dune: Part Three’ Had Its Own Weekend",
-      "link": "https://gizmodo.com/denis-villeneuve-wishes-dune-part-three-had-its-own-weekend-2000846318",
-      "desc": "The fans want their 'Dunesday,' but Villeneuve would've just settled for 'Dune: Part Three' having a...",
-      "img": "https://gizmodo.com/app/uploads/2026/03/Dune-Part-Three-Chalamet-1280x853.jpg"
+      "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+      "link": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+      "desc": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show B...",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf95/live/94958660-ea70-11f1-99b6-a35a62fa4264.jpg"
     },
     {
-      "title": "Just Bought a Mac This Black Friday? This Security Bundle Is 50% Off Until Cyber Monday",
-      "link": "https://gizmodo.com/just-bought-a-mac-this-black-friday-this-security-bundle-is-50-off-until-cyber-monday-2000845368",
-      "desc": "New Macs get downloaded into trouble faster than most owners expect.",
-      "img": "https://gizmodo.com/app/uploads/2026/11/macbook-security-1280x853.jpg"
+      "title": "Pupils to learn financial literacy and how to spot misinformation",
+      "link": "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o?at_medium=RSS&at_campaign=rss",
+      "desc": "The national curriculum overhaul will also see compulsory citizenship lessons for primary school pup...",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/230d/live/2166ce90-eb76-11f1-8090-899b04cabb99.jpg"
     }
   ]
 }
