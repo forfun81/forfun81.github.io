@@ -1,6 +1,12 @@
 {
   "games": [
     {
+      "title": "GTA 6 FOMO Is Sending PC Players Back To Red Dead Redemption 2",
+      "link": "https://www.gamespot.com/articles/gta-6-fomo-is-sending-pc-players-back-to-red-dead-redemption-2/",
+      "desc": "A GTA 6 PC port hasn't been officially announced yet, but for now, players on that platform are fill...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-Squidward.jpg?w=300"
+    },
+    {
       "title": "Hollow Knight: Silksong’s First Expansion Details Coming Friday, Here’s How To Watch",
       "link": "https://www.gamespot.com/articles/hollow-knight-silksongs-first-expansion-details-coming-friday-heres-how-to-watch/",
       "desc": "Hollow Knight: Silksong was such a highly anticipated sequel that it became a meme, so naturally, as...",
@@ -29,12 +35,6 @@
       "link": "https://www.gamespot.com/articles/gta-6-furry-rescue-mission-is-a-little-weird-but-the-rewards-are-worth-it/",
       "desc": "No matter what you do in GTA 6, it pales in comparison to being a Furry in that game. Anyone looking...",
       "img": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-Fox-2.jpg?w=300"
-    },
-    {
-      "title": "Mario, Pikachu, And Other Gaming Icon Balloons Won’t Be Flying This Thanksgiving",
-      "link": "https://www.gamespot.com/articles/mario-pikachu-and-other-gaming-icon-balloons-wont-be-flying-this-thanksgiving/",
-      "desc": "New York City is no stranger to bad weather, be it blazing-hot summers, snow-packed winters, or fier...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/11/GettyImages-2248749755.jpg?w=300"
     }
   ],
   "movies": [
@@ -77,48 +77,66 @@
   ],
   "tech": [
     {
-      "title": "Get a Corsair desktop PC loaded with an RTX 5090, a Ryzen 9 9800X3D, and 64 GB of RAM and a massive 4TB SSD for $2,100 off",
-      "link": "https://www.tomshardware.com/pc-components/get-a-corsair-desktop-pc-loaded-with-an-rtx-5090-a-ryzen-9-9800x3d-and-64-gb-of-ram-and-a-massive-4tb-ssd-for-usd2-100-off-fully-loaded-machine-around-the-graphics-card-is-exceedingly-discounted",
-      "desc": "Get a Corsair desktop PC loaded with an RTX 5090, a Ryzen 9 9800X3D, and 64 GB of RAM for $8,999.99 ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/6MTb8iAj23AEwDxRVd3LV7-1920-80.png"
+      "title": "Grab this CyberPowerPC 9800X3D gaming rig at a nearly pre-AI shortage price",
+      "link": "https://www.tomshardware.com/desktops/gaming-pcs/grab-this-cyberpowerpc-9800x3d-gaming-rig-at-a-nearly-pre-ai-shortage-price-radeon-rx-9070-gre-powered-gaming-pc-is-just-usd1599",
+      "desc": "With 32GB of fast DDR5, a 2TB SSD, and one of the fastest gaming CPUs on the planet, this machine is...",
+      "img": "https://cdn.mos.cms.futurecdn.net/UbAeVLRvqF88S3PukVyE5W-1920-80.jpg"
     },
     {
-      "title": "Get the legendary Logitech G502 Hero this Cyber Monday at 57% off",
-      "link": "https://www.tomshardware.com/pc-components/get-the-legendary-logitech-g502-hero-this-cyber-monday-at-57-percent-off-dont-miss-out-on-this-sleeper-deal-that-cuts-usd40-off-the-msrp-and-brings-the-price-down-to-just-usd29-99",
-      "desc": "This legendary gaming mouse is currently at a massive discount for a limited time.",
-      "img": "https://cdn.mos.cms.futurecdn.net/PwfFH44M54YJaoEPKwEHiD-1920-80.jpg"
+      "title": "Upgrade your home network for $6.99 with this 5-port network switch, the cheapest ever",
+      "link": "https://www.tomshardware.com/pc-components/upgrade-your-home-network-for-usd6-99-with-this-5-port-network-switch-the-cheapest-ever-gigabit-ethernet-unmanaged-switch-is-61-percent-off-ends-today",
+      "desc": "Wavlink's 5-Port Gigabit Ethernet Unmanaged Switch is only $6.99 on Amazon for Cyber Monday. That's ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/nTjvZZxVxzuVPpy2zNfxJD-1920-80.jpg"
     },
     {
-      "title": "Best Cyber Monday Nintendo Switch 2 microSD Express card deals 2026",
-      "link": "https://www.tomshardware.com/pc-components/microsd-cards/best-nintendo-switch-2-microsd-express-card-deals-2026-2tb-1tb-512gb",
-      "desc": "Grab one of these brand-new microSD Express cards for the Nintendo Switch 2 during thisCyber Monday ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/HHQkKTsDme9wisgxqMwaRK-1920-80.jpg"
+      "title": "Rapid 4TB Gen5 SSD plunges 27% in new weekend sale, now 16 cents per GB",
+      "link": "https://www.tomshardware.com/pc-components/ssds/rapid-4tb-gen5-ssd-plunges-27-percent-in-new-weekend-sale-now-16-cents-per-gb-sandisk-optimus-gx-pro-8100-just-usd689",
+      "desc": "SanDisk's Optimus GX Pro 8100 delivers excellent all-around performance and impressive power efficie...",
+      "img": "https://cdn.mos.cms.futurecdn.net/2tnwtpUN2UWmRBGK949DD3-1920-80.jpg"
     },
     {
-      "title": "Best Cyber Monday gaming GPU deals 2026",
-      "link": "https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-rtx-amd-intel",
-      "desc": "Save money on GeForce, Radeon, and Arc graphics cards. We're constantly updating this list with the ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/SY8t4tPMq7HcAt5A2MagzV-1920-80.jpg"
+      "title": "Maker designs a working 3D-printed pocket watch",
+      "link": "https://www.tomshardware.com/3d-printing/maker-designs-a-working-3d-printed-pocket-watch-packs-a-tunable-escapement-glow-in-the-dark-dial-and-clear-exhibition-windows",
+      "desc": "Nerdy3D designs and builds his first 3D-printed pocket watch the size of an apple.",
+      "img": "https://cdn.mos.cms.futurecdn.net/Qa6YqKFPx4aPkkL99CQLXa-1920-80.jpg"
     },
     {
-      "title": "Best Cyber Monday gaming chair deals 2026",
-      "link": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts",
-      "desc": "The best Cyber Monday deals on gaming chairs for every budget, style, and comfort level. Upgrade you...",
-      "img": "https://cdn.mos.cms.futurecdn.net/gvPS6gkdi8m8A585XWxC8m-1920-80.jpg"
+      "title": "Best Cyber Monday 2026 3D Printer deals live",
+      "link": "https://www.tomshardware.com/live/news/best-cyber-monday-2026-3d-printer-deals",
+      "desc": "The best Cyber Monday 3D printer deals still available.",
+      "img": "https://cdn.mos.cms.futurecdn.net/SX8xnVyrVuPJPvZuA2tvbS-1920-80.jpg"
     },
     {
-      "title": "Best Cyber Monday 2026 tech and PC hardware deals live",
-      "link": "https://www.tomshardware.com/live/news/cyber-monday-tech-deals-2026",
-      "desc": "The best Cyber Monday deals available on tech and PC gaming hardware.",
-      "img": "https://cdn.mos.cms.futurecdn.net/2sMswZ2Rj3fQikz3FdqbPj-1920-80.png"
+      "title": "Russian firm deploys brain-implanted pigeons as remote-controlled biodrones with cameras",
+      "link": "https://www.tomshardware.com/tech-industry/drones/russian-firm-deploys-brain-implanted-pigeons-as-remote-controlled-biodrones-with-cameras-pigeons-offer-hours-long-aerial-photography-services-without-drone-permits",
+      "desc": "The biodrone pigeon is controlled via electrical stimulation to its brain, while a camera strapped t...",
+      "img": "https://cdn.mos.cms.futurecdn.net/TNG7twUTTHHEVhS2cdQVpk-1920-80.png"
     }
   ],
   "crypto": [
     {
-      "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
-      "link": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Et...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8MKVK0RAQEKXNXHKKKQZK47/collage-2.jpg"
+      "title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
+      "link": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The former Binance Labs deployed a total of $905 million across 134 investments in 2025 and 2026, in...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P034YN3F5GPFSZVW08HSHK/hi-banks-and-blockchain-binance.jpg"
+    },
+    {
+      "title": "Worst November since 2018: Three things to know in Bitcoin this week",
+      "link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin was down 23% in November ahead of Monday’s close, with US jobs data and Jensen Huang’s congr...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NVGW5AHHBY82RRAGGK1WFC/sad-graphics-960x640.webp"
+    },
+    {
+      "title": "French Senate advances 2027 budget with higher proposed crypto fines",
+      "link": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The proposed penalties remain subject to the legislative process, with the Senate scheduled to vote ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M59SSVV6QT83TT37RVGQG9M0/hi-what-can-other-algorithmic-stablecoins-learn-for-tougher-limits-france.jpg"
+    },
+    {
+      "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
+      "link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billi...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NPC6CGC2BF2YTTC8FCG3Q3/hi-while-the-crypto-market-dropped-bitcoin.jpg"
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -127,36 +145,30 @@
       "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     },
     {
-      "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
-      "link": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "States and municipalities have been cracking down on crypto ATM operators in response to incidents o...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8KQ5K66T2B82JT01V6NF7SC/atm-cash.jpg"
-    },
-    {
-      "title": "AI agents can already move money — who is accountable when they get it wrong?",
-      "link": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "As AI agents take on more financial decisions, firms need safeguards to ensure humans remain account...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M86STMDET0X5JZYXJXFQJM9E/hi-trading-bots-vs-ai-agents-everything-you-need-to-know2.jpg"
-    },
-    {
-      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
-      "link": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M20CE9T36VRN8990HWRW8AJS/hi-ledger-is-in-deep-trouble-that-may-only-just-be-starting.jpg"
-    },
-    {
-      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-      "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Demand has ​increased with the growth of AI companies, spurring massive investment in data centers.",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8K4S4JASSB2XJ1DC8S8CKYD/elon-striped-bg.jpg"
+      "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
+      "link": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The Latin American crypto exchange said customer funds and wallets were unaffected.",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NBXR4WQ1HXN7G7321QEYZ5/hi-dexs-and-kyc-red.jpg"
     }
   ],
   "various": [
     {
-      "title": "Government to unveil 'once-in-a-generation' curriculum overhaul in England",
-      "link": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
-      "desc": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not ...",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b4e/live/76ec7f10-ec2d-11f1-a116-1d5ead48141a.jpg"
+      "title": "Watch: Spain's far right eyeing role in power for first time in 51 years",
+      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "desc": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they ...",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9d9/live/eca799e0-eca2-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "I saved my own grandchild from dying at scandal-hit maternity unit",
+      "link": "https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss",
+      "desc": "Eight current and former staff have also spoken out, with one warning women and babies are 'still at...",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08ad/live/d718f040-eca9-11f1-b49d-d3d9eece4b14.jpg"
+    },
+    {
+      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "desc": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
@@ -165,27 +177,15 @@
       "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ee4/live/23062040-ec32-11f1-8af5-9744093ca9e9.jpg"
     },
     {
-      "title": "DWP deploys extra staff with services still offline after cyber attack",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
-      "desc": "Claimants should call the government helpline if their payments are late or they are concerned about...",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "Man charged with 16-year-old girl's murder",
-      "link": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
-      "desc": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0e2/live/f21b3420-ebf5-11f1-a13d-afbe46c7013a.jpg"
-    },
-    {
-      "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
-      "link": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
-      "desc": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note...",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb63/live/a8ab8480-ebef-11f1-a13d-afbe46c7013a.jpg"
+      "title": "BBC Sound of 2027: Meet your new favourite artists",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wr39prelgo?at_medium=RSS&at_campaign=rss",
+      "desc": "The annual list tips the musicians who could become household names in the next 12 months.",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e50c/live/5c81e220-ea82-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
       "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
-      "desc": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsen...",
+      "desc": "Manchester City will make an official complaint about a number of key decisions in their draw at Ars...",
       "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a50/live/98d665a0-ec37-11f1-be29-e31c0c0834eb.jpg"
     }
   ]
