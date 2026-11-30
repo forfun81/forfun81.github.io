@@ -39,81 +39,87 @@
   ],
   "movies": [
     {
+      "title": "Test Audiences Had A Big Problem With The Last Hunger Games Prequel. Why?",
+      "link": "https://www.cinemablend.com/movies/test-audiences-big-problem-last-hunger-games-prequel-ballad-songbirds-snakes-francis-lawrence-tom-blyth",
+      "desc": "Francis Lawrence found this \"fascinating\".",
+      "img": "https://cdn.mos.cms.futurecdn.net/e3DSEiFcREVxTvtYZ5me74-1920-80.png"
+    },
+    {
+      "title": "I Wondered Why Florence Pugh Got Covered In Clay For Dune: Part Three. Denis Villeneuve Explained",
+      "link": "https://www.cinemablend.com/movies/wondered-why-florence-pugh-covered-clay-dune-part-three-denis-villeneuve-explained",
+      "desc": "What's Princess Irulan's skincare routine?",
+      "img": "https://cdn.mos.cms.futurecdn.net/rdhYsEuTKiGkPRvNEXDdmU-1920-80.png"
+    },
+    {
+      "title": "The Rock Invoked Billie Eilish To Announce He’s Making Another Disney Movie, And I Love Everything About This",
+      "link": "https://www.cinemablend.com/movies/the-rock-invoked-billie-eilish-announce-making-another-disney-movie-billie-eilish-medusa",
+      "desc": "I'd let her turn me to stone!",
+      "img": "https://cdn.mos.cms.futurecdn.net/d8QSMhtL2A395ZQmQbn49b-1920-80.png"
+    },
+    {
+      "title": "There’s Another Once Upon A Time In Hollywood Spinoff That Could Have Happened",
+      "link": "https://www.cinemablend.com/movies/once-upon-time-hollywood-spinoff-could-have-happened-cliff-booth-nicholas-hammond-interview",
+      "desc": "\"Quentin, he's got so many ideas.\"",
+      "img": "https://cdn.mos.cms.futurecdn.net/jsmm6gwTxX23a6waLv4iAX-1920-80.jpg"
+    },
+    {
+      "title": "There Are 2 Obvious Disney Easter Eggs In Hexed, But Did You Catch The Twilight Reference?",
+      "link": "https://www.cinemablend.com/movies/disney-easter-eggs-hexed-aladdin-little-mermaid-twilight-reference",
+      "desc": "I really wasn't expecting to see this.",
+      "img": "https://cdn.mos.cms.futurecdn.net/mVTGY7bVdP6TmuFXoPvyJm-1920-80.png"
+    },
+    {
       "title": "How James Marsden Feels About The OG X-Men Movies (Now That He’s Comics Accurate In Doomsday)",
       "link": "https://www.cinemablend.com/movies/james-marsden-feelings-og-x-men-movies-after-comics-accurate-cyclops-doomsday",
       "desc": "Cyclops finally has his classic look, but James Marsden has some thoughts about the OG X-Men.",
       "img": "https://cdn.mos.cms.futurecdn.net/e6TcAdpc2Tm7CFurezNYFH-1920-80.jpg"
-    },
-    {
-      "title": "Guarding Stars 100% Catfished Me With Its Premise, But I'm Not Mad About It",
-      "link": "https://www.cinemablend.com/streaming-news/guarding-stars-100-percent-catfished-me-with-its-premise-but-im-not-mad-about-it",
-      "desc": "It's a film with \"action,\" not an \"action film.\"",
-      "img": "https://cdn.mos.cms.futurecdn.net/tVJ4j5rj6f7rzw44wr3bWf-1920-80.jpg"
-    },
-    {
-      "title": "Hunger Games Fan Pointed Out Off-Putting Detail About Jennifer Lawrence’s Return I Can’t Unsee",
-      "link": "https://www.cinemablend.com/movies/hunger-games-fan-pointed-out-off-putting-hair-detail-jennifer-lawrence-return",
-      "desc": "I never would have thought of that.",
-      "img": "https://cdn.mos.cms.futurecdn.net/eryeckrDVuWq8hJsD5xuGL-1920-80.jpg"
-    },
-    {
-      "title": "It’s Another Big Yikes For An Original Animated Disney Movie At The Box Office",
-      "link": "https://www.cinemablend.com/movies/hexed-big-yikes-disney-animated",
-      "desc": "Not the ideal scenario for Disney.",
-      "img": "https://cdn.mos.cms.futurecdn.net/qNErdd8dxrsUz9EiKNdwn4-1920-80.png"
-    },
-    {
-      "title": "Alexandra Daddario’s New Movie Has A Brutal Critics Score, But Audiences REALLY Don’t Agree",
-      "link": "https://www.cinemablend.com/movies/alexandra-daddario-movie-hershey-brutal-critics-score-audiences-really-disagree",
-      "desc": "The audiences have it!",
-      "img": "https://cdn.mos.cms.futurecdn.net/55FS88A6KLpcKwEntpXiQd-1920-80.jpg"
-    },
-    {
-      "title": "Madden Is The Worst Movie Of 2026 And You Should Absolutely See It",
-      "link": "https://www.cinemablend.com/movies/madden-worst-movie-of-2026-you-should-absolutely-see-it-nicolas-cage-christian-bale",
-      "desc": "I can't recommend this enough to people.",
-      "img": "https://cdn.mos.cms.futurecdn.net/NaE79nY33HQseAorZXofKg-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "Deep sale on Dell’s XPS 13 drops the price even lower to just $499.99",
-      "link": "https://www.tomshardware.com/laptops/deep-sale-on-dells-xps-13-drops-the-price-even-lower-to-just-usd499-99-save-usd50-and-get-twice-as-much-storage-at-best-buy",
-      "desc": "The Dell XPS 13 has dropped even lower to just $499.99, and it now comes with twice the storage spac...",
-      "img": "https://cdn.mos.cms.futurecdn.net/iPNxkSVGDcay89s4EHnfJ9-1920-80.jpg"
+      "title": "Get a Corsair desktop PC loaded with an RTX 5090, a Ryzen 9 9800X3D, and 64 GB of RAM and a massive 4TB SSD for $2,100 off",
+      "link": "https://www.tomshardware.com/pc-components/get-a-corsair-desktop-pc-loaded-with-an-rtx-5090-a-ryzen-9-9800x3d-and-64-gb-of-ram-and-a-massive-4tb-ssd-for-usd2-100-off-fully-loaded-machine-around-the-graphics-card-is-exceedingly-discounted",
+      "desc": "Get a Corsair desktop PC loaded with an RTX 5090, a Ryzen 9 9800X3D, and 64 GB of RAM for $8,999.99 ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/6MTb8iAj23AEwDxRVd3LV7-1920-80.png"
     },
     {
-      "title": "HP Omen 35L gaming desktop with RTX 5080 and 64GB of RAM is $3,000 off",
-      "link": "https://www.tomshardware.com/desktops/gaming-pcs/hp-omen-35l-gaming-desktop-with-rtx-5080-and-64gb-of-ram-is-usd3-000-off-deep-46-percent-discount-makes-this-285k-based-system-one-of-the-best-5080-prebuilt-deals-at-usd3-499-99",
-      "desc": "Snag HP's Omen 35L Gaming Desktop for $3,000 on Black Friday/Cyber Monday, now just $3,499. You get ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/QsaonHrwszdxnP8VScLsLM-1920-80.png"
+      "title": "Get the legendary Logitech G502 Hero this Cyber Monday at 57% off",
+      "link": "https://www.tomshardware.com/pc-components/get-the-legendary-logitech-g502-hero-this-cyber-monday-at-57-percent-off-dont-miss-out-on-this-sleeper-deal-that-cuts-usd40-off-the-msrp-and-brings-the-price-down-to-just-usd29-99",
+      "desc": "This legendary gaming mouse is currently at a massive discount for a limited time.",
+      "img": "https://cdn.mos.cms.futurecdn.net/PwfFH44M54YJaoEPKwEHiD-1920-80.jpg"
     },
     {
-      "title": "Intel's flagship Core i9-14900K drops to all-time low price of $359.99",
-      "link": "https://www.tomshardware.com/pc-components/cpus/intels-flagship-core-i9-14900k-drops-to-all-time-low-price-of-usd359-99-deal-on-raptor-lake-refresh-cpu-beats-previous-best-by-usd40",
-      "desc": "The Intel Core i9-14900K is down to its lowest price ever for Cyber Monday at $359.99, beating its p...",
-      "img": "https://cdn.mos.cms.futurecdn.net/zLK9YZoRuPgnbfYdGVpQhA-1920-80.jpg"
+      "title": "Best Cyber Monday Nintendo Switch 2 microSD Express card deals 2026",
+      "link": "https://www.tomshardware.com/pc-components/microsd-cards/best-nintendo-switch-2-microsd-express-card-deals-2026-2tb-1tb-512gb",
+      "desc": "Grab one of these brand-new microSD Express cards for the Nintendo Switch 2 during thisCyber Monday ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/HHQkKTsDme9wisgxqMwaRK-1920-80.jpg"
     },
     {
-      "title": "Save $300 when you get the MSI Claw A8 for Cyber Monday",
-      "link": "https://www.tomshardware.com/pc-components/save-usd300-when-you-get-the-msi-claw-a8-for-cyber-monday-this-8-inch-ryzen-z2-handheld-is-currently-23-percent-off-putting-its-price-down-to-usd999",
-      "desc": "Newegg is putting the MSI Claw A8 on sale for Cyber Monday, slashing $300 off its $1,299 MSRP and gi...",
-      "img": "https://cdn.mos.cms.futurecdn.net/oLtixB94wpYqbX2Vwk8XTC-1920-80.png"
+      "title": "Best Cyber Monday gaming GPU deals 2026",
+      "link": "https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-rtx-amd-intel",
+      "desc": "Save money on GeForce, Radeon, and Arc graphics cards. We're constantly updating this list with the ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/SY8t4tPMq7HcAt5A2MagzV-1920-80.jpg"
     },
     {
-      "title": "Snag a quality prebuilt gaming PC with an RTX 5070, 32GB of RAM, and Ryzen 9 9700F for 24% off",
-      "link": "https://www.tomshardware.com/pc-components/snag-a-quality-prebuilt-gaming-pc-with-an-rtx-5070-32gb-of-ram-and-ryzen-9-9700f-for-24-percent-off-build-would-set-you-back-usd550-more-if-you-did-it-yourself",
-      "desc": "Nab a quality prebuilt desktop with a Ryzen 9 9700F, an RTX 5070, and 32 GB of RAM for only $1,749 —...",
-      "img": "https://cdn.mos.cms.futurecdn.net/8h8CRYWYRMtLKa3CKoB26m-1920-80.jpg"
+      "title": "Best Cyber Monday gaming chair deals 2026",
+      "link": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts",
+      "desc": "The best Cyber Monday deals on gaming chairs for every budget, style, and comfort level. Upgrade you...",
+      "img": "https://cdn.mos.cms.futurecdn.net/gvPS6gkdi8m8A585XWxC8m-1920-80.jpg"
     },
     {
-      "title": "Get $70 off Keychron's wood-bezelled K2 HE wireless magnetic keyboard",
-      "link": "https://www.tomshardware.com/peripherals/mechanical-keyboards/get-usd70-off-keychrons-wood-bezelled-k2-he-wireless-magnetic-keyboard-wallmarts-usd109-deal-bundles-a-matching-lightweight-m3-bluetooth-mouse",
-      "desc": "Keychron's stylish wood-accented K2 HE wireless magnetic keyboard is on offer in a great Black Frida...",
-      "img": "https://cdn.mos.cms.futurecdn.net/RP92QCnwNGdhdVjZxCne9d-1920-80.jpg"
+      "title": "Best Cyber Monday 2026 tech and PC hardware deals live",
+      "link": "https://www.tomshardware.com/live/news/cyber-monday-tech-deals-2026",
+      "desc": "The best Cyber Monday deals available on tech and PC gaming hardware.",
+      "img": "https://cdn.mos.cms.futurecdn.net/2sMswZ2Rj3fQikz3FdqbPj-1920-80.png"
     }
   ],
   "crypto": [
+    {
+      "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Et...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8MKVK0RAQEKXNXHKKKQZK47/collage-2.jpg"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -143,26 +149,26 @@
       "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Demand has ​increased with the growth of AI companies, spurring massive investment in data centers.",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8K4S4JASSB2XJ1DC8S8CKYD/elon-striped-bg.jpg"
-    },
-    {
-      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-      "link": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Sun also urged exchanges to issue warnings, restrict deposits and require disclosure of where funds ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8H5C1A6GBRN04YFGTX7SKRM/justin-sun-vs-trump.jpg"
     }
   ],
   "various": [
     {
-      "title": "DWP deploys extra staff with services still offline after cyber attack",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
-      "desc": "Claimants should call the government helpline if their payments are late or they are concerned about...",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg"
+      "title": "Government to unveil 'once-in-a-generation' curriculum overhaul in England",
+      "link": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+      "desc": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not ...",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b4e/live/76ec7f10-ec2d-11f1-a116-1d5ead48141a.jpg"
     },
     {
       "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
       "link": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
       "desc": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disg...",
       "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ee4/live/23062040-ec32-11f1-8af5-9744093ca9e9.jpg"
+    },
+    {
+      "title": "DWP deploys extra staff with services still offline after cyber attack",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+      "desc": "Claimants should call the government helpline if their payments are late or they are concerned about...",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "title": "Man charged with 16-year-old girl's murder",
@@ -177,16 +183,10 @@
       "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb63/live/a8ab8480-ebef-11f1-a13d-afbe46c7013a.jpg"
     },
     {
-      "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
-      "link": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
-      "desc": "The revamp means teenagers can choose creative or technical options and drop some humanities subject...",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5225/live/e1674410-ebe7-11f1-8b3e-2f7fe53d3e04.png"
-    },
-    {
-      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-      "desc": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migr...",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg"
+      "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+      "desc": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsen...",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a50/live/98d665a0-ec37-11f1-be29-e31c0c0834eb.jpg"
     }
   ]
 }
