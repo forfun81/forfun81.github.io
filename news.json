@@ -1,6 +1,30 @@
 {
   "games": [
     {
+      "title": "Marvel’s Wolverine’s New Permadeath Mode Is A Particularly Cruel Joke",
+      "link": "https://www.gamespot.com/articles/marvel-wolverine-new-permadeath-mode-is-a-particularly-cruel-joke/",
+      "desc": "A new update is out for Marvel's Wolverine, and it brings sizable changes to Insomniac's take on the...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/06/Wolverine_2b5e53.jpg?w=300"
+    },
+    {
+      "title": "GTA 6’s Music Will Take Center Stage At The Game Awards",
+      "link": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/",
+      "desc": "The year's biggest game, Grand Theft Auto 6, is officially headed to The Game Awards. A special live...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=300"
+    },
+    {
+      "title": "More Than 9,000 New Steam Releases Couldn’t Find 10 Concurrent Players Last Month",
+      "link": "https://www.gamespot.com/articles/more-than-9000-new-steam-releases-couldnt-find-10-players-last-month/",
+      "desc": "More games than ever are being released on Steam, and barely anyone is playing them. According to a ...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Steam.jpg?w=300"
+    },
+    {
+      "title": "Sony Selling Preorders For Refurbished PS5 Consoles Is Proof We Live In Hell",
+      "link": "https://www.gamespot.com/articles/sony-selling-preorders-for-refurbished-ps5-consoles-is-proof-we-live-in-hell/",
+      "desc": "If you're looking for a PlayStation 5 this holiday season, your best bet might be to preorder a refu...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/08/4540889-9441912227-ps5-p.webp?w=300"
+    },
+    {
       "title": "With Steam Skipping February’s Next Fest, Here Are The Many Alternatives Popping Up",
       "link": "https://www.gamespot.com/articles/with-steam-skipping-februarys-next-fest-here-are-the-many-alternatives-popping-up/",
       "desc": "Indie game developers have been reeling from the cancellation of Valve's February 2027 Steam Next Fe...",
@@ -11,182 +35,158 @@
       "link": "https://www.gamespot.com/articles/mouse-p-i-for-hire-invincible-trio-dlc/",
       "desc": "In an un-brie-lievable update, Fumi Games and Playside Studios are releasing DLC for Mouse: P.I. For...",
       "img": "https://www.gamespot.com/wp-content/uploads/2026/12/MOUSE-P.I.-For-Hire-The-Invincible-Trio-Key-Art-16x9-v1.png?w=300"
-    },
-    {
-      "title": "GTA 6’s Motorcycles Have One Terrifyingly Realistic Feature That Riders Will Recognize",
-      "link": "https://www.gamespot.com/articles/gta-6-motorcycles-have-one-terrifyingly-realistic-feature-that-riders-will-recognize/",
-      "desc": "We've been in awe of the small details in GTA 6 for weeks now, but if you ride a motorcycle, you're ...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-4.jpg?w=300"
-    },
-    {
-      "title": "Activision Reveals Who’s Making The Next Halo Game",
-      "link": "https://www.gamespot.com/articles/activision-reveals-whos-making-the-next-halo-game/",
-      "desc": "Methodical Games, a studio featuring veterans of franchises like Titanfall, Gears of War, and Destin...",
-      "img": "https://www.gamespot.com/wp-content/uploads/original/1601/16018044/4656832-halo-infinite'.jpg?w=300"
-    },
-    {
-      "title": "Get This Week’s Epic Games Store Freebie Right Meow For Some Bookshop Fun",
-      "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
-      "desc": "The Epic Games Store continues to give away a free game each week, and this week's offering is anoth...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/06/Strange-Antiquities.jpg?w=300"
-    },
-    {
-      "title": "Marvel’s Iron Man Takes Flight In First Trailer",
-      "link": "https://www.gamespot.com/articles/marvel-iron-man-trailer/",
-      "desc": ":\n\n\n\nAfter being in development for several years, EA's Iron Man game has officially been revealed w...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Marvel-Iron-Man.jpg?w=300"
     }
   ],
   "movies": [
+    {
+      "title": "Karen Gillan Kicked Off Jumanji’s Press Tour In Shorts (Of Course), But Her Killer Shoes Caught My Eye",
+      "link": "https://www.cinemablend.com/movies/karen-gillan-kicked-off-jumanji-open-world-press-tour-shorts-of-killer-shoes-caught-eye",
+      "desc": "She's giving explorer chic.",
+      "img": "https://cdn.mos.cms.futurecdn.net/dmQsY9BwzmgsWpRwR3GLVm-1920-80.jpg"
+    },
+    {
+      "title": "Amanda Seyfried Opened Up About Talking To Elizabeth Holmes For The First Time",
+      "link": "https://www.cinemablend.com/movies/amanda-seyfried-talking-to-elizabeth-holmes-for-first-time-you-can-see-everything",
+      "desc": "That phone call was INSANE.",
+      "img": "https://cdn.mos.cms.futurecdn.net/cDJeZZerw8mH9VFhjAkc29-1920-80.jpg"
+    },
+    {
+      "title": "David Corenswet And His Wife Had Their Second Kid, And There’s A Surprising Superman Connection",
+      "link": "https://www.cinemablend.com/movies/david-corenswet-wife-second-kid-surprising-superman-connection",
+      "desc": "Talk about super kids.",
+      "img": "https://cdn.mos.cms.futurecdn.net/zFWTAk9A8MgSMGV6Z77XvF-1920-80.jpg"
+    },
+    {
+      "title": "There’s A Specific Order The Dune Cast Thinks You Should See Dunesday (And I Agree)",
+      "link": "https://www.cinemablend.com/movies/specific-order-dune-part-three-cast-thinks-see-dunesday-i-agree-avengers-doomsday-zendaya-jason-momoa-florence-pugh",
+      "desc": "Dune 3 and Avengers: Doomsday are coming out on the same day.",
+      "img": "https://cdn.mos.cms.futurecdn.net/GMV9rj8twVEZRprvJqknLY-1920-80.png"
+    },
+    {
+      "title": "I Don't Think You Can See Everything Would Have Worked Without Amanda Seyfried",
+      "link": "https://www.cinemablend.com/movies/i-dont-think-you-can-see-everything-would-have-worked-without-amanda-seyfried",
+      "desc": "Hear me out on this one.",
+      "img": "https://cdn.mos.cms.futurecdn.net/GjaELbu3YeSppb3PpdKKi8-1920-80.jpg"
+    },
     {
       "title": "I Rewatched Beauty And The Beast, And I Realized There Are 2 Characters Who Deserve Their Own Movies",
       "link": "https://www.cinemablend.com/movies/i-rewatched-beauty-and-the-beast-i-realized-2-characters-deserve-movie-chip-lumiere-fifi",
       "desc": "Someone get Disney animators on the phone!",
       "img": "https://cdn.mos.cms.futurecdn.net/qL9ka2GLmvsQciWddd8tP4-1920-80.png"
-    },
-    {
-      "title": "Jumanji’s A Family Movie, But The Rock’s NSFW Shot At Kevin Hart Was Not (It’s Funny Though)",
-      "link": "https://www.cinemablend.com/movies/jumanji-family-movie-the-rock-nsfw-shot-kevin-hart-not",
-      "desc": "Dwayne Johnson will never stop finding ways to tease Kevin Hart.",
-      "img": "https://cdn.mos.cms.futurecdn.net/rnxoXFeTwu4ox6mpfdtxgB-1920-80.jpg"
-    },
-    {
-      "title": "With The Failure Of Hexed, Studios Like Disney And DreamWorks Should Consider A New Plan",
-      "link": "https://www.cinemablend.com/movies/with-failure-hexed-studios-like-disney-dreamworks-should-consider-new-plan",
-      "desc": "Never in the streets cuz you never leave your home.",
-      "img": "https://cdn.mos.cms.futurecdn.net/qNErdd8dxrsUz9EiKNdwn4-1920-80.png"
-    },
-    {
-      "title": "One (Very Sweet) Relationship Rule Zendaya And Tom Holland Have Never Broken",
-      "link": "https://www.cinemablend.com/movies/sweet-relationship-rule-zendaya-tom-holland-never-broken-spider-man-brand-new-day-dune-3",
-      "desc": "This is why they're couple goals.",
-      "img": "https://cdn.mos.cms.futurecdn.net/e5S7QfaccWDVRt4z327Zym-1920-80.png"
-    },
-    {
-      "title": "I Don’t Think Denis Villeneuve Stuck The Landing With Dune 3, And A Ton Of Critics Agree",
-      "link": "https://www.cinemablend.com/movies/dont-think-denis-villeneuve-stuck-landing-dune-3-ton-critics-agree-timothee-chalamet-zendaya-robert-pattinson",
-      "desc": "\"...ultimately a disappointing end to the series\".",
-      "img": "https://cdn.mos.cms.futurecdn.net/rCFzM9X73hJxKeiBJuHhrU-1920-80.jpg"
-    },
-    {
-      "title": "Robert Pattinson’s Dune 3 Voice Is Inspired By A Robin Williams Character (And I Can’t Unhear It)",
-      "link": "https://www.cinemablend.com/movies/robert-pattinson-dune-3-voice-inspired-by-robin-williams-character-mrs-doubtfire",
-      "desc": "Well, my mind is blown.",
-      "img": "https://cdn.mos.cms.futurecdn.net/3GvPQ4euYisjAhY9GoC2rg-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks",
-      "link": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
-      "desc": "Democrat Gregory Meeks questions how the U.S. government circumvented the law to get fees from AI ac...",
-      "img": "https://cdn.mos.cms.futurecdn.net/qJEbySL9H7v2r8AQ5gQE3j-1920-80.jpg"
+      "title": "Rockstar submits GTA 6 and previously unseen archive of game’s creation to National Library of France on a hard drive",
+      "link": "https://www.tomshardware.com/video-games/rockstar-submits-gta-6-and-previously-unseen-archive-of-games-creation-to-national-library-of-france-on-a-hard-drive-unprecedented-donation-sees-game-sketches-transcripts-internal-documents-immortalized-alongside-mozart-victor-hugo",
+      "desc": "Rockstar donated a hard drive containing the documentation of how it built GTA VI over eight years, ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/JBoMqFsHXVdepshijzND6G-1920-80.jpg"
     },
     {
-      "title": "Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears — TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
-      "link": "https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027",
-      "desc": "Cloudflare moves up second half of shift to post-quantum encryption — TLS certificates to be replace...",
-      "img": "https://cdn.mos.cms.futurecdn.net/UJBj6bVy5nYCQfsb753fTR-1920-80.jpg"
+      "title": "Lego is finally selling the SMART Brick alone for $30",
+      "link": "https://www.tomshardware.com/tech-industry/lego-is-finally-selling-the-smart-brick-alone-for-usd30-including-an-all-in-one-activator-81-piece-set-with-a-smart-brick-and-charger-for-usd40",
+      "desc": "The LEGO SMART Brick you previously only get through dedicated sets is available as a standalone pro...",
+      "img": "https://cdn.mos.cms.futurecdn.net/oAxWGjsWSQwc8ZFeAHbGYQ-1920-80.jpg"
     },
     {
-      "title": "Save $90 on this 3-item gaming combo with Ryzen 7 5800X3D, 32GB RAM, and Asus TUF Gaming motherboard from Newegg",
-      "link": "https://www.tomshardware.com/pc-components/save-usd90-on-this-3-item-gaming-combo-with-ryzen-7-5800x3d-32gb-ram-and-asus-tuf-gaming-motherboard-from-newegg-only-usd578-buys-your-way-into-a-capable-am4-based-rig",
-      "desc": "This AM4-based combo is still plenty potent and a lot easier on the wallet. Save $90 on this potent ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/yvzvTRDaWHhHkxcRLt3YAC-1920-80.png"
+      "title": "Intel Foundry customers mulling equity investments, CFO reveals",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered",
+      "desc": "Intel is set to tangibly increase CapEx spending on new production capacity as some customers are mu...",
+      "img": "https://cdn.mos.cms.futurecdn.net/sc4jMRDcUQARDogxU6vbKM-1920-80.jpg"
     },
     {
-      "title": "GameStop’s 14,000-item eBay auction of gaming memorabilia reaches $100 million",
-      "link": "https://www.tomshardware.com/video-games/gamestops-14-000-item-ebay-auction-of-gaming-memorabilia-reaches-usd100-million-game-informer-vault-collection-built-over-three-decades-by-former-magazine-staff-sparking-anger-from-ex-editors-who-wanted-it-donated-instead",
-      "desc": "GameStop is auctioning off the Game Informer Vault, an archive of 14,000 items from video gaming his...",
-      "img": "https://cdn.mos.cms.futurecdn.net/aA8fdJYHqASdb2CYmJvUyY-1920-80.jpg"
+      "title": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops",
+      "link": "https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market",
+      "desc": "As Valve struggles to stock its Steam Deck due to ongoing supply chain problems, AMD has rereleased ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/YZyzJanYmorEVRZ5yxqfwX-1920-80.jpg"
     },
     {
-      "title": "Windows 11 lockouts being caused by legacy optical disc driver, says Microsoft",
-      "link": "https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software",
-      "desc": "Microsoft has updated its Release Health pages to inform users that updates delivered to Windows 11 ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/t7c2xSNeTUHrGokxv22Hpa-1920-80.jpg"
+      "title": "US senators grill Jensen Huang on chip smuggling during brutal hearing",
+      "link": "https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned",
+      "desc": "Jensen Huang stood in front of the U.S. Senate Banking committee as they investigated the allegation...",
+      "img": "https://cdn.mos.cms.futurecdn.net/KWuz3gxFWkGVHapXjGyBGo-1920-80.jpg"
     },
     {
-      "title": "Nvidia made a secret agreement with the Chinese Communist Party, House Select claims",
-      "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
-      "desc": "The House Select Committee on China accuses Nvidia of systematic negligence of U.S. national securit...",
-      "img": "https://cdn.mos.cms.futurecdn.net/Kjestg9jiuvnbE868dhwjf-1920-80.jpg"
+      "title": "Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS",
+      "link": "https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0",
+      "desc": "Where large enterprise SSD roadmaps stand on capacity and speed, from the NAND makers to DapuStor, P...",
+      "img": "https://cdn.mos.cms.futurecdn.net/EWskDsxDYseCaTQ3rpWrqh-1920-80.jpg"
     }
   ],
   "crypto": [
     {
-      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-      "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds f...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY4NF4ZF18SYBZB9D5JA4F/hi-how-a-small-crypto-trader-turned-k-into-m-using-a-high-risk-high-precision-strategy-metaplanet.jpg"
+      "title": "CFTC sets out public-interest test for prediction markets",
+      "link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at bot...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90X2NGHAHBE547ST6QCJMP8/hi-prediction-market-cftc-rule-3.png"
     },
     {
-      "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
-      "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can proces...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY9TQJFKVCPHNWH668XC8T/doctor-medicine-crypto-eth-1.jpg"
+      "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+      "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise in...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90WCQNY4FP03NA18BA0DV80/us-unemployment-index-us-jobs.jpg"
+    },
+    {
+      "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+      "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W5JM0BJ0Z5FQEW9GD5YQE3/article-covers-252484-bitcoin-price-chart-death-cross-back-late-cycle-fears-960x640.webp"
+    },
+    {
+      "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+      "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bi...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SM359KWG92A5Y8EAMD2EM8/hi-a-simple-breakdown-bitcoins-post-quantum-migration.jpg"
+    },
+    {
+      "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
+      "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Hyperliquid is the latest crypto protocol to accelerate its post-quantum security shift after warnin...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90KNM9452JGDVA38ZEQ2NM2/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto.jpg"
     },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
-    },
-    {
-      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
-      "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two ye...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stash-what-happens-if-it-finally-moves.jpg"
-    },
-    {
-      "title": "Trump signs law making data centers pay their own grid costs",
-      "link": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The law covers AI data centers and crypto mining sites and follows a pledge from Big Tech firms in M...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Z7NP3F525QB4R398KEN2EA/mining-outlook.jpg"
-    },
-    {
-      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-      "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWQ9KFK9G876PMRDWMAK1Z/asia-express-14.jpg"
     }
   ],
   "various": [
     {
-      "title": "That Security Clearance Jensen Huang Wasn’t Sure He Had Was a Q Clearance, Likely for Simulated Nuclear Tests",
-      "link": "https://gizmodo.com/the-security-clearance-jensen-huang-wasnt-sure-he-had-was-a-q-clearance-likely-for-simulated-nuclear-tests-2000848974",
-      "desc": "Sounds pretty memorable to us.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Huang-1280x853.jpeg"
+      "title": "What the ‘Blade Runner’ Anime Add to the Sci-Fi Series",
+      "link": "https://gizmodo.com/what-the-blade-runner-anime-add-to-the-sci-fi-series-2000849125",
+      "desc": "'Cowboy Bebop' director Shinichirō Watanabe's 'Black Out 2022' proves 'Blade Runner' can work as ani...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/blade-runner-2049_-Black-Out-2022-Black-Lotus-1280x853.jpg"
     },
     {
-      "title": "Some AI Devs Are Realizing They Rented Way Too Much Compute, Want to Resell It",
-      "link": "https://gizmodo.com/some-ai-devs-are-realizing-they-rented-way-too-much-compute-want-to-resell-it-2000848922",
-      "desc": "There's still demand for that excess capacity, but how long it lasts, and at what price, remains an ...",
-      "img": "https://gizmodo.com/app/uploads/2026/05/data-center-cooling-tower-1280x853.jpeg"
+      "title": "‘Unholy Night’ Has a Jolly Time Summoning the Ghosts of Christmas Past",
+      "link": "https://gizmodo.com/unholy-night-has-a-jolly-time-summoning-the-ghosts-of-christmas-past-2000847158",
+      "desc": "A family is forced to deal with some unwanted undead visitors in Michael Gabriele's new horror comed...",
+      "img": "https://gizmodo.com/app/uploads/2026/11/UnholyNight_review_SHAILENE-GARNETT_Renee-Vs.-Retornati-1280x853.jpg"
     },
     {
-      "title": "Begun, the ‘Star Wars Episode X’ Casting Has",
-      "link": "https://gizmodo.com/begun-the-star-wars-episode-x-casting-has-2000848934",
-      "desc": "Reports are coming in that a small group of actors is in San Francisco testing for Jon Watts' upcomi...",
-      "img": "https://gizmodo.com/app/uploads/2026/09/Jon-Watts-Star-Wars-1280x853.jpg"
+      "title": "The iPhone Duo Is Achieving What Android Foldables Couldn’t for a Decade",
+      "link": "https://gizmodo.com/iphone-duo-app-optimization-400k-2000849115",
+      "desc": "The iPhone Duo just hit another milestone for apps optimized for its foldable screen.",
+      "img": "https://gizmodo.com/app/uploads/2026/10/iPhone-Duo-Review-78-1280x853.jpg"
     },
     {
-      "title": "NSA Asks AI Labs to Please Stop Trying to Break Cryptography",
-      "link": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817",
-      "desc": "Seems reasonable.",
-      "img": "https://gizmodo.com/app/uploads/2026/11/nsa-headquarters-fort-meade-1280x853.jpg"
+      "title": "5 ‘Rings of Power’ Questions We Have After Season 3",
+      "link": "https://gizmodo.com/5-rings-of-power-questions-we-have-after-season-3-2000847765",
+      "desc": "Prime Video’s ‘Lord of the Rings’ series provided plenty of cliffhangers for fans to ponder in betwe...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Rings_of_Power_Sauron_surrenders-1280x853.jpg"
     },
     {
-      "title": "Marvel Studios’ Film Division Has Two New Heads",
-      "link": "https://gizmodo.com/marvel-studios-film-division-has-two-new-heads-2000848875",
-      "desc": "Stephen Broussard and Jonathan Schwartz are now running the movie side of things, reporting to Kevin...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Marvel-DC-Broussard-Schwartz-Latcham-1280x853.jpg"
+      "title": "More Meta Muse Hardware Could Be in the Pipeline",
+      "link": "https://gizmodo.com/meta-muse-ai-gadgets-phone-smartwatch-2000849084",
+      "desc": "The Muse Charm might just be a drop in Meta's AI hardware bucket.",
+      "img": "https://gizmodo.com/app/uploads/2026/10/Ray-Ban-Meta-AI-Glasses-Gen-3-review-09-1280x853.jpg"
     },
     {
-      "title": "Jensen Huang’s Response to Whether He Jeopardized National Security: It’s Complicated",
-      "link": "https://gizmodo.com/jensen-huangs-response-to-whether-he-jeopardized-national-security-its-complicated-2000848852",
-      "desc": "The CEO has repeatedly deflected allegations onto his supposedly faulty memory and his company’s top...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/jensen-huang-national-security-1280x853.jpg"
+      "title": "Five Killed After Gunpowder Blast Sparks Fire at Secretive Russian Nuclear Facility",
+      "link": "https://gizmodo.com/five-killed-after-gunpowder-blast-sparks-fire-at-secretive-russian-nuclear-facility-2000849079",
+      "desc": "A spontaneous detonation at an ammunition manufacturing facility killed five employees, with officia...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/rosatom-sign-1280x853.jpg"
     }
   ]
 }
