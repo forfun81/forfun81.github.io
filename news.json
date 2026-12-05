@@ -39,6 +39,18 @@
   ],
   "movies": [
     {
+      "title": "One Truly Unhinged Look Mckenna Grace Wanted To Do For Sunrise On The Reaping’s Press Tour I Wish We Could Have Seen",
+      "link": "https://www.cinemablend.com/movies/one-unhinged-look-mckenna-grace-wanted-to-do-sunrise-on-the-reaping-press-tour",
+      "desc": "This would have been an earthy nod to the original movie.",
+      "img": "https://cdn.mos.cms.futurecdn.net/LNXKohM9NaKGA3AC8VA8Zk-1920-80.jpg"
+    },
+    {
+      "title": "Natalie Portman Talks About Insane Impalement Scene In The Gallerist And What She'd Do In Real Life",
+      "link": "https://www.cinemablend.com/movies/natalie-portman-insane-impalement-scene-the-gallerist-what-do-real-life",
+      "desc": "We had to talk about it...",
+      "img": "https://cdn.mos.cms.futurecdn.net/xfuQV67tWPgzXvJSSzxn5J-1920-80.jpg"
+    },
+    {
       "title": "Gwyneth Paltrow Got Real About Why She Decided To Take Such A Long Acting Break",
       "link": "https://www.cinemablend.com/movies/gwyneth-paltrow-got-real-why-she-decided-take-long-acting-break",
       "desc": "The Oscar winner put acting on the back burner for years.",
@@ -61,18 +73,6 @@
       "link": "https://www.cinemablend.com/movies/avengers-doomsday-producer-revealed-which-hero-will-surprise-audiences-most-sue-storm-vanessa-kirby",
       "desc": "Producer Jonathan Schwartz teased big things for one hero.",
       "img": "https://cdn.mos.cms.futurecdn.net/BNXcGFVYxwVtACMDqyYijY-1920-80.jpg"
-    },
-    {
-      "title": "I Just Watched Hexed, And I Have A Question About The Broomsticks",
-      "link": "https://www.cinemablend.com/movies/hexed-i-question-about-broomsticks",
-      "desc": "It's Practical Magic 101!",
-      "img": "https://cdn.mos.cms.futurecdn.net/syPnRogQ73LvUzy6yM24qh-1920-80.jpg"
-    },
-    {
-      "title": "David Harbour's Adorable First Impression Of Kristen Bell Reveals Why She's In Violent Night 2",
-      "link": "https://www.cinemablend.com/movies/david-harbour-kristen-bell-violent-night-2-how-they-met",
-      "desc": "I'm so glad they finally got to work together.",
-      "img": "https://cdn.mos.cms.futurecdn.net/YDSfGRm7HmXepRQcFcMJWL-1920-80.jpg"
     }
   ],
   "tech": [
@@ -115,6 +115,12 @@
   ],
   "crypto": [
     {
+      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M92JD7VGYWAM8Z9Y3W8WKT9W/hi-cover-imagereview-of-us-stocks-trump.jpg"
+    },
+    {
       "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
       "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitco...",
@@ -143,15 +149,27 @@
       "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8FC70J7MM9A71X9NDVGCHMF/running-token.png"
-    },
-    {
-      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-      "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses am...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5YMN410HHB04XQCTHZ2P4NF/crypto-bitcoin-storage.jpg"
     }
   ],
   "various": [
+    {
+      "title": "If You Took a Shot Every Time Jensen Huang Said ‘I Do Not Recall’ to Congress, You’d Be Dead Before Lunch",
+      "link": "https://gizmodo.com/if-you-took-a-shot-every-time-jensen-huang-said-i-do-not-recall-to-congress-youd-be-dead-before-lunch-2000849447",
+      "desc": "Huang told House committees \"I do not recall\" or \"I don't know\" 260 times over the course of an inte...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/jensen-huang-testimony-1280x853.jpg"
+    },
+    {
+      "title": "Trump Media Forced to Cough Up $25 Million to Cover Margin Call After Bitcoin Crash: Report",
+      "link": "https://gizmodo.com/trump-media-forced-to-cough-up-25-million-to-cover-margin-call-after-bitcoin-crash-report-2000849434",
+      "desc": "It's not clear what this company meaningfully does other than ride crypto prices and torch investors...",
+      "img": "https://gizmodo.com/app/uploads/2024/10/Truth-Social-on-a-mobile-phone--1024x683.jpg"
+    },
+    {
+      "title": "OpenAI Has a New North Star, and It’s Not More Users",
+      "link": "https://gizmodo.com/openai-has-a-new-north-star-and-its-not-more-users-2000849290",
+      "desc": "OpenAI is reportedly missing internal revenue targets, and its execs are getting worried about the u...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/altman-and-brockman-1280x853.jpg"
+    },
     {
       "title": "Nvidia Torches Another $400 Billion or So in Value as It Misses Quarterly SEC Deadline",
       "link": "https://gizmodo.com/nvidia-torches-another-400-billion-or-so-in-value-as-it-misses-quarterly-sec-deadline-2000849358",
@@ -169,24 +187,6 @@
       "link": "https://gizmodo.com/janet-varney-legend-of-korra-korrasami-seven-havens-interview-2000849194",
       "desc": "Fifteen years after the series premiere of 'The Legend of Korra,' the voice of Korra talks fandom, K...",
       "img": "https://gizmodo.com/app/uploads/2026/12/avatar-seven-havens-the-legend-of-korra-1280x853.jpg"
-    },
-    {
-      "title": "Cheesesteak Implicated in Missouri Man’s Death From Tickborne ‘Red Meat’ Allergy",
-      "link": "https://gizmodo.com/cheesesteak-implicated-in-missouri-mans-death-from-tickborne-red-meat-allergy-2000849346",
-      "desc": "A Missouri man found dead in his bathroom is now the second known fatality from the tickborne ‘alpha...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Geno-cheesesteak-prepared-spatula-cropped-1280x853.jpeg"
-    },
-    {
-      "title": "The First ‘Spider-Man: Beyond the Spider-Verse’ Trailer Is Now in Theaters",
-      "link": "https://gizmodo.com/the-first-spider-man-beyond-the-spider-verse-trailer-is-now-in-theaters-2000849345",
-      "desc": "It'll be online Monday, but there's a short clip and a new poster to hold you over until then.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Beyond-the-Spider-Verse-poster-crop-1280x853.jpg"
-    },
-    {
-      "title": "Tesla Chair Pumps the Brakes on Elon Musk’s SpaceX Merger Hype",
-      "link": "https://gizmodo.com/tesla-chair-pumps-the-brakes-on-elon-musks-spacex-merger-hype-2000849149",
-      "desc": "There is no agreement yet on a merger, Tesla chair says, and might not be.",
-      "img": "https://gizmodo.com/app/uploads/2026/10/GettyImages-2299248528-1280x853.jpg"
     }
   ]
 }
