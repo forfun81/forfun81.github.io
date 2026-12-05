@@ -39,6 +39,30 @@
   ],
   "movies": [
     {
+      "title": "Brad Pitt Apparently Has One Big ‘Hope’ After Settling His Winery Case With Angelina Jolie",
+      "link": "https://www.cinemablend.com/movies/brad-pitt-big-hope-kids-after-settling-winery-case-angelina-jolie",
+      "desc": "The actor is allegedly looking ahead.",
+      "img": "https://cdn.mos.cms.futurecdn.net/Fm4GUCW6JT3QGU2nN8fwjX-1920-80.jpg"
+    },
+    {
+      "title": "Disney's Potential Return To 2D Is Getting Buzz After Hexed, But I Think There's Another Hurdle",
+      "link": "https://www.cinemablend.com/movies/disney-potential-return-2d-getting-buzz-hexed-another-hurdle-disney-plus",
+      "desc": "Hexed is the studio's latest flop.",
+      "img": "https://cdn.mos.cms.futurecdn.net/CiB4zmkYqHqWHdG8k2Fd4k-1920-80.jpg"
+    },
+    {
+      "title": "Taylor Swift Finally Talked About Directing A Movie Again, And Now I’m Confused",
+      "link": "https://www.cinemablend.com/movies/taylor-swift-finally-talked-about-directing-movie-again-confused",
+      "desc": "I'm ready to see her director era.",
+      "img": "https://cdn.mos.cms.futurecdn.net/ArKFY7pPCFC5gft26efNUb-1920-80.png"
+    },
+    {
+      "title": "I Love That Florence Pugh Uses Star Wars Noises To Teach People How To Pronounce Her Name",
+      "link": "https://www.cinemablend.com/movies/florence-pugh-uses-star-wars-noises-teach-people-pronounce-her-name",
+      "desc": "She's ready for her blaster.",
+      "img": "https://cdn.mos.cms.futurecdn.net/i7JXbe2B6EL9Ci6spwTTeP-1920-80.jpg"
+    },
+    {
       "title": "One Truly Unhinged Look Mckenna Grace Wanted To Do For Sunrise On The Reaping’s Press Tour I Wish We Could Have Seen",
       "link": "https://www.cinemablend.com/movies/one-unhinged-look-mckenna-grace-wanted-to-do-sunrise-on-the-reaping-press-tour",
       "desc": "This would have been an earthy nod to the original movie.",
@@ -49,71 +73,65 @@
       "link": "https://www.cinemablend.com/movies/natalie-portman-insane-impalement-scene-the-gallerist-what-do-real-life",
       "desc": "We had to talk about it...",
       "img": "https://cdn.mos.cms.futurecdn.net/xfuQV67tWPgzXvJSSzxn5J-1920-80.jpg"
-    },
-    {
-      "title": "Gwyneth Paltrow Got Real About Why She Decided To Take Such A Long Acting Break",
-      "link": "https://www.cinemablend.com/movies/gwyneth-paltrow-got-real-why-she-decided-take-long-acting-break",
-      "desc": "The Oscar winner put acting on the back burner for years.",
-      "img": "https://cdn.mos.cms.futurecdn.net/A9qy65M3kH53ZsWsoKq4PT-1920-80.jpg"
-    },
-    {
-      "title": "Is Quentin Tarantino Rethinking His 10-Film Plan? His Latest Take Has Me Optimistic",
-      "link": "https://www.cinemablend.com/movies/is-quentin-tarantino-rethinking-10-film-plan-latest-take-optimistic",
-      "desc": "So you're sayin' there's a chance!",
-      "img": "https://cdn.mos.cms.futurecdn.net/mpsVGNpUBdn5sJA4btbbKU-1920-80.jpg"
-    },
-    {
-      "title": "That Time Pedro Pascal Got Insulted By Margot Robbie Straight To His Face",
-      "link": "https://www.cinemablend.com/movies/that-time-pedro-pascal-got-insulted-by-margot-robbie-his-face-behemoth",
-      "desc": "She didn't know though.",
-      "img": "https://cdn.mos.cms.futurecdn.net/NsmjWbr5PBx3MofJ4fGRNc-1920-80.jpg"
-    },
-    {
-      "title": "Avengers: Doomsday Producer Revealed Which Hero Will Surprise Audiences Most, And It’s One Of My Favorites",
-      "link": "https://www.cinemablend.com/movies/avengers-doomsday-producer-revealed-which-hero-will-surprise-audiences-most-sue-storm-vanessa-kirby",
-      "desc": "Producer Jonathan Schwartz teased big things for one hero.",
-      "img": "https://cdn.mos.cms.futurecdn.net/BNXcGFVYxwVtACMDqyYijY-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "Intel’s Nova Lake processors will not require new CPU cooler",
-      "link": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
-      "desc": "Intel's next-generation chips will require a new motherboard, but manufacturers are confirming that ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/mPLeYQKmwFYAvaM68oVSb7-1920-80.jpg"
+      "title": "Corsair TC80 Gaming Chair Review: A balance of affordability and comfort",
+      "link": "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review",
+      "desc": "The Corsair TC80 Gaming Chair is a budget-friendly option that prioritizes comfort over features.",
+      "img": "https://cdn.mos.cms.futurecdn.net/pjrmgoKBtKbTKodDFoGMB7-1920-80.jpg"
     },
     {
-      "title": "Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online",
-      "link": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
-      "desc": "Sogen Handa said that they built the website as a form of social activism.",
-      "img": "https://cdn.mos.cms.futurecdn.net/ggTmmFBapbhz9HsKxnu2ej-1920-80.png"
+      "title": "Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory",
+      "link": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
+      "desc": "The HP HyperX Omen 15 combines a 16-core Ryzen 9 processor, RTX 5070 graphics, and an 180 Hz 2.5K di...",
+      "img": "https://cdn.mos.cms.futurecdn.net/BSbQaTBjW9DnwN48u4Lw4M-1920-80.jpg"
     },
     {
-      "title": "Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers",
-      "link": "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review",
-      "desc": "The Kioxia CD9P-R 7.68TB E3.S data center SSD beats its rated speeds and holds a steady write rate, ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/DXH9e4KkprEfkgFszMFEoQ-1920-80.jpg"
+      "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
+      "link": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
+      "desc": "Developer ages2001's WINDRV makes running old Windows on new hardware a much less painful propositio...",
+      "img": "https://cdn.mos.cms.futurecdn.net/pQRtDqEKCsjFZP2A4HFUPQ-1920-80.jpg"
     },
     {
-      "title": "Gigabyte MO32U24 4K OLED gaming monitor review: Impressive color, brightness, speed, and value",
-      "link": "https://www.tomshardware.com/monitors/gaming-monitors/gigabyte-mo32u24-32-inch-4k-oled-gaming-monitor-review",
-      "desc": "The Gigabyte MO32U24 delivers speed, color, brightness and value in equal measure. It’s a 32-inch QD...",
-      "img": "https://cdn.mos.cms.futurecdn.net/eWrpHSDidjEoNvSWe5XTyR-1920-80.jpg"
+      "title": "China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space",
+      "link": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
+      "desc": "Beijing claims that the Shiyan-33 is for \"scientific experiments related to space environment explor...",
+      "img": "https://cdn.mos.cms.futurecdn.net/5qbfixxoZHP7PinekFtUCA-1920-80.png"
     },
     {
-      "title": "Rockstar submits GTA 6 and previously unseen archive of game’s creation to National Library of France on a hard drive",
-      "link": "https://www.tomshardware.com/video-games/rockstar-submits-gta-6-and-previously-unseen-archive-of-games-creation-to-national-library-of-france-on-a-hard-drive-unprecedented-donation-sees-game-sketches-transcripts-internal-documents-immortalized-alongside-mozart-victor-hugo",
-      "desc": "Rockstar donated a hard drive containing the documentation of how it built GTA VI over eight years, ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/JBoMqFsHXVdepshijzND6G-1920-80.jpg"
+      "title": "Score a 3D printer for as low as $199 before the holidays, thanks to these huge winter sale discounts",
+      "link": "https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale",
+      "desc": "Pick up a bargain 3D printer, thanks to these big discounts on resin and filament 3DP models from bi...",
+      "img": "https://cdn.mos.cms.futurecdn.net/Nqw3BgmuezCFYdF7YhbasE-1920-80.png"
     },
     {
-      "title": "Lego is finally selling the SMART Brick alone for $30",
-      "link": "https://www.tomshardware.com/tech-industry/lego-is-finally-selling-the-smart-brick-alone-for-usd30-including-an-all-in-one-activator-81-piece-set-with-a-smart-brick-and-charger-for-usd40",
-      "desc": "The LEGO SMART Brick you previously only get through dedicated sets is available as a standalone pro...",
-      "img": "https://cdn.mos.cms.futurecdn.net/oAxWGjsWSQwc8ZFeAHbGYQ-1920-80.jpg"
+      "title": "Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
+      "desc": "The AI tool used audio spectrography and NVH analysis to determine what's wrong with the car.",
+      "img": "https://cdn.mos.cms.futurecdn.net/A82PGoHMrF6q929mZe4eg6-1920-80.png"
     }
   ],
   "crypto": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg"
+    },
+    {
+      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by i...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg"
+    },
     {
       "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
       "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -127,31 +145,37 @@
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2X3YT6NGAV29VGER3AJRNFW/hi-metaplanet-seeks-bitcoin-1.jpg"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
-    },
-    {
       "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
       "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, w...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M91BZY5YSKJPEEN8XJNHXXZZ/hi-cover-imagereview-of-mexc-1.png"
-    },
-    {
-      "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
-      "link": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Binance urged Android users to update their software, warning that opening a malicious webpage could...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9198BB2H4D59K9J9C0MA3H7/hacking-access-attack-exploit-chrome.png"
-    },
-    {
-      "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-      "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8FC70J7MM9A71X9NDVGCHMF/running-token.png"
     }
   ],
   "various": [
+    {
+      "title": "‘Spider-Man: Brand New Day’ Sets Up ‘X-Men’ In Another Way",
+      "link": "https://gizmodo.com/spider-man-brand-new-day-sets-up-x-men-in-another-way-2000849442",
+      "desc": "Peter Parker, when the mutants get their hands on you...",
+      "img": "https://gizmodo.com/app/uploads/2026/08/Spider-Man-brand-new-day-Tramell-Tillman-1280x853.jpg"
+    },
+    {
+      "title": "Google Exploring Opening Up YouTube Ads to Outside Firms: Report",
+      "link": "https://gizmodo.com/google-exploring-opening-up-youtube-ads-to-outside-firms-report-2000849303",
+      "desc": "Is the Google ad monopoly eroding?",
+      "img": "https://gizmodo.com/app/uploads/2024/10/youtube-on-a-phone-1024x683.jpg"
+    },
+    {
+      "title": "‘Hexed’ Is Yet Another Disney Movie Killed by Creative Changes",
+      "link": "https://gizmodo.com/hexed-is-yet-another-disney-movie-killed-by-creative-changes-2000849379",
+      "desc": "All projecs face changes, but Disney's projects seem to be more hurt than helped by them lately.",
+      "img": "https://gizmodo.com/app/uploads/2026/10/hexed-poster-hed-1280x853.jpg"
+    },
+    {
+      "title": "Don’t Forget to Type These Magic Words if You’re Buying Gifts on Amazon",
+      "link": "https://gizmodo.com/dont-forget-to-type-these-magic-words-if-youre-buying-gifts-on-amazon-2000849391",
+      "desc": "\"Thank my driver\" gives $5 to your Amazon delivery person with no cost to you.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/amazon-package-1280x853.jpg"
+    },
     {
       "title": "If You Took a Shot Every Time Jensen Huang Said ‘I Do Not Recall’ to Congress, You’d Be Dead Before Lunch",
       "link": "https://gizmodo.com/if-you-took-a-shot-every-time-jensen-huang-said-i-do-not-recall-to-congress-youd-be-dead-before-lunch-2000849447",
@@ -163,30 +187,6 @@
       "link": "https://gizmodo.com/trump-media-forced-to-cough-up-25-million-to-cover-margin-call-after-bitcoin-crash-report-2000849434",
       "desc": "It's not clear what this company meaningfully does other than ride crypto prices and torch investors...",
       "img": "https://gizmodo.com/app/uploads/2024/10/Truth-Social-on-a-mobile-phone--1024x683.jpg"
-    },
-    {
-      "title": "OpenAI Has a New North Star, and It’s Not More Users",
-      "link": "https://gizmodo.com/openai-has-a-new-north-star-and-its-not-more-users-2000849290",
-      "desc": "OpenAI is reportedly missing internal revenue targets, and its execs are getting worried about the u...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/altman-and-brockman-1280x853.jpg"
-    },
-    {
-      "title": "Nvidia Torches Another $400 Billion or So in Value as It Misses Quarterly SEC Deadline",
-      "link": "https://gizmodo.com/nvidia-torches-another-400-billion-or-so-in-value-as-it-misses-quarterly-sec-deadline-2000849358",
-      "desc": "The company said it had identified deficiencies in its financial controls and was investigating poss...",
-      "img": "https://gizmodo.com/app/uploads/2026/11/Nvidia-1280x853.jpg"
-    },
-    {
-      "title": "Nvidia Misses Deadline to File Quarterly Report Over ‘Material Weaknesses’ in Financial Reporting",
-      "link": "https://gizmodo.com/nvidia-misses-deadline-to-file-quarterly-report-over-material-weaknesses-in-financial-reporting-2000849397",
-      "desc": "\"Senior management failed to report their relationships as required...\"",
-      "img": "https://gizmodo.com/app/uploads/2026/12/jensen-huang-arrives-1280x854.jpg"
-    },
-    {
-      "title": "Janet Varney Opens Up About Korra and ‘Avatar: Seven Havens’",
-      "link": "https://gizmodo.com/janet-varney-legend-of-korra-korrasami-seven-havens-interview-2000849194",
-      "desc": "Fifteen years after the series premiere of 'The Legend of Korra,' the voice of Korra talks fandom, K...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/avatar-seven-havens-the-legend-of-korra-1280x853.jpg"
     }
   ]
 }
