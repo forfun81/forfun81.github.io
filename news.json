@@ -77,43 +77,55 @@
   ],
   "tech": [
     {
+      "title": "Homemade Pentium Pro-class PC released for Xilinx FPGA users",
+      "link": "https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake",
+      "desc": "An entire late-90s Pentium Pro-class PC has been built for users of Xilinx UltraScale+ FPGA boards.",
+      "img": "https://cdn.mos.cms.futurecdn.net/Eqxw6ZBg7BiNwJe2nryS4U-1920-80.jpg"
+    },
+    {
+      "title": "Enthusiast showcases their lavish 100+ graphics card collection",
+      "link": "https://www.tomshardware.com/pc-components/gpus/enthusiast-showcases-their-lavish-100-graphics-card-collection-shelves-of-gpus-span-every-era-with-3dfx-ati-amd-intel-and-nvidia-samples",
+      "desc": "Graphics card collector Ornstein6990 has an enviable collection of boards, and doesn’t shy away from...",
+      "img": "https://cdn.mos.cms.futurecdn.net/6ePD5z7virDP8TrJLDUyF5-1920-80.jpg"
+    },
+    {
+      "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
+      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
+      "desc": "Open-source Nvidia GPU driver on Linux gets a Windows fork focused on desktop and gaming use.",
+      "img": "https://cdn.mos.cms.futurecdn.net/PMYKTpAHf85wzqJeRCoAPS-1920-80.jpg"
+    },
+    {
+      "title": "Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV",
+      "link": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
+      "desc": "It only needs a few seconds of audio to figure out what's on your screen.",
+      "img": "https://cdn.mos.cms.futurecdn.net/MfcKVimCD9VZGjFeH5mwYN-1920-80.png"
+    },
+    {
+      "title": "Taiwan flag in a GTA 6 auto shop angers Chinese gamers",
+      "link": "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
+      "desc": "Chinese gamers, who officially do not have access to the GTA franchise because it's not licensed in ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/HhSDJvHi67B94YDpvtNjcN-1920-80.png"
+    },
+    {
       "title": "Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair",
       "link": "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware",
       "desc": "The laptop owner claims the Best Buy repair center replaced their 4TB Samsung SSD with an OEM 1TB dr...",
       "img": "https://cdn.mos.cms.futurecdn.net/eDpt9u4mS54mv5Nheygiw5-1920-80.jpg"
-    },
-    {
-      "title": "Corsair TC80 Gaming Chair Review: A balance of affordability and comfort",
-      "link": "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review",
-      "desc": "The Corsair TC80 Gaming Chair is a budget-friendly option that prioritizes comfort over features.",
-      "img": "https://cdn.mos.cms.futurecdn.net/pjrmgoKBtKbTKodDFoGMB7-1920-80.jpg"
-    },
-    {
-      "title": "Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory",
-      "link": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
-      "desc": "The HP HyperX Omen 15 combines a 16-core Ryzen 9 processor, RTX 5070 graphics, and an 180 Hz 2.5K di...",
-      "img": "https://cdn.mos.cms.futurecdn.net/BSbQaTBjW9DnwN48u4Lw4M-1920-80.jpg"
-    },
-    {
-      "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
-      "link": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
-      "desc": "Developer ages2001's WINDRV makes running old Windows on new hardware a much less painful propositio...",
-      "img": "https://cdn.mos.cms.futurecdn.net/pQRtDqEKCsjFZP2A4HFUPQ-1920-80.jpg"
-    },
-    {
-      "title": "China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space",
-      "link": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
-      "desc": "Beijing claims that the Shiyan-33 is for \"scientific experiments related to space environment explor...",
-      "img": "https://cdn.mos.cms.futurecdn.net/5qbfixxoZHP7PinekFtUCA-1920-80.png"
-    },
-    {
-      "title": "Score a 3D printer for as low as $199 before the holidays, thanks to these huge winter sale discounts",
-      "link": "https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale",
-      "desc": "Pick up a bargain 3D printer, thanks to these big discounts on resin and filament 3DP models from bi...",
-      "img": "https://cdn.mos.cms.futurecdn.net/Nqw3BgmuezCFYdF7YhbasE-1920-80.png"
     }
   ],
   "crypto": [
+    {
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Regulations went into effect last December to address concerns about children’s health.",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95F0MX1166SFQPZ12FXWFD1/judge-hammer-regulation-court-law-judgment-australia.jpg"
+    },
+    {
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The AI companies said mathematical weaknesses have always existed and backed faster transition to po...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -137,21 +149,15 @@
       "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M92JD7VGYWAM8Z9Y3W8WKT9W/hi-cover-imagereview-of-us-stocks-trump.jpg"
-    },
-    {
-      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-      "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitco...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2X3YT6NGAV29VGER3AJRNFW/hi-metaplanet-seeks-bitcoin-1.jpg"
-    },
-    {
-      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-      "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, w...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M91BZY5YSKJPEEN8XJNHXXZZ/hi-cover-imagereview-of-mexc-1.png"
     }
   ],
   "various": [
+    {
+      "title": "Investors Are Reportedly Alarmed That Nvidia’s Quarterly SEC Filing Is Late",
+      "link": "https://gizmodo.com/investors-are-reportedly-alarmed-that-nvidias-quarterly-sec-filing-is-late-2000849476",
+      "desc": "This is an inopportune time for a company to be bad at paperwork.",
+      "img": "https://gizmodo.com/app/uploads/2026/11/jensen-huang-portrait-1280x854.jpg"
+    },
     {
       "title": "U.K. Spy Chief Calls For AI ‘Crisis Hotlines’ With China",
       "link": "https://gizmodo.com/u-k-spy-chief-calls-for-ai-crisis-hotlines-with-china-2000849471",
@@ -181,12 +187,6 @@
       "link": "https://gizmodo.com/spider-man-brand-new-day-sets-up-x-men-in-another-way-2000849442",
       "desc": "Peter Parker, when the mutants get their hands on you...",
       "img": "https://gizmodo.com/app/uploads/2026/08/Spider-Man-brand-new-day-Tramell-Tillman-1280x853.jpg"
-    },
-    {
-      "title": "Google Exploring Opening Up YouTube Ads to Outside Firms: Report",
-      "link": "https://gizmodo.com/google-exploring-opening-up-youtube-ads-to-outside-firms-report-2000849303",
-      "desc": "Is the Google ad monopoly eroding?",
-      "img": "https://gizmodo.com/app/uploads/2024/10/youtube-on-a-phone-1024x683.jpg"
     }
   ]
 }
