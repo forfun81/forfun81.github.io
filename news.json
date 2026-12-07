@@ -1,6 +1,12 @@
 {
   "games": [
     {
+      "title": "Mortal Kombat’s Next Game Could Go In Four Very Different Directions",
+      "link": "https://www.gamespot.com/articles/mortal-kombat-next-game-could-go-in-four-very-different-directions/",
+      "desc": "NetherRealm Studios boss and Mortal Kombat co-creator Ed Boon has teased what's next for the fightin...",
+      "img": "https://www.gamespot.com/wp-content/uploads/original/1823/18237460/4194675-review_mk1_site.jpg?w=300"
+    },
+    {
       "title": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
       "link": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
       "desc": "Several years ago, the GameSpot video team ran a series of Red Dead Redemption 2 Dirty Arty videos w...",
@@ -29,12 +35,6 @@
       "link": "https://www.gamespot.com/articles/marvel-wolverine-new-permadeath-mode-is-a-particularly-cruel-joke/",
       "desc": "A new update is out for Marvel's Wolverine, and it brings sizable changes to Insomniac's take on the...",
       "img": "https://www.gamespot.com/wp-content/uploads/2026/06/Wolverine_2b5e53.jpg?w=300"
-    },
-    {
-      "title": "GTA 6’s Music Will Take Center Stage At The Game Awards",
-      "link": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/",
-      "desc": "The year's biggest game, Grand Theft Auto 6, is officially headed to The Game Awards. A special live...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=300"
     }
   ],
   "movies": [
@@ -77,81 +77,93 @@
   ],
   "tech": [
     {
+      "title": "Dev let Claude fly a $100 sensorless drone with no floor plan to find a hidden picture",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds",
+      "desc": "Developer Oleksandr Gorpynich had Anthropic’s Claude fly a Ryze Tello drone through a doorway to fin...",
+      "img": "https://cdn.mos.cms.futurecdn.net/LXZJeBPNpbu4da5QoHZLmV-1920-80.jpg"
+    },
+    {
+      "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply",
+      "desc": "C.C. Wei walks into a room full of customers and tool CEOs and says, 'I have good news and bad news....",
+      "img": "https://cdn.mos.cms.futurecdn.net/RGZuAX5aGtYS7cNBLCCYKU-1920-80.jpg"
+    },
+    {
+      "title": "Save $412 on an 1080p gaming PC with a RTX 5060 and 32GB RAM, now $1,187",
+      "link": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd412-on-an-1080p-gaming-pc-with-an-rtx-5060-and-32gb-ram-now-usd1-187-extra-5-percent-off-the-sale-price-on-this-budget-friendly-abs-cyclone-machine-with-a-10-core-intel-cpu-and-1tb-ssd",
+      "desc": "This pre-built ABS rig comes with a ten-core Intel Core i5-14400F CPU, an Nvidia GeForce RTX 5060 GP...",
+      "img": "https://cdn.mos.cms.futurecdn.net/dGZ6Amp6pn9e7bWheD9Uo6-1920-80.png"
+    },
+    {
+      "title": "Japanese researchers use AI to discover new materials for 60TB+ hard drives in just 14 experiments",
+      "link": "https://www.tomshardware.com/pc-components/hdds/japanese-researchers-use-ai-to-discover-new-materials-for-60tb-hard-drives-in-just-14-experiments-machine-learning-sifts-480-combinations-for-over-3-tbit-in2-magnetic-media",
+      "desc": "How AI can help to identify the right materials for next generation of hard drives.",
+      "img": "https://cdn.mos.cms.futurecdn.net/qKMoYjF2xb8PkjboYSaQ8j-1920-80.jpg"
+    },
+    {
+      "title": "AMD’s upcoming FSR Diamond might compete with DLSS 5",
+      "link": "https://www.tomshardware.com/pc-components/gpus/amds-upcoming-fsr-diamond-might-compete-with-dlss-5-amd-wants-to-give-gamers-affordable-photorealism-potentially-offering-neural-rendering-to-older-gpus",
+      "desc": "AMD's FSR Diamond potentially competes with DLSS 5 with neural rendering; let's hope it isn't as hor...",
+      "img": "https://cdn.mos.cms.futurecdn.net/YjtBVCNuum6BCZPuyuczxP-1920-80.jpg"
+    },
+    {
       "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
       "link": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
       "desc": "Over 300 companies have sent Nvidia chips into Russia, although most of them have only exported the ...",
       "img": "https://cdn.mos.cms.futurecdn.net/yosPLoq34bH7MmNchxwuse-1920-80.jpg"
-    },
-    {
-      "title": "Edifier Hecate G5 Max review: Battery for weeks",
-      "link": "https://www.tomshardware.com/peripherals/gaming-headsets/edifier-hecate-g5-max-review",
-      "desc": "The Edifier Hecate G5 Max offers quality sound and a giant battery at a reasonable price.",
-      "img": "https://cdn.mos.cms.futurecdn.net/WkWPmooVFnjEGPok5jkvLQ-1920-80.jpg"
-    },
-    {
-      "title": "U.S. nuclear missile base orders seven DJI drones despite Pentagon ban",
-      "link": "https://www.tomshardware.com/tech-industry/drones/u-s-nuclear-missile-base-orders-seven-dji-drones-despite-pentagon-ban-procurement-officer-wanted-specific-chinese-brand-to-make-up-red-force-for-counter-uas-training",
-      "desc": "The USAF will use the DJI drones to familiarize its security forces with their RF signature and flig...",
-      "img": "https://cdn.mos.cms.futurecdn.net/3YdUrxgScCGw6Y78xQGjbc-1920-80.png"
-    },
-    {
-      "title": "Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad",
-      "link": "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration",
-      "desc": "A new device called the EpiPad allows users to interact with their forearms for device control.",
-      "img": "https://cdn.mos.cms.futurecdn.net/X998RdnMhYhg8cjWfbBQFR-1920-80.jpg"
-    },
-    {
-      "title": "Steam game lets you build your own GPU from scratch",
-      "link": "https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic",
-      "desc": "It's an engineering game, a puzzle game, a logic game, a systems optimization game, and a factory si...",
-      "img": "https://cdn.mos.cms.futurecdn.net/EEK7bL7NumHZdi2ihHizWX-1920-80.png"
-    },
-    {
-      "title": "Homemade Pentium Pro-class PC released for Xilinx FPGA users",
-      "link": "https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake",
-      "desc": "An entire late-90s Pentium Pro-class PC has been built for users of Xilinx UltraScale+ FPGA boards.",
-      "img": "https://cdn.mos.cms.futurecdn.net/Eqxw6ZBg7BiNwJe2nryS4U-1920-80.jpg"
     }
   ],
   "crypto": [
+    {
+      "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
+      "link": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M71XK0AKCR5VV61ST5J6AGKW/cold-wallet-1.jpg"
+    },
+    {
+      "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
+      "link": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin recovered toward $50,000 after Sunday’s weekly close as the debate around crypto quantum att...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M32CF788SWBBCQ9G0KVD8FQK/article-covers-253627-bitcoin-bull-trap-bear-market-phase-middle-willy-woo-analyst-960x640.webp"
+    },
+    {
+      "title": "UK targets near-final tokenized securities framework by mid-2028",
+      "link": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The FCA will publish guidance on tokenized versions of existing securities in the first quarter of 2...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1KWG2BF4FVCFASCKG2BAG5D/peace-and-friendship-uk-1.jpg"
+    },
+    {
+      "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+      "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and wee...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2M5WQHM74XV1CTRDCQ9ZXS3/bitcoin-etf-4.jpg"
+    },
+    {
+      "title": "BN254 explained: What Ethereum’s warning means for crypto",
+      "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Dozens of crypto protocols, networks and developer tools currently or previously relied on BN254 in ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg"
+    },
     {
       "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
       "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the req...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96Z1J3CV893ZSX8XSEYEYZW/hi-irs-crypto-broker-rules-explained-1.jpg"
-    },
-    {
-      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-      "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest secur...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook.jpg"
-    },
-    {
-      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-      "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96K0GYCS8MRXPFTPDS193Y4/screenshot-2026-12-07-080840.jpg"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
-    },
-    {
-      "title": "Payward wins conditional OCC approval for US national trust bank",
-      "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The conditional approval marks progress toward establishing a federally regulated, bank-level custod...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95TT3FWP2QCF2ASF83GESQJ/hi-cryptocom-is-granted-conditional-approval-for-bank-trust-charter1.jpg"
-    },
-    {
-      "title": "France’s DeFi liability proposal could leave platforms paying",
-      "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, push...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg"
     }
   ],
   "various": [
+    {
+      "title": "OpenAI’s Mysterious Physical Product Is Reportedly Dots-Based",
+      "link": "https://gizmodo.com/openais-mysterious-physical-product-is-reportedly-dots-based-2000849531",
+      "desc": "Past rumors have said it's donut-shaped. And that it moves.",
+      "img": "https://gizmodo.com/app/uploads/2026/09/DotsImage-1280x853.jpg"
+    },
+    {
+      "title": "‘Spider-Man: Beyond the Spider-Verse’ Has a Stunning First Trailer",
+      "link": "https://gizmodo.com/spider-man-beyond-spider-verse-trailer-2000849374",
+      "desc": "Featuring the voices of Shameik Moore, Brian Tyree Henry, Oscar Isaac, Hailee Steinfeld, and more, i...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Beyond-Spider-Verse-group-1280x853.jpg"
+    },
     {
       "title": "New ‘Marvel’s Avengers’ Art Shows Heroes That Could’ve Been",
       "link": "https://gizmodo.com/new-marvels-avengers-art-shows-heroes-that-couldve-been-2000849494",
@@ -175,18 +187,6 @@
       "link": "https://gizmodo.com/oh-so-thats-how-ugly-sonic-got-into-the-chip-n-dale-movie-2000849486",
       "desc": "Once upon a time, the world couldn't stand Ugly Sonic, but then 'Chip n' Dale' helped make him a sta...",
       "img": "https://gizmodo.com/app/uploads/2026/12/ugly-sonic-chip-dale-1280x853.jpg"
-    },
-    {
-      "title": "The ‘SNL’ Amazon Christmas Parody Will Not Make You Laugh. Watch It Anyway",
-      "link": "https://gizmodo.com/the-snl-amazon-parody-will-not-make-you-laugh-watch-it-anyway-2000849492",
-      "desc": "Is there even anything funny about this?",
-      "img": "https://gizmodo.com/app/uploads/2026/12/snl-amazon-heap-1280x711.jpg"
-    },
-    {
-      "title": "The New ‘Vought Rising’ Trailer Is About Building a Super Nation",
-      "link": "https://gizmodo.com/the-new-vought-rising-trailer-wants-to-build-a-super-nation-2000849479",
-      "desc": "'Vought Rising' will wind back the clock to show how the world of 'The Boys' got so messed up and fu...",
-      "img": "https://gizmodo.com/app/uploads/2026/05/jensen-ackles-vought-rising-prime-video-1280x854.jpg"
     }
   ]
 }
