@@ -39,6 +39,24 @@
   ],
   "movies": [
     {
+      "title": "Netflix’s In A Holidaze Has A Major Surprise Cameo, And There’s A BTS Detail I Can't Get Over",
+      "link": "https://www.cinemablend.com/streaming-news/netflix-in-a-holidaze-has-adam-sandler-cameo-bts-detail",
+      "desc": "Talk about Christmas magic!",
+      "img": "https://cdn.mos.cms.futurecdn.net/tr4n4RV6nsu4o66KgTa5K3-1920-80.jpg"
+    },
+    {
+      "title": "NFL On Fox Gave Terry Bradshaw The Madden Movie Treatment (Using A Completely Different Biopic)",
+      "link": "https://www.cinemablend.com/television/nfl-on-fox-gave-terry-bradshaw-madden-movie-treatment-using-i-play-rocky",
+      "desc": "I didn't see this coming, but I don't hate it.",
+      "img": "https://cdn.mos.cms.futurecdn.net/wwMW86X56PDWgGLuV7jZXn-1920-80.jpg"
+    },
+    {
+      "title": "I Know There Were Star Wars Hot Takes After The Starfighter Footage Dropped, But What Does The Director Think?",
+      "link": "https://www.cinemablend.com/movies/star-wars-starfighter-director-shawn-levy-responds-hot-takes-trailer",
+      "desc": "Shawn Levy has entered the chat.",
+      "img": "https://cdn.mos.cms.futurecdn.net/KzVMRaXoNNBZynSBiiNMaV-1920-80.jpg"
+    },
+    {
       "title": "This Video Of Harrison Ford Being Asked If He’s In Avengers: Doomsday Has Me Cracking Up",
       "link": "https://www.cinemablend.com/movies/video-harrison-ford-being-asked-about-avengers-doomsday-funny",
       "desc": "The actor's interview answers remain undefeated.",
@@ -55,24 +73,6 @@
       "link": "https://www.cinemablend.com/movies/the-hunger-games-strong-box-office-run-continues-question-franchise-future",
       "desc": "Its staying power is undeniable.",
       "img": "https://cdn.mos.cms.futurecdn.net/R95RCdzvgshDZGUXBdcA2X-1920-80.jpg"
-    },
-    {
-      "title": "We’d Love To See Florence Pugh As A 007 Villain, And Bond 26’s Director Just Weighed In",
-      "link": "https://www.cinemablend.com/movies/florence-pugh-007-villain-request-got-response-james-bond-26-director",
-      "desc": "Could Pugh become Bond’s next big baddie?",
-      "img": "https://cdn.mos.cms.futurecdn.net/Th4zqY95AWgNfDkBuLW9P7-1920-80.jpg"
-    },
-    {
-      "title": "I Finally Watched The Live-Action Moana, And My Biggest Issue Wasn't The Rock's Wig",
-      "link": "https://www.cinemablend.com/movies/i-finally-watched-live-action-moana-my-biggest-issue-wasnt-the-rocks-wig",
-      "desc": "Hear me out about Moana.",
-      "img": "https://cdn.mos.cms.futurecdn.net/VqoZ5Cuk3kvmNFzCmzftLe-1920-80.jpg"
-    },
-    {
-      "title": "Our First Look At Road House 2 Is All Jake Gyllenhaal Shirtless And Covered In Bruises",
-      "link": "https://www.cinemablend.com/streaming-news/first-look-road-house-2-jake-gyllenhaal-shirtless-bruised",
-      "desc": "Back and better than ever!",
-      "img": "https://cdn.mos.cms.futurecdn.net/B8RoFz7beCTRiS7rWureWn-1920-80.jpg"
     }
   ],
   "tech": [
@@ -115,6 +115,24 @@
   ],
   "crypto": [
     {
+      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the req...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96Z1J3CV893ZSX8XSEYEYZW/hi-irs-crypto-broker-rules-explained-1.jpg"
+    },
+    {
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest secur...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook.jpg"
+    },
+    {
+      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96K0GYCS8MRXPFTPDS193Y4/screenshot-2026-12-07-080840.jpg"
+    },
+    {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
@@ -131,24 +149,6 @@
       "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, push...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg"
-    },
-    {
-      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-      "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Regulations went into effect last December to address concerns about children’s health.",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95F0MX1166SFQPZ12FXWFD1/judge-hammer-regulation-court-law-judgment-australia.jpg"
-    },
-    {
-      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-      "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The AI companies said mathematical weaknesses have always existed and backed faster transition to po...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg"
-    },
-    {
-      "title": "Binance announces post-quantum upgrade for blockchain security",
-      "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg"
     }
   ],
   "various": [
