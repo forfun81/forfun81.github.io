@@ -1,6 +1,12 @@
 {
   "games": [
     {
+      "title": "Collectibles Now Make Up More Than Half Of GameStop’s Retail Sales",
+      "link": "https://www.gamespot.com/articles/collectibles-now-make-up-more-than-half-of-gamestop-retail-sales/",
+      "desc": "GameStop has just released its third-quarter earnings results, posting higher-than-expected sales th...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/3757478-gamestop-2545014737.jpg?w=300"
+    },
+    {
       "title": "South Of Midnight TV Show Announced, Obamas Producing Via Higher Ground",
       "link": "https://www.gamespot.com/articles/south-of-midnight-tv-show-announced-obamas-producing-via-higher-ground/",
       "desc": "Compulsion Games has announced that its well-regarded action-adventure game South of Midnight has se...",
@@ -29,15 +35,21 @@
       "link": "https://www.gamespot.com/articles/sonys-all-digital-playstation-future-appears-irreversible-now-report/",
       "desc": "While we know Sony intends to kill off its physical disc production for PlayStation games in January...",
       "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Corncob-TV.jpg?w=300"
-    },
-    {
-      "title": "Samsung Now Lets You Play GTA 6 Without A Console",
-      "link": "https://www.gamespot.com/articles/samsung-now-lets-you-play-gta-6-without-a-console/",
-      "desc": "Just before The Game Awards kicks off and Rockstar Games' latest open-world crime sim likely sweeps ...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-image-1.jpg?w=300"
     }
   ],
   "movies": [
+    {
+      "title": "Did Pedro Pascal And Tony Gilroy Fight Over Mando Vs. Andor On The Set Of Behemoth? Yeah, Kind Of",
+      "link": "https://www.cinemablend.com/movies/did-pedro-pascal-tony-gilroy-fight-over-mando-vs-andor-on-the-set-of-behemoth",
+      "desc": "The galaxy far, far away inspires plenty of debates.",
+      "img": "https://cdn.mos.cms.futurecdn.net/85vEcuLP4qeyJYZ8Vz97HK-1920-80.jpg"
+    },
+    {
+      "title": "I've Already Been Bummed Amanda Seyfried Isn't In The Housemaid 2 Cast, But Wait A Second",
+      "link": "https://www.cinemablend.com/movies/bummed-amanda-seyfried-isnt-in-the-housemaid-2-cast-sydney-sweeney-freida-mcfadden",
+      "desc": "Are we in for another surprise Seyfried moment?",
+      "img": "https://cdn.mos.cms.futurecdn.net/FigvrRsQoQatDJWRMkk5GY-1920-80.png"
+    },
     {
       "title": "Natalie Portman Is Rattled By Jenna Ortega's Taste In Movies, And She's Not The Only One",
       "link": "https://www.cinemablend.com/movies/the-gallerist-natalie-portman-rattled-jenna-ortega-taste-movies-not-only-one",
@@ -61,132 +73,120 @@
       "link": "https://www.cinemablend.com/movies/zack-snyder-elijah-wood-more-pay-tribute-frank-miller-after-death",
       "desc": "We've lost a pop culture icon.",
       "img": "https://cdn.mos.cms.futurecdn.net/DLtJBrTHoUKXf79M9fTPAJ-1920-80.jpg"
-    },
-    {
-      "title": "Behemoth!’s Director Explains The Film’s Ending, And Whether Or Not Viviana Ever Finds Out Who Her Father Is",
-      "link": "https://www.cinemablend.com/movies/behemoth-director-films-ending-whether-or-not-viviana-finds-her-father-pedro-pascal",
-      "desc": "I had some questions after watching Pedro Pascal's latest.",
-      "img": "https://cdn.mos.cms.futurecdn.net/oZeswvUzhpMCYaVa58objg-1920-80.jpg"
-    },
-    {
-      "title": "Move Over Rudy, People Have Some Big Feelings About David Corenswet’s Football Biopic Mr. Irrelevant",
-      "link": "https://www.cinemablend.com/movies/people-have-big-feelings-david-corenswet-football-biopic-mr-irrelevant",
-      "desc": "The upcoming football drama is getting some seriously emotional responses.",
-      "img": "https://cdn.mos.cms.futurecdn.net/5PQPuBdQWY3xqjigHRGAvL-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "Chinese electronics CEO indicted over claims he worked with Megaspeed to finance Nvidia chip smuggling",
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging",
-      "desc": "Shuwei “Sam” Shao, the CEO and owner of a Chinese electronics company, is accused of working with Me...",
-      "img": "https://cdn.mos.cms.futurecdn.net/YAxQQsbvwDfFaHJ7zGMocj-1920-80.jpg"
+      "title": "Save $470 on this 1080p gaming PC with an RTX 5060 and 32GB DDR5, now $1,329",
+      "link": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd470-on-this-1080p-gaming-pc-with-an-rtx-5060-and-32gb-ddr5-now-usd1-329-budget-friendly-abs-cyclone-aqua-rig-ships-with-20-core-intel-cpu-and-a-1tb-ssd",
+      "desc": "You can save $470 on this Newegg-made ABS Cyclone Aqua gaming PC right now, featuring an RTX 5060, I...",
+      "img": "https://cdn.mos.cms.futurecdn.net/gLcdawJVBHmM8ohPB4Ctjd-1920-80.png"
     },
     {
-      "title": "64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal",
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues",
-      "desc": "Despite catching 56 B300 AI servers, 74 units worth hundreds of millions of dollars were successfull...",
-      "img": "https://cdn.mos.cms.futurecdn.net/Uv5wjssM7zH4Bq9VGAsRV3-1920-80.jpg"
+      "title": "WD's TrackFlex hard drives switch between performance-killing SMR or faster CMR recording with just one command",
+      "link": "https://www.tomshardware.com/pc-components/hdds/wds-new-trackflex-hard-drives-switch-between-performance-killing-smr-or-faster-cmr-recording-with-just-one-command-up-to-25-percent-more-capacity-but-every-switch-erases-the-drive",
+      "desc": "WD’s TrackFlex lets data center hard drives switch between CMR and UltraSMR recording, with up to 25...",
+      "img": "https://cdn.mos.cms.futurecdn.net/RdoAEUcMw82uGCpZrYcZUh-1920-80.jpg"
     },
     {
-      "title": "Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huangs-open-weight-ai-push-not-a-sex-scandal-sparked-takedown-effort-open-source-pioneer-claims-eric-raymond-says-local-ai-is-openai-and-anthropics-worst-nightmare",
-      "desc": "Open source software legend ESR reckons that the very public takedown of Jensen Huang 'wasn't about ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/mVqGg4z9rqtVT8b8wFP3EE-1920-80.jpg"
+      "title": "Upgrade how you read Tom’s Hardware with our new free app and ad-free reading experience",
+      "link": "https://www.tomshardware.com/tech-industry/upgrade-how-you-read-toms-hardware-with-our-new-free-app-and-ad-free-reading-experience-subscribe-to-premium-to-unlock-a-wider-array-of-features-and-benefits",
+      "desc": "Earlier this year, we introduced the Tom’s Hardware App, and recently we introduced Tom’s Hardware P...",
+      "img": "https://cdn.mos.cms.futurecdn.net/aUA7HiHRZ93Ar67o4PRan9-1920-80.png"
     },
     {
-      "title": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak",
-      "link": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release",
-      "desc": "Intel's upcoming Core Ultra 9 4950K from the Nova Lake family has popped up on Geekbench, showing an...",
-      "img": "https://cdn.mos.cms.futurecdn.net/sQkjcrWci3QikXR5qNxa4d-1920-80.jpg"
+      "title": "AI trained on thousands of Counter-Strike 2 matches defeats Elite game bots using only human-visible info",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-trained-on-thousands-of-counter-strike-2-beats-the-highest-difficulty-bots-in-the-game-syte-80m-gaming-ai-sees-only-what-a-human-would-while-playing-and-has-realistic-reaction-times",
+      "desc": "Syte-80M, an 80-million-parameter AI, was trained on thousands of professional CS2 matches.",
+      "img": "https://cdn.mos.cms.futurecdn.net/8MqWQa7aWDeTp5YpmLoA8c-1920-80.jpg"
     },
     {
-      "title": "Cohesity’s new 430TB QLC flash appliance wants to supplant HDDs in the data center with a rapid all-flash array",
-      "link": "https://www.tomshardware.com/pc-components/ssds/cohesitys-new-430tb-qlc-flash-appliance-wants-to-supplant-hdds-in-the-data-center-with-a-rapid-all-flash-array-company-claims-new-cx10k-unit-can-restore-vms-five-times-faster-than-previous-generation-device",
-      "desc": "Cohesity’s CX10K pairs 14 QLC SSDs, primarily Micron’s 6600 ION, with two TLC drives for about 430TB...",
-      "img": "https://cdn.mos.cms.futurecdn.net/GaApRBvKnVQyVEjHYGvZDo-1920-80.png"
+      "title": "Developer tracks nearly 250 delivery drone passes in one day with do-it-yourself rooftop tracker, shares map of flights online — developer shares free live heatmap and flight-path replay",
+      "link": "https://www.tomshardware.com/maker-stem/developer-tracks-nearly-250-delivery-drone-passes-in-one-day-with-do-it-yourself-rooftop-tracker-shares-map-of-flights-online-developer-shares-free-live-heatmap-and-flight-path-replay",
+      "desc": "Daring developer designs dedicated delivery drone monitoring device for divining aircrafts' density ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/3YdUrxgScCGw6Y78xQGjbc-1920-80.png"
     },
     {
-      "title": "US data center capacity set to nearly double by 2028 despite bans and moratoriums",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included",
-      "desc": "The Dodge Momentum Index shows a nearly 26% increase year-on-year on non-residential building constr...",
-      "img": "https://cdn.mos.cms.futurecdn.net/cqnY8rTnqnhLpHddCA5qrn-1920-80.jpg"
+      "title": "AI lab develops generative AI for creating Minecraft worlds at block resolution",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it",
+      "desc": "Dream-Cubed is a serious attempt to bring generative AI technology to the world of interactive 3D en...",
+      "img": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
     }
   ],
   "crypto": [
     {
-      "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
-      "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money p...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BYZMHB4FCTH4X4ZJBGEX15/hi-how-to-buy-bitcoin-gamestop.jpg"
+      "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+      "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest l...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp"
+    },
+    {
+      "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+      "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off t...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SSXM07R00FXVHJM9C31XXF/wall-warning-hyperliquid-2.jpg"
+    },
+    {
+      "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+      "link": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain fo...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D2SN9NCSFS27DMFJWHABPG/hi-what-is-insider-trading-cboe-1.jpg"
+    },
+    {
+      "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+      "link": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M77HNTV6D5P7J0G2ASP711HK/hi-quantum-computer-and-ethereum.jpg"
+    },
+    {
+      "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+      "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5VG5FEK5DYH3VAXH3PE69X7/bitcoin-etf-7.jpg"
     },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
-    },
-    {
-      "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
-      "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png"
-    },
-    {
-      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-      "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B8TC1WPX89QJVY179NK6XS/hi-tether-swaps-usdt-to-the-bitcoin-network.png"
-    },
-    {
-      "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-      "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B64XCZ0QVXB43RPCR34Q1P/hi-how-330m-was-stolen-without-hacking-the-dark-power-of-social-engineering.png"
-    },
-    {
-      "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-      "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp"
     }
   ],
   "various": [
     {
-      "title": "Denis Villeneuve Feels Privileged to Have Completed a ‘Dune’ Trilogy",
-      "link": "https://gizmodo.com/denis-villeneuve-feels-privileged-to-have-completed-a-dune-trilogy-2000850076",
-      "desc": "io9 spoke with the incredible director, who'll next helm a James Bond film starring Robert Pattinson...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Denis-Villeneuve-Dune-3-interview-1280x853.jpg"
+      "title": "Even the New Pentagon Bill Beats Up on Nvidia",
+      "link": "https://gizmodo.com/even-the-new-pentagon-bill-beats-up-on-nvidia-2000850624",
+      "desc": "The compromise draft of the latest annual Pentagon policy bill contains restrictions that affect the...",
+      "img": "https://gizmodo.com/app/uploads/2026/11/jensen-huang-out-CEO-1280x853.jpg"
     },
     {
-      "title": "Crypto Gets 401(k) Approval Just in Time for Market Crash",
-      "link": "https://gizmodo.com/crypto-gets-401k-approval-just-in-time-for-market-crash-2000850437",
-      "desc": "So much for retiring.",
-      "img": "https://gizmodo.com/app/uploads/2026/03/FBI-John-Daghita-Crypto-Stockpile-US-Government-1280x854.jpg"
+      "title": "‘Scream 8’ Just Got More Interesting Now That We Know Who’s Directing",
+      "link": "https://gizmodo.com/scream-8-just-got-more-interesting-now-that-we-know-whos-directing-2000850547",
+      "desc": "'Scream 7' star Isabel May has also signed on to return as the daughter of Neve Campbell's Sidney Pr...",
+      "img": "https://gizmodo.com/app/uploads/2026/03/Scream-7-Isabel-May-1280x853.jpg"
     },
     {
-      "title": "Jordan Peele Is Finally Ready to Make His Next Movie",
-      "link": "https://gizmodo.com/jordan-peele-is-finally-ready-to-make-his-next-movie-2000850480",
-      "desc": "After a longer wait than expected, the director of 'Get Out,' 'Us,' and 'Nope' is ready to get behin...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Jordan-Peele-Nope-Imax-1280x853.jpg"
+      "title": "Trump’s CIA is Sharing Chinese Tech Secrets With U.S. AI Companies: Report",
+      "link": "https://gizmodo.com/trumps-cia-is-sharing-chinese-tech-secrets-with-u-s-ai-companies-report-2000850545",
+      "desc": "OpenAI, Anthropic, Google, Meta, and xAI, have reportedly been shown secret material.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/trump-tech-1280x829.jpg"
     },
     {
-      "title": "A Deadly Fungus Is Becoming More Common—and Learning How to Beat Our Drugs",
-      "link": "https://gizmodo.com/a-deadly-fungus-is-becoming-more-common-and-learning-how-to-beat-our-drugs-2000850391",
-      "desc": "Candida auris can cause severe, life-threating infections in people with weakened immune systems.",
-      "img": "https://gizmodo.com/app/uploads/2026/08/C.-auris-culture-1280x853.jpg"
+      "title": "Now That It’s Shutting Down, What Was Vevo Again?",
+      "link": "https://gizmodo.com/now-that-its-shutting-down-what-was-vevo-again-2000850564",
+      "desc": "What was the problem that was solved by watermarking music videos on YouTube?",
+      "img": "https://gizmodo.com/app/uploads/2026/12/alan-price-vevo-1280x852.jpg"
     },
     {
-      "title": "SEC Closed Inquiry Into Trump-Linked Crypto Firm World Liberty Financial Shortly After Inauguration",
-      "link": "https://gizmodo.com/sec-closed-inquiry-into-trump-linked-crypto-firm-world-liberty-financial-shortly-after-inauguration-2000850473",
-      "desc": "A former New York Federal Reserve bank examiner previously made the case that World Liberty’s WLFI i...",
-      "img": "https://gizmodo.com/app/uploads/2025/03/GettyImages-2198662835-1280x853.jpg"
+      "title": "‘The Batman’ Director Matt Reeves Signs a New Deal With Warner Bros.",
+      "link": "https://gizmodo.com/the-batman-director-matt-reeves-signs-a-new-deal-with-warner-bros-2000850548",
+      "desc": "And the timing of the three-year, first-look deal might have something to do with the recent change ...",
+      "img": "https://gizmodo.com/app/uploads/2026/10/Matt-Reeves-The-Batman-1280x853.jpg"
     },
     {
-      "title": "‘Blue Eye Samurai’ Season 2 Trailer Finds Mizu Pursuing Her ‘Religion of Revenge’ in London",
-      "link": "https://gizmodo.com/blue-eye-samurai-season-2-trailer-finds-mizu-pursuing-her-religion-of-revenge-in-london-2000850441",
-      "desc": "The Emmy-winning Netflix animated series starring Maya Erskine returns January 19.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Blue_Eye_Samurai_s2-1280x853.jpg"
+      "title": "The Company Behind That Massive Powdered Milk Recall Declined to Expand It When the FDA Asked",
+      "link": "https://gizmodo.com/the-company-behind-that-massive-powdered-milk-recall-declined-to-expand-it-when-the-fda-asked-2000850504",
+      "desc": "Powdered milk is used in a surprisingly large number of processed foods.",
+      "img": "https://gizmodo.com/app/uploads/2026/06/alfredo-sauce-shutterstock-1280x855.jpg"
     }
   ]
 }
