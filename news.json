@@ -39,6 +39,18 @@
   ],
   "movies": [
     {
+      "title": "James Cameron Goes Off About Report Claiming Disney ‘Lost’ Him, Wants To Correct ‘Most Egregious Error’",
+      "link": "https://www.cinemablend.com/movies/james-cameron-went-off-report-claiming-disney-lost-him-wants-correct-most-egregious-error",
+      "desc": "The director didn't hold back.",
+      "img": "https://cdn.mos.cms.futurecdn.net/aqkiLh7rvi7LUJ7MTtB5AT-1920-80.jpg"
+    },
+    {
+      "title": "Nathan Fielder Felt ‘More Fake’ Off Camera Than On While Making You Can See Everything. I Get Why",
+      "link": "https://www.cinemablend.com/movies/nathan-fielder-felt-more-fake-off-camera-while-making-you-can-see-everything",
+      "desc": "Fielder's documentary has been making countless headlines.",
+      "img": "https://cdn.mos.cms.futurecdn.net/xHbvgDntUCDG9wCv8kEok8-1920-80.jpg"
+    },
+    {
       "title": "I Was Today Years Old When I Learned David Corenswet Once (Adorably) Performed For Disney",
       "link": "https://www.cinemablend.com/theme-parks/i-learned-david-corenswet-adorably-performed-disney",
       "desc": "Someone get David Corenswet a movie musical immediately!",
@@ -61,56 +73,44 @@
       "link": "https://www.cinemablend.com/movies/simu-liu-really-does-not-have-full-confidence-in-how-avengers-doomsday-ends",
       "desc": "Being in the MCU offers unique issues.",
       "img": "https://cdn.mos.cms.futurecdn.net/tNas2dR2LuZBUzckM8YMMF-1920-80.jpg"
-    },
-    {
-      "title": "Timothée Chalamet's First Post-Dune Movie Involves A Reunion I’ve Been Hoping For",
-      "link": "https://www.cinemablend.com/movies/timothee-chalamet-first-post-dune-movie-reunion-luca-guadagnino-five-decembers",
-      "desc": "This is going to be good.",
-      "img": "https://cdn.mos.cms.futurecdn.net/5HuQZTeYULZVrckXdratWa-1920-80.jpg"
-    },
-    {
-      "title": "The Russos Just Walked Us Through How They Decide Who Gets Full And Partial Avengers Scripts (And Their Ruffalo Troll Is Brutal)",
-      "link": "https://www.cinemablend.com/movies/the-russos-walked-us-through-who-gets-full-partial-avengers-scripts-and-mark-ruffalo-troll",
-      "desc": "Shots fired, but he kinda deserves it.",
-      "img": "https://cdn.mos.cms.futurecdn.net/nJxk8pFEaPdxUfqi4hDTqd-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them",
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
-      "desc": "Nvidia CEO Jensen Huang says it will \"retain ownership\" of AI systems to prevent reselling to China.",
-      "img": "https://cdn.mos.cms.futurecdn.net/Ey4Af5Bz2NeY5XPKGS4GyL-1920-80.jpg"
+      "title": "Microsoft admits Task Manager might misreport CPU clocks after the November Windows update — bug affecting those who install KB5132057 is merely a reporting error and doesn't mean your processor is being throttled",
+      "link": "https://www.tomshardware.com/software/windows/microsoft-admits-task-manager-might-misreport-cpu-clocks-after-the-november-windows-update-bug-affecting-those-who-install-kb5132057-is-merely-a-reporting-error-and-doesnt-mean-your-processor-is-being-throttled",
+      "desc": "Microsoft has admitted that the Windows preview update KB5132057 has distorted Task Manager's CPU sp...",
+      "img": "https://cdn.mos.cms.futurecdn.net/4anTTNgHFuuWjPHmomjVSE-1920-80.jpg"
     },
     {
-      "title": "Elon Musk plans to build massive 64-foot-tall wall around Colossus AI data center power plant to reduce noise pollution",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china",
-      "desc": "The 64-foot-tall wall should help absorb and redirect some of the noise produced by the powerplant a...",
-      "img": "https://cdn.mos.cms.futurecdn.net/fDPWJLH4GWrvi6b3JjDFJ6-1920-80.jpg"
+      "title": "Read Tom's Hardware ad-free and dive into this week's Premium exclusives",
+      "link": "https://www.tomshardware.com/pc-components/ram/read-toms-hardware-ad-free-and-dive-into-this-weeks-premium-exclusives-flash-prices-drop-testing-memory-speeds-on-zen-5-ai-memory-offloading-and-qwen4-goes-local",
+      "desc": "We run through everything you might have missed on our Premium subscription service, including exten...",
+      "img": "https://cdn.mos.cms.futurecdn.net/eDsqkTFcgXAsRg2nFhco7Z-1920-80.jpg"
     },
     {
-      "title": "Discord rebuilt using Rust to reduce impact on PC resources and gaming performance",
-      "link": "https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu",
-      "desc": "Discord is getting rebuilt entirely in Rust, and it's currently in early access for Nitro members.",
-      "img": "https://cdn.mos.cms.futurecdn.net/EQME63hKkmVL362Ra75zcP-1920-80.jpg"
+      "title": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD's X3D",
+      "link": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
+      "desc": "The launch of Intel's next-gen processors looms large as an unreleased Core Ultra 9 4970K BFC breaks...",
+      "img": "https://cdn.mos.cms.futurecdn.net/qM75a6REUxCmkS35rmzitF-1920-80.jpg"
     },
     {
-      "title": "Linux-based media player brings native Dolby Vision and HDR10+ to PCs for 4K viewing",
-      "link": "https://www.tomshardware.com/software/linux/linux-based-media-player-brings-native-dolby-vision-and-hdr10-to-pcs-for-4k-viewing-supports-nvidia-amd-and-intel-graphics-also-supports-3d-playback-and-lossless-audio-pass-through",
-      "desc": "The project uses a PC's graphics hardware to process both layers of Dolby Vision Profile 7 video, po...",
-      "img": "https://cdn.mos.cms.futurecdn.net/g3J4kd3NhszBmeASvojmcN-1920-80.jpg"
+      "title": "Data centers consume 50% of Dublin's power as Ireland hits Europe's highest household electricity rates",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/data-centers-consume-50-percent-of-dublins-power-as-ireland-hits-europes-highest-household-electricity-rates-thousands-march-to-protest-being-held-to-ransom-as-rates-are-28-percent-higher-than-european-median-un-calls-grid-strain-a-cautionary-example",
+      "desc": "Irish families and households are reeling from increasing electricity costs associated with demand f...",
+      "img": "https://cdn.mos.cms.futurecdn.net/bPeyxdLZDtqAcaLScy22XC-1920-80.png"
     },
     {
-      "title": "Developer builds open-source emulator that supports 386, 486, and Pentium-era PCs with automatic game configuration",
-      "link": "https://www.tomshardware.com/video-games/retro-gaming/developer-builds-open-source-emulator-that-supports-386-486-and-pentium-era-pcs-with-automatic-game-configuration-geardox-brings-libretro-simplicity-and-real-developer-utility-to-classic-pc-gaming-emulation-on-ms-dos-windows-3-1-and-windows-95",
-      "desc": "The new PC emulator combines automatic game configuration with a comprehensive suite of optionally A...",
-      "img": "https://cdn.mos.cms.futurecdn.net/BgYsXYj3iBQYHjHP4nKwY9-1920-80.png"
+      "title": "Billionaire AI mogul Dario Amodei says he talks to his horse when making big decisions",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/billionaire-ai-mogul-dario-amodei-says-he-talks-to-his-horse-when-making-big-decisions-you-can-just-ask-them-what-they-think-and-read-the-expression-on-their-face",
+      "desc": "Billionaire AI mogul Dario Amodei is fond of animals and “consults” his horse for big decisions when...",
+      "img": "https://cdn.mos.cms.futurecdn.net/yBpJ9nEKBu7zxtHPhnQKBX-1920-80.jpg"
     },
     {
-      "title": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium",
-      "desc": "The Stampede data center in Temple, Texas, is one of the few projects that were reclassified and not...",
-      "img": "https://cdn.mos.cms.futurecdn.net/rqn39aj9hMqYUZdPPwgxYd-1920-80.jpg"
+      "title": "Corsair packs $1,000 64GB memory kit in crumpled paper and leaves it in mailbox",
+      "link": "https://www.tomshardware.com/pc-components/ram/corsair-packs-usd1-000-64gb-memory-kit-in-crumpled-paper-and-leaves-it-in-mailbox-carrier-drops-ddr5-in-mailbox-despite-absolutely-required-mandatory-in-person-signature",
+      "desc": "A Redditor says a Corsair Vengeance DDR5-6000 64GB memory kit ordered directly was left in their mai...",
+      "img": "https://cdn.mos.cms.futurecdn.net/wdcchc4B8R7Cnbv6y9DrLC-1920-80.jpg"
     }
   ],
   "crypto": [
@@ -119,6 +119,24 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong.jpg"
+    },
+    {
+      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+      "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MR8D4C06RDZHCMBPRPRBED/anthonyscaramucci1.jpg"
+    },
+    {
+      "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+      "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MFR9GHPC6KJ8BKNK83SWC2/hi-digitized-europe-the-shift-to-a-cashless-world-2.jpg"
     },
     {
       "title": "US lawmaker moves to block CFTC’s prediction market framework",
@@ -131,27 +149,33 @@
       "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border ...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KB9W1N5ZVW7BBHE41Q4PY6/hi-mining-map-2.png"
-    },
-    {
-      "title": "Ledger finds 7 more apps affected by private key vulnerability",
-      "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, follo...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9K0PM8835RMM2P6WBJVNGC1/hi-crypto-industry-reacts-to-ledgers-key-recovery-service-noting-both-good-and-bad-aspects.png"
-    },
-    {
-      "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-      "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JZ3B1ZZY8ADNZEYNA5ZV3W/hi-why-oil-rich-investors-are-pushing-bitcoins-next-liquidity-wave-960x640.webp"
-    },
-    {
-      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-      "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JV9FC824AWPEFVNASC1KQB/hi-goldman-sachs-and-bitcoin-etf-1.png"
     }
   ],
   "various": [
+    {
+      "title": "Okay, Static, Let’s Do This (Hopefully) One Last Time",
+      "link": "https://gizmodo.com/okay-static-lets-do-this-hopefully-one-last-time-2000851895",
+      "desc": "Between 'Injustice 3' and current and new comics, Static is having the moment fans have wanted for y...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/static-dc-hed-1280x853.jpg"
+    },
+    {
+      "title": "Employers in California Required to Announce AI-Based Layoffs Starting Jan. 1",
+      "link": "https://gizmodo.com/employers-in-california-required-to-announce-ai-based-layoffs-starting-jan-1-2000852008",
+      "desc": "How quickly will AI replace every human worker?",
+      "img": "https://gizmodo.com/app/uploads/2026/12/gavin-newsom-hollywood-1280x854.jpg"
+    },
+    {
+      "title": "How Many Dimensions Does the Universe Have—and How Many Do We Need?",
+      "link": "https://gizmodo.com/how-many-dimensions-does-the-universe-have-and-how-many-do-we-need-2000851812",
+      "desc": "We asked experts whether extra dimensions exist, whether we’ll ever detect them, and what they might...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/giz-asks-how-many-dimensions-top-1280x853.jpg"
+    },
+    {
+      "title": "Congress Votes to Let Trump Try to Trample the U.S. Copyright Office",
+      "link": "https://gizmodo.com/congress-votes-to-let-trump-try-to-trample-the-u-s-copyright-office-2000852049",
+      "desc": "The bill to avert a government shutdown gives Trump the authority to nominate a pro-AI copyright chi...",
+      "img": "https://gizmodo.com/app/uploads/2024/12/GettyImages-1754907256-1024x683.jpg"
+    },
     {
       "title": "Tesla Cybercab Leads Industry in Creepy Safety Tests",
       "link": "https://gizmodo.com/tesla-cybercab-leads-industry-in-creepy-safety-tests-2000851948",
@@ -163,30 +187,6 @@
       "link": "https://gizmodo.com/sounds-like-ahsoka-season-2-starts-with-a-bang-2000852022",
       "desc": "Rosario Dawson is teasing big things for the return of the 'Star Wars' show, which comes back Januar...",
       "img": "https://gizmodo.com/app/uploads/2026/12/Ahsoka-season-2-anakin-ghost-1280x853.jpg"
-    },
-    {
-      "title": "Trump’s Two Most Generic-Looking Guys Are Throwing Each Other Under the Nvidia Bus",
-      "link": "https://gizmodo.com/trumps-two-most-generic-looking-guys-are-throwing-each-other-under-the-nvidia-bus-2000851923",
-      "desc": "Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent each blame the other for ramp...",
-      "img": "https://gizmodo.com/app/uploads/2026/11/lutnick-and-bessent-1280x853.jpg"
-    },
-    {
-      "title": "OpenAI Really Wants You to Know Its New Model Doesn’t Suck",
-      "link": "https://gizmodo.com/openai-really-wants-you-to-know-its-new-model-doesnt-suck-2000851978",
-      "desc": "The company is trying to regain users' trust after its previous model, GPT-6.2 Astra, received scath...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/ChatGPT-Astra-6.3-1280x854.jpg"
-    },
-    {
-      "title": "Motorola Might Put Cameras in Earbuds Before Apple Does",
-      "link": "https://gizmodo.com/motorola-earbuds-built-in-camera-2000851916",
-      "desc": "A leaked image suggests the company could beat Apple to the punch with AI earbuds that can \"see.\"",
-      "img": "https://gizmodo.com/app/uploads/2025/04/motorola-moto-buds-loop-swarovski-edition-6-1280x854.jpg"
-    },
-    {
-      "title": "Congress Hid a Potential Encryption Killer in a 4,110-Page Defense Bill",
-      "link": "https://gizmodo.com/congress-hid-a-potential-encryption-killer-in-a-4110-page-defense-bill-2000851937",
-      "desc": "Nothing says national defense like a new reason to scan your personal data.",
-      "img": "https://gizmodo.com/app/uploads/2026/09/congress-technology-1280x858.jpg"
     }
   ]
 }
