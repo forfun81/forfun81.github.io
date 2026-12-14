@@ -39,6 +39,18 @@
   ],
   "movies": [
     {
+      "title": "Robert Downey Jr. Made A Key Tony Stark Point While Filming Iron Man, And I’m Glad Marvel Stuck With It",
+      "link": "https://www.cinemablend.com/movies/robert-downey-jr-made-tony-stark-point-filming-iron-man-marvel",
+      "desc": "It's a simple decision, but it made all the difference for Tony.",
+      "img": "https://cdn.mos.cms.futurecdn.net/JkyAfiP9Jz8SY27PADgHFQ-1920-80.jpg"
+    },
+    {
+      "title": "I Just Learned Matt Damon ‘Felt The Urge’ And Improvised A Key Line In The Odyssey",
+      "link": "https://www.cinemablend.com/movies/matt-damon-improvised-key-line-the-odyssey-penelope",
+      "desc": "Spoken like a true writer!",
+      "img": "https://cdn.mos.cms.futurecdn.net/3nAFwaWuRBGQakLCBnoQHN-1920-80.jpg"
+    },
+    {
       "title": "I Just Found Out The Real Reason Timothée Chalamet Shaved His Head For Dune: Part Three",
       "link": "https://www.cinemablend.com/movies/reason-timothee-chalamet-shaved-head-dune-part-three",
       "desc": "The death of an icon (Timothée Chalamet's hair).",
@@ -61,18 +73,6 @@
       "link": "https://www.cinemablend.com/movies/zendaya-cage-dress-anya-taylor-joy-bejeweled-top-dune",
       "desc": "The Dune women don't miss when it comes to fashion!",
       "img": "https://cdn.mos.cms.futurecdn.net/87iByHUMdcmRT2oxcgNNXQ-1920-80.jpg"
-    },
-    {
-      "title": "Why I Don't Think They Should Have Spoiled The Big Reveal In The How To Train Your Dragon 2 Trailer",
-      "link": "https://www.cinemablend.com/movies/why-dont-think-they-should-have-spoiled-big-reveal-how-to-train-your-dragon-2-trailer-cate-blanchett",
-      "desc": "Couldn't they have just saved this reveal for the actual movie?",
-      "img": "https://cdn.mos.cms.futurecdn.net/k9hUin5CdjMtd9C5op7W8Q-1920-80.jpg"
-    },
-    {
-      "title": "Andrew Garfield Is Still Out Here Addressing Spider-Man Rumors RIGHT Before Doomsday",
-      "link": "https://www.cinemablend.com/movies/andrew-garfield-still-addressing-spider-man-rumors-doomsday",
-      "desc": "He just can't avoid these Spidey questions.",
-      "img": "https://cdn.mos.cms.futurecdn.net/v2h8ozDBq3AmcsfnEfL8fc-1920-80.jpg"
     }
   ],
   "tech": [
@@ -115,43 +115,55 @@
   ],
   "crypto": [
     {
+      "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
+      "link": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and t...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SPW0BH4VEQKEHM4MMDRJRS/hi-china-bitcoins-1280x853.webp"
+    },
+    {
+      "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+      "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SNMB5YVF5RDY8PGH6CXG0Y/huge-bitcoin-walks-the-city.jpg"
+    },
+    {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     },
     {
-      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
-      "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "“For the average citizen, online sports betting is inescapable,” the report said.",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9QMT4QTYGX3B5HM4WQSCXC2/sports-fan-football-1.jpg"
+      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+      "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a dec...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9S5AQBX4H0YE6NE558PYVGY/hi-bitcoins-big-month-bitcoins-post-quantum-migration.jpg"
     },
     {
-      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-      "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg"
+      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+      "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on t...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RS9Y0FQVP5B4T3PRP2V3CE/hi-btc-price-recovery-is-slower-than-expected.jpg"
     },
     {
-      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-      "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg"
-    },
-    {
-      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-      "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong.jpg"
-    },
-    {
-      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-      "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MR8D4C06RDZHCMBPRPRBED/anthonyscaramucci1.jpg"
+      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RM9HFDN6GV4R72QHK0CCK1/pqai-oz-cover-1450x960.png"
     }
   ],
   "various": [
+    {
+      "title": "China’s Leaders Are Reportedly In Almost as Much Turmoil Over AI as Ours",
+      "link": "https://gizmodo.com/chinas-leaders-are-reportedly-in-almost-as-much-turmoil-over-ai-as-ours-2000852187",
+      "desc": "The chief rival to the U.S. isn't having a good time either.",
+      "img": "https://gizmodo.com/app/uploads/2026/09/trump-and-xi-2026-1280x853.jpg"
+    },
+    {
+      "title": "Lawsuit Filed Over 2025 Cool Ranch Doritos AI Incident",
+      "link": "https://gizmodo.com/lawsuit-filed-over-2025-cool-ranch-doritos-ai-incident-2000852199",
+      "desc": "The suit alleges that protocols weren't in place to prevent a chip bag from being mistaken for a gun...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/doritos-cool-ranch-1280x884.jpg"
+    },
     {
       "title": "‘Mass Effect’ May Still Have Some Kind of Future",
       "link": "https://gizmodo.com/mass-effect-may-still-have-some-kind-of-future-2000852113",
@@ -175,18 +187,6 @@
       "link": "https://gizmodo.com/charlie-cox-is-ready-for-his-daredevil-successor-2000852116",
       "desc": "Even if Marvel gets him back in the Daredevil suit a few more times, Cox wants to see what a new act...",
       "img": "https://gizmodo.com/app/uploads/2026/01/daredevil-bornagain2-1280x853.jpg"
-    },
-    {
-      "title": "OpenAI Has Reportedly Had a Bad Couple Months Business-Wise",
-      "link": "https://gizmodo.com/openai-has-reportedly-had-a-bad-couple-months-business-wise-2000852109",
-      "desc": "The company reportedly missed its fourth-quarter business product revenue goal by a whopping 42%.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/sam-altman-looking-pensively-downward-1280x853.jpg"
-    },
-    {
-      "title": "CD Projekt Red Says It Won’t Become a Hollywood-Brained Studio",
-      "link": "https://gizmodo.com/cd-projekt-red-says-it-wont-become-a-hollywood-brained-studio-2000852015",
-      "desc": "Despite what 'The Witcher IV' and 'Cyberpunk 2077' would have you think, CDPR isn't picking stars fo...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/witcher-4-lady-gaga-1280x853.jpg"
     }
   ]
 }
