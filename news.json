@@ -1,6 +1,18 @@
 {
   "games": [
     {
+      "title": "EA Changes Forever As It Becomes Savvy Entertainment Under Saudi Ownership",
+      "link": "https://www.gamespot.com/articles/ea-is-changing-forever-as-it-combines-with-saudi-arabia-even-more-to-become-savvy-entertainment/",
+      "desc": "The future of gaming giant Electronic Arts continues to take shape following the company's acquisiti...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/EAPIF-1.png?w=300"
+    },
+    {
+      "title": "Remedy Didn’t Want Control Resonant To Look Like Yet Another Open-World New York Game",
+      "link": "https://www.gamespot.com/articles/remedy-didnt-want-control-resonant-to-look-like-yet-another-open-world-new-york-game/",
+      "desc": "Even if you've never visited New York City, you've likely explored it through video games. Manhattan...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Control-Resonant-4.jpg?w=300"
+    },
+    {
       "title": "GTA 6 Gets A $10 Discount On PS5",
       "link": "https://www.gamespot.com/articles/gta-6-gets-a-10-discount-on-ps5/",
       "desc": "Rockstar's Grand Theft Auto 6 is the biggest game in the world right now, and it's also now on sale ...",
@@ -23,21 +35,27 @@
       "link": "https://www.gamespot.com/articles/a-new-halo-movie-is-on-the-way-but-its-not-what-you-think/",
       "desc": "A new Halo movie has been announced, but it's not the kind of movie that Peter Jackson tried to make...",
       "img": "https://www.gamespot.com/wp-content/uploads/2026/12/masterchief.png?w=300"
-    },
-    {
-      "title": "The Witcher 4’s Matthew Lewis Discusses His First Gaming Role And If He’s Team Triss Or Yennefer",
-      "link": "https://www.gamespot.com/articles/the-witcher-4s-matthew-lewis-discusses-his-first-gaming-role-and-if-hes-team-triss-or-yennefer/",
-      "desc": "The Witcher 4 features a celebrity cast, including Harry Potter actor Matthew Lewis in his first vid...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/ML.png?w=300"
-    },
-    {
-      "title": "KOTOR Remake Has No Game Pass Deal Or Release Window, Dev Clarifies",
-      "link": "https://www.gamespot.com/articles/kotor-remake-has-no-game-pass-deal-or-release-window-dev-clarifies/",
-      "desc": "A trailer for the Knights of the Old Republic remake that leaked ahead of schedule showed a 2027 rel...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/kotoremake.png?w=300"
     }
   ],
   "movies": [
+    {
+      "title": "I Love Gwyneth Paltrow’s Sweet Take On Robert Downey Jr. Teaching Her About The MCU",
+      "link": "https://www.cinemablend.com/movies/gwyneth-paltrow-sweet-take-on-robert-downey-jr-teaching-her-about-mcu",
+      "desc": "Tony and Pepper Potts forever.",
+      "img": "https://cdn.mos.cms.futurecdn.net/uDAuD6FAZZgV3BYKAXyAU8-1920-80.jpg"
+    },
+    {
+      "title": "LOTR Fans Are Already Throwing Out Nicknames For Avengers: Secret Wars Coinciding With The Hunt For Gollum",
+      "link": "https://www.cinemablend.com/movies/lotr-fans-already-throwing-out-nicknames-avengers-secret-wars-coinciding-the-hunt-for-gollum",
+      "desc": "We've got another double feature coming.",
+      "img": "https://cdn.mos.cms.futurecdn.net/4YgPwSuKLtD9xN7sNGHAdk-1920-80.jpg"
+    },
+    {
+      "title": "Marvel Studios Used MF DOOM'S Music In A Doomsday Teaser. Why That's A Big Deal",
+      "link": "https://www.cinemablend.com/superheroes/marvel-cinematic-universe/marvel-studios-used-mf-doom-music-in-doomsday-teaser-why-big-deal",
+      "desc": "\"Just remember ALL CAPS when you spell the man name.\"",
+      "img": "https://cdn.mos.cms.futurecdn.net/vAuMyFniMvz9Eih7mg4taE-1920-80.png"
+    },
     {
       "title": "I Can’t Believe Florence Pugh Got Robert Pattinson To Admit A Bit Of Twilight Lore Is Actually True",
       "link": "https://www.cinemablend.com/movies/florence-pugh-robert-pattinson-admit-twilight-lore-true-let-me-sign-never-think-songs",
@@ -55,71 +73,47 @@
       "link": "https://www.cinemablend.com/movies/james-gunn-hand-superman-david-corenswet-football-movie-mr-irrelevant-interview",
       "desc": "The Son of Krypton was on the actor's side.",
       "img": "https://cdn.mos.cms.futurecdn.net/xVwqM3sRAhXVdRdPGKVCYB-1920-80.png"
-    },
-    {
-      "title": "Aaron Taylor-Johnson’s Naked Werwulf Scenes Caused A Bit Of An, Erm, Package Problem",
-      "link": "https://www.cinemablend.com/movies/aaron-taylor-johnsons-naked-werwulf-scenes-package-problem",
-      "desc": "Well, this is certainly a unique problem to have.",
-      "img": "https://cdn.mos.cms.futurecdn.net/kWYeYbZRZ8e5i9z5x4BDJP-1920-80.jpg"
-    },
-    {
-      "title": "One Totally Weird Internet Thing Allegedly ‘Bugs’ Megan Fox About MGK’s Dating Dakota Johnson",
-      "link": "https://www.cinemablend.com/movies/weird-internet-thing-allegedly-bugs-megan-fox-mgk-dating-dakota-johnson",
-      "desc": "What does Machine Gun Kelly's ex think about it all?",
-      "img": "https://cdn.mos.cms.futurecdn.net/V9xqSxJyCqAvJASjLa7uSE-1920-80.jpg"
-    },
-    {
-      "title": "I Just Learned Tom Cruise Got Help From An Office Alum While Prepping For One Audition",
-      "link": "https://www.cinemablend.com/movies/tom-cruise-kate-flannery-office-alum-audition-prep-taps-before-fame",
-      "desc": "But did he get the part?",
-      "img": "https://cdn.mos.cms.futurecdn.net/jGohsSLc5CMH2rzb24Dt4m-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "The state of CXL in 2026: What’s in production, and what isn’t",
-      "link": "https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment",
-      "desc": "CXL memory expansion is in production at Meta and in preview at Microsoft, while Alibaba Cloud’s poo...",
-      "img": "https://cdn.mos.cms.futurecdn.net/fnd6SKsTXwQLYA9wU8BxcJ-1920-80.jpg"
+      "title": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam",
+      "desc": "The GPT-6.3 Astra model is guessing passwords and reassembling sensitive shredded documents just one...",
+      "img": "https://cdn.mos.cms.futurecdn.net/cBt2w967fXZTMoSCKBYzoY-1920-80.jpg"
     },
     {
-      "title": "Superheat touts prototype AI server that creates home hot water by generating inference tokens with two RTX 4090s",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform",
-      "desc": "Superheat's I2C appliance uses waste heat generated from AI inference on two RTX 4090s to help creat...",
-      "img": "https://cdn.mos.cms.futurecdn.net/pmsFT9awZK6KkFFXQwZez6-1920-80.png"
+      "title": "SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
+      "desc": "SK hynix reportedly intends to build a back-end plant in Japan, perhaps to develop next-generation a...",
+      "img": "https://cdn.mos.cms.futurecdn.net/9ohrPiR5R3bg9CdudYBDjE-1920-80.jpg"
     },
     {
-      "title": "AI agents at Anthropic now outnumber employees 8 to 1",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
-      "desc": "Improvements in AI performance and a new understanding of how AI agents work in groups have greatly ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/yw5MbtykwkPMNVVs6n2PwU-1920-80.jpg"
+      "title": "Stormcraft PC releases its latest Aether range of gaming PCs with a floating glass panoramic case",
+      "link": "https://www.tomshardware.com/desktops/gaming-pcs/stormcraft-pc-releases-its-latest-aether-range-of-gaming-pcs-with-a-floating-glass-panoramic-case-intel-and-amd-variants-available-with-nvidia-or-radeon-gpus",
+      "desc": "Stormcraft PC's latest range of Aether PCs features a panoramic floating glass case.",
+      "img": "https://cdn.mos.cms.futurecdn.net/ykDKM3SvdYHEdzEUv8sCHJ-1920-80.jpg"
     },
     {
-      "title": "Baseus Spacemate RD1 Plus 14-port USB-C dock review: Sleek design with dual HDMI ports, GbE, and a 1.5-inch status screen",
-      "link": "https://www.tomshardware.com/peripherals/docking-stations-hubs/baseus-spacemate-rd1-plus-14-port-usb-c-dock-review",
-      "desc": "The Spacemate RD1 Plus impresses with a solid design and a wealth of ports, including two HDMI ports...",
-      "img": "https://cdn.mos.cms.futurecdn.net/RYx6KmY7TgnsgwtEikJtKB-1920-80.jpg"
+      "title": "Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing",
+      "link": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says",
+      "desc": "These relationships highlighted the risks that Jensen Huang put on his security clearances.",
+      "img": "https://cdn.mos.cms.futurecdn.net/ACebk76sJXZfq9jQfL249T-1920-80.png"
     },
     {
-      "title": "US nuclear weapons lab is using China-made Bambu Lab 3D printers ahead of Pentagon ban",
-      "link": "https://www.tomshardware.com/3d-printing/us-nuclear-weapons-lab-is-using-china-made-bambu-lab-3d-printers-ahead-of-pentagon-ban-raises-questions-about-3d-printer-maker-bambu-lab-at-los-alamos-ahead-of-pentagon-ban-dod-also-sought-75-chinese-3d-printers-in-september",
-      "desc": "A report from Fox News has put a spotlight on the use of Bambu Lab 3D printers inside “important res...",
-      "img": "https://cdn.mos.cms.futurecdn.net/dVvunBwRfiVb2XDzKcXMVF-1920-80.png"
+      "title": "Nvidia may not be restarting RTX 3070 Ti production after all",
+      "link": "https://www.tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order",
+      "desc": "RTX 3070 Ti factory restart rumors may be false: a reputable Chinese hardware modder says incoming G...",
+      "img": "https://cdn.mos.cms.futurecdn.net/tfWBZZqGX9igb7KLpVrcMe-1920-80.jpg"
     },
     {
-      "title": "Hobbyist cracks predicting Russian Cold War-era Doomsday Radio using AI",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hobbyist-cracks-predicting-russian-cold-war-era-doomsday-radio-using-ai-llms-absorbed-3-759-logged-messages-and-1986-soviet-manual-but-message-meanings-remain-obscured",
-      "desc": "A defense tech expert used AI to predict messages broadcast by mysterious Russian radio station UVB-...",
-      "img": "https://cdn.mos.cms.futurecdn.net/g4GBgq7bUVpJEXFdXQfn6S-1920-80.jpg"
+      "title": "Tech engineer used an AI agent to complete an entire associate's degree 'without learning a single thing'",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tech-engineer-used-an-ai-agent-to-complete-an-entire-associates-degree-without-learning-a-single-thing-riley-walz-even-used-ai-assistance-to-dodge-one-on-one-instructor-meetings-meant-to-combat-cheating",
+      "desc": "Tech provocateur Riley Walz set out to find out how little work he could actually do in the pursuit ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/JhEhsXKBBg4CDijg8xHvk7-1920-80.png"
     }
   ],
   "crypto": [
-    {
-      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-      "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users lock...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Y8WRA2RA2W42RENSDEAH05/hi-dr-reichentals-digital-future-quantum-computing.jpg"
-    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -127,66 +121,72 @@
       "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     },
     {
-      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-      "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses w...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XNW2T14TR0GZQWCXKM58TK/to-the-moon-crypto-bitcoin.jpg"
+      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+      "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZAD2ERRQ2BQ0TP4C934GC3/hi-how-to-stake-ethereum-eth-7-steps-to-start-earning-rewards.jpg"
     },
     {
-      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF ind...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XG0QYEBFZGMX2DMHA0TF9W/hi-why-weisdomtree-needs-a-stablecoin-1.png"
+      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+      "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but c...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCFGTGJ66RY49229JVJSMN/hi-can-quantum-computers-mine-bitcoin-faster.jpg"
     },
     {
-      "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-      "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across se...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg"
+      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+      "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transfe...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z38KGDG022TNJQP326JRNK/hi-blockchain-based-voting-systems-have-potential-despite-security-concerns.jpg"
     },
     {
-      "title": "Bank of England lays out final terms for sterling stablecoins",
-      "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XGRRP6GN64XH04RTCZYX8X/bank-of-england-backdrop.png"
+      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+      "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million ST...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YZ6KK2H7PJKSZ2YEY3JA0M/11111111-2.png"
+    },
+    {
+      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+      "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analyst...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YTJGGNB3YX44HJRSSBEQG6/hi-what-bitcoins-funding-rate-really-tells-you-1.jpg"
     }
   ],
   "various": [
     {
-      "title": "Jensen Huang’s Reported Affair Tally Does Not Technically Budge Despite New Infidelity Report",
-      "link": "https://gizmodo.com/jensen-huangs-reported-affair-tally-does-not-technically-budge-despite-new-infidelity-report-2000853180",
-      "desc": "By Gizmodo's math, the minimum number of reported affairs stands at four.",
-      "img": "https://gizmodo.com/app/uploads/2026/11/jensen-huang-out-CEO-1280x853.jpg"
+      "title": "Watch the World of ‘Narnia: The Magician’s Nephew’ Come to Life",
+      "link": "https://gizmodo.com/watch-the-world-of-narnia-the-magicians-nephew-come-to-life-2000853141",
+      "desc": "A new featurette spotlights the creative process and careful details that bring Greta Gerwig's epic ...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Narnia_Magicians_Nephew_Aslan-1280x853.jpg"
     },
     {
-      "title": "You’ll Never Guess Why Wikipedia Needs Money More Than Usual",
-      "link": "https://gizmodo.com/youll-never-guess-why-wikipedia-needs-money-more-than-usual-2000853167",
-      "desc": "Just kidding. You've already guessed it.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/jimmy-wales-wikipedia-1280x935.jpg"
+      "title": "Zendaya Addresses the Potential Legacy of ‘Dune: Part Three’ and That Big ‘Odyssey’ Question",
+      "link": "https://gizmodo.com/zendaya-addresses-the-potential-legacy-of-dune-part-three-and-that-big-odyssey-question-2000853119",
+      "desc": "Anya Taylor-Joy also joined io9 to talk about Denis Villeneuve's 'Dune: Part Three,' in theaters thi...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Zendaya-Dune-3-Interview-1280x853.jpg"
     },
     {
-      "title": "How Bad Can a Champagne Cork Injury Get? Bad Enough to Detach a Retina",
-      "link": "https://gizmodo.com/how-bad-can-a-champagne-cork-injury-get-bad-enough-to-detach-a-retina-2000852845",
-      "desc": "People should always keep their champagne chilled and pointed away from others while opening it, doc...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Champagne-cork-and-bottle-1280x853.jpg"
+      "title": "David Leitch Rumored to Direct ‘Apex Legends’ Movie From Arrowverse Writer",
+      "link": "https://gizmodo.com/david-leitch-rumored-to-direct-apex-legends-movie-from-arrowverse-writer-2000853168",
+      "desc": "Plus, Duncan Jones' 'Rogue Trooper' gets a new trailer.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Apex-Legends-1280x853.jpg"
     },
     {
-      "title": "Trump Rejects Global AI ‘Overregulation,’ but Joint AI Guardrails With China Still on Table",
-      "link": "https://gizmodo.com/trump-rejects-global-ai-overregulation-but-joint-ai-guardrails-with-china-still-on-table-2000853115",
-      "desc": "The President said he will talk about AI regulation tonight with China's Xi Jinping.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/trump-g20-1280x853.jpg"
+      "title": "Backbone Neo Review: PlayStation Branding Is More Than a Coat of Paint",
+      "link": "https://gizmodo.com/backbone-neo-review-2000852930",
+      "desc": "Combine the Backbone Neo with a PlayStation headset, console, PC, and phone, and you have the best-o...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Backbone-Neo-review-10-1280x853.jpg"
     },
     {
-      "title": "‘Avengers: Doomsday’ Tests the Limits of the Marvel Formula",
-      "link": "https://gizmodo.com/avengers-doomsday-review-marvel-mcu-robert-downey-jr-2000852713",
-      "desc": "A propulsive first act can’t save an increasingly convoluted plot, despite some hard-hitting emotion...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-review-1280x853.jpg"
+      "title": "‘Rogue One’ Is a Perfectly Imperfect ‘Star Wars’ Story",
+      "link": "https://gizmodo.com/rogue-one-is-a-perfectly-imperfect-star-wars-story-2000849908",
+      "desc": "Much like how it was made, the legacy of 'Rogue One' and what it was is complicated.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/rogue-one-hed-1-1280x853.jpg"
     },
     {
-      "title": "AI Startup Claims Hundreds of Scientific Papers Used ‘Random’ Number Generators to Produce Data—Including One From a Nobel Prize Winner",
-      "link": "https://gizmodo.com/ai-startup-claims-hundreds-of-scientific-papers-used-random-number-generators-to-produce-data-including-one-from-a-nobel-prize-winner-2000853018",
-      "desc": "An interesting message from an interesting messager.",
-      "img": "https://gizmodo.com/app/uploads/2026/01/FMTpills-1280x853.jpg"
+      "title": "The Pentagon Reportedly Wants $50 Billion for AI Compute",
+      "link": "https://gizmodo.com/the-pentagon-reportedly-wants-50-billion-for-ai-compute-2000853190",
+      "desc": "The budget for AI as a weapon seems to be growing.",
+      "img": "https://gizmodo.com/app/uploads/2026/05/digital-pentagon-1280x791.jpg"
     }
   ]
 }
