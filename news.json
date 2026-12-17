@@ -39,40 +39,40 @@
   ],
   "movies": [
     {
+      "title": "Alan Cumming Requested One Change Be Made To His Romy And Michele Character For The Sequel",
+      "link": "https://www.cinemablend.com/movies/alan-cumming-one-change-romy-and-michele-character-sequel",
+      "desc": "Don't worry. Sandy is still rich.",
+      "img": "https://cdn.mos.cms.futurecdn.net/AfWCpxPAamqW2dKHFU9Hem-1920-80.jpg"
+    },
+    {
+      "title": "Jason Momoa Trained Hard For Dune. Then He Injured Himself In The Silliest Way",
+      "link": "https://www.cinemablend.com/movies/jason-momoa-trained-hard-dune-injured-silliest-way",
+      "desc": "This sounds like it hurt!",
+      "img": "https://cdn.mos.cms.futurecdn.net/nX2sWHfFg7nvKWJqRDMcXT-1920-80.jpg"
+    },
+    {
+      "title": "See Robert Pattinson’s A+ Reaction After Timothée Chalamet Was Asked About His Favorite Batman Film",
+      "link": "https://www.cinemablend.com/movies/robert-pattinson-reaction-timothee-chalamet-favorite-batman-film",
+      "desc": "I appreciate this kind of forwardness.",
+      "img": "https://cdn.mos.cms.futurecdn.net/uokkTopv8zshYJdYvwPADn-1920-80.jpg"
+    },
+    {
+      "title": "David Corenswet Had A Message For James Gunn After He Told Him About His DC Studios Exit",
+      "link": "https://www.cinemablend.com/movies/david-corenswet-message-james-gunn-dc-studios-exit-superman-man-of-tomorrow",
+      "desc": "He revealed what they talked about after the news broke.",
+      "img": "https://cdn.mos.cms.futurecdn.net/2LaRW5KEf5cjE7jEL5QFBj-1920-80.png"
+    },
+    {
+      "title": "I Can’t Believe There’s A Part 2 To This Dwayne Johnson And Kevin Hart Prank War",
+      "link": "https://www.cinemablend.com/movies/dwayne-johnson-kevin-hart-prank-war-part-2-tonight-show",
+      "desc": "Yes, a fanny pack was involved.",
+      "img": "https://cdn.mos.cms.futurecdn.net/GkaarrfZtBC2vZWMzmCkcJ-1920-80.jpg"
+    },
+    {
       "title": "I Thought Robert Downey Jr. Crushed It As Doctor Doom, But How Difficult Was It To Film Him In A Mask?",
       "link": "https://www.cinemablend.com/movies/i-thought-robert-downey-jr-crushed-doctor-doom-how-difficult-film-mask-russos-interview",
       "desc": "Doomsday's biggest name is hiding behind a mask.",
       "img": "https://cdn.mos.cms.futurecdn.net/vAuMyFniMvz9Eih7mg4taE-1920-80.png"
-    },
-    {
-      "title": "The Elizabeth Holmes Documentary Just Got Some Great News Regarding Its Oscar Chances",
-      "link": "https://www.cinemablend.com/movies/elizabeth-holmes-documentary-just-got-some-great-news-regarding-oscar-chances-you-can-see-everything",
-      "desc": "Just how many nominations could it get?",
-      "img": "https://cdn.mos.cms.futurecdn.net/uC4na8k966LyKpcRbFsDb8-1920-80.jpg"
-    },
-    {
-      "title": "The Absolutely Insane Amount Of Work Law Roach Went To To Land Zendaya’s Iridescent Dune Look",
-      "link": "https://www.cinemablend.com/movies/insane-amount-work-law-roach-zendaya-iridescent-dune-part-three-look",
-      "desc": "Thank goodness he was so committed.",
-      "img": "https://cdn.mos.cms.futurecdn.net/eGPPPapvrau88A4Rs2wCm9-1920-80.jpg"
-    },
-    {
-      "title": "I Love How ASL And Jar Jar Binks Helped Inspire The Things’ Language In The Cat In The Hat",
-      "link": "https://www.cinemablend.com/movies/how-asl-jar-jar-binks-ahmed-best-things-language-the-cat-in-the-hat-exclusive-clip",
-      "desc": "Learn a Thing or two about these guys.",
-      "img": "https://cdn.mos.cms.futurecdn.net/iaV9yaK7duMdHv7MqUhebL-1920-80.jpg"
-    },
-    {
-      "title": "Avengers Fans Found Out You Need A Premium Ticket For Post-Credits, & There Are A LOT Of Feelings",
-      "link": "https://www.cinemablend.com/movies/avengers-fans-found-out-you-need-a-premium-ticket-for-post-credits-and-there-are-a-lot-of-feelings",
-      "desc": "Reportedly, a post-credits scene will be exclusive to certain screenings, and Marvel fans have thoug...",
-      "img": "https://cdn.mos.cms.futurecdn.net/buv3RVaQycTtk9L6rLmTyd-1920-80.jpg"
-    },
-    {
-      "title": "I Don’t Think These Starfighter Comments Were Meant To Be A Shot At Marvel (But It Still Reads Like It)",
-      "link": "https://www.cinemablend.com/movies/i-dont-think-starfighter-comments-meant-to-be-shot-at-marvel-still-reads-like-it-shawn-levy",
-      "desc": "Shawn Levy's comments are turning heads.",
-      "img": "https://cdn.mos.cms.futurecdn.net/3684fk7SKJ6suWL9Ak3xsd-1920-80.jpg"
     }
   ],
   "tech": [
@@ -115,6 +115,24 @@
   ],
   "crypto": [
     {
+      "title": "SEC staff says certain DeFi lending activities don’t require registration",
+      "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg"
+    },
+    {
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank cha...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
       "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
       "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition coul...",
@@ -131,27 +149,33 @@
       "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery p...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0396RYF4JV8SZZPG2VMSMC/crypto-winter-frozen-icy-freeze-cold2.png"
-    },
-    {
-      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-      "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s sh...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZZ83GMFKPSY7DRB1WFJDQW/hi-gemini-review-2025-secure-regulated-and-feature-rich.png"
-    },
-    {
-      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-      "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shif...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0C5QPNJ1E7M5F26ZGDGQT8/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin-2.png"
-    },
-    {
-      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-      "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside ren...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZPZVE7DED0HDMVZXDX5VA9/analysic-analytics-coat-of-arms-red-bear-bitcoin-1.jpg"
     }
   ],
   "various": [
+    {
+      "title": "Senate Passes Its Own Version of Chinese Car Ban",
+      "link": "https://gizmodo.com/senate-passes-its-own-version-of-chinese-car-ban-2000853689",
+      "desc": "We're one step closer to a ban on Chinese cars until 2042.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/BYD-2025-1280x853.jpg"
+    },
+    {
+      "title": "‘Paradise’ Season 3 Reveals a Few Hints and a Return Date",
+      "link": "https://gizmodo.com/paradise-season-3-reveals-a-few-hints-and-a-return-date-2000853675",
+      "desc": "The Hulu thriller will get even more into 'apocalyptic sci-fi' in its final season, according to cre...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Paradise_S2_Xavier-1280x853.jpg"
+    },
+    {
+      "title": "Please Just Eat Some Fruit, Sprawling International Team of Medical Experts Implores Public",
+      "link": "https://gizmodo.com/please-just-eat-some-fruit-sprawling-international-team-of-medical-experts-implore-public-2000853640",
+      "desc": "Decades of global dietary data confirm it: 99% of people won’t eat fruit to save their lives.",
+      "img": "https://gizmodo.com/app/uploads/2026/04/Fresh-fruit-and-veggies-1280x853.jpg"
+    },
+    {
+      "title": "How Will We Know When the AI Bubble Has Burst?",
+      "link": "https://gizmodo.com/how-will-we-know-when-the-ai-bubble-has-burst-2000853017",
+      "desc": "Everyone's waiting for the AI bubble to pop. A prediction market says it already has.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/GettyImages-1132639483-1280x854.jpg"
+    },
     {
       "title": "Hirokazu Kore-eda’s ‘Look Back’ Is a Charming but Subdued Live-Action Adaptation",
       "link": "https://gizmodo.com/hirokazu-kore-edas-look-back-is-a-charming-but-subdued-live-action-adaptation-2000853457",
@@ -163,30 +187,6 @@
       "link": "https://gizmodo.com/meta-will-soon-limit-teens-to-two-hours-of-social-media-daily-2000853460",
       "desc": "The company is urging YouTube and TikTok to do the same.",
       "img": "https://gizmodo.com/app/uploads/2026/12/child-phone-1280x853.jpg"
-    },
-    {
-      "title": "Google’s Attempt to Force AI on Students Turns Into a Billion-Dollar Boondoggle",
-      "link": "https://gizmodo.com/googles-attempt-to-force-ai-on-students-turns-into-a-billion-dollar-boondoggle-2000853565",
-      "desc": "Google insisted schools couldn't have Search without AI. A record $1 billion FTC settlement apparent...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/student-google-1280x853.jpg"
-    },
-    {
-      "title": "Apple’s Vision Pro Could Not Survive This Awful Year for VR",
-      "link": "https://gizmodo.com/apple-vision-pro-no-stock-apple-stores-2000853614",
-      "desc": "Nobody is buying Apple's $3,700 mixed reality headset. So what’s next?",
-      "img": "https://gizmodo.com/app/uploads/2025/10/Apple-Vision-Pro-M5-08-1280x853.jpg"
-    },
-    {
-      "title": "SpaceXSI Admits to ‘Ongoing’ Air Pollution Violations at Its Colossus 2 Data Center",
-      "link": "https://gizmodo.com/spacexsi-admits-to-ongoing-air-pollution-violations-at-its-colossus-2-data-center-2000853275",
-      "desc": "One of the facility's gas turbines repeatedly exceeded nitrogen oxide pollution limits for at least ...",
-      "img": "https://gizmodo.com/app/uploads/2026/05/Colossus-2-1280x853.jpg"
-    },
-    {
-      "title": "New York Governor Plans to Destroy State’s Surveillance Pricing Bill: Report",
-      "link": "https://gizmodo.com/new-york-governor-plans-to-destroy-states-surveillance-pricing-bill-report-2000853530",
-      "desc": "Kathy Hochul's version would reportedly create exemptions for gambling companies and anything define...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/kathy-hochul-1280x854.jpg"
     }
   ]
 }
