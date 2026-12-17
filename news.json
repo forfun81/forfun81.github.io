@@ -1,6 +1,30 @@
 {
   "games": [
     {
+      "title": "Clair Obscur’s Live Concert Sold Out An 81,338-Seat Arena, So It’s Getting Another Date",
+      "link": "https://www.gamespot.com/articles/clair-obscurs-live-concert-sold-out-an-81338-seat-arena-so-its-getting-another-date/",
+      "desc": "After announcing last week during The Game Awards that Clair Obscur: Expedition 33 will be doing wha...",
+      "img": "https://www.gamespot.com/wp-content/uploads/original/1624/16240817/4545867-clair-obscur-landscape.jpg?w=300"
+    },
+    {
+      "title": "China’s GTA 6 Ban Expands After Taiwan Flag Controversy",
+      "link": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
+      "desc": "GTA 6 might be banned in China, but that doesn't mean that it's impossible to purchase. But livestre...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/1a284d0865d55-screenshotUrl.jpg?w=300"
+    },
+    {
+      "title": "Witcher 4 Dev “In Awe” Of GTA 6, Won’t Try To Replicate It",
+      "link": "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/",
+      "desc": "The Witcher 4's narrative director is \"in awe\" of what Rockstar Games achieved with Grand Theft Auto...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/w4.png?w=300"
+    },
+    {
+      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The First",
+      "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+      "desc": "The Epic Games Store continues to give away a free game each week, and this week's offering is anoth...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/06/My-Time-at-Sandrock.jpg?w=300"
+    },
+    {
       "title": "Dinosaur Santa Returns In Ark: Survival Ascended For The Holidays",
       "link": "https://www.gamespot.com/articles/dinosaur-santa-returns-in-ark-survival-ascended-for-the-holidays/",
       "desc": "The holidays are upon us, and that means dinosaur Santa Claus is returning to the popular game Ark: ...",
@@ -11,109 +35,103 @@
       "link": "https://www.gamespot.com/articles/sony-has-a-surprisingly-disgusting-way-of-making-sure-ps5-consoles-work/",
       "desc": "When you buy a video game console, you expect it to work right out of the box. The PlayStation 5 pre...",
       "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Sony-dust.jpg?w=300"
-    },
-    {
-      "title": "The Rock Would Love To Be In A GTA Movie, But Will It Ever Happen?",
-      "link": "https://www.gamespot.com/articles/the-rock-would-love-to-be-in-a-gta-movie-but-will-it-ever-happen/",
-      "desc": "Actor Dwayne \"The Rock\" Johnson has said he would \"run towards the opportunity\" to be in a Grand The...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/jumanji.png?w=300"
-    },
-    {
-      "title": "GTA 6 And Zelda Basically Carried The US Gaming Industry Through November",
-      "link": "https://www.gamespot.com/articles/gta-6-and-zelda-basically-carried-the-us-gaming-industry-through-november/",
-      "desc": "Grand Theft Auto 6 being the best-selling game of the year is news as surprising as finding out wate...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Zelda_6ffbc0.jpg?w=300"
-    },
-    {
-      "title": "Marathon Is Getting A Free Version, Which Seems Like A Pretty Good Idea",
-      "link": "https://www.gamespot.com/articles/marathon-is-getting-a-free-version-which-seems-like-a-pretty-good-idea/",
-      "desc": "Bungie is gearing up to give Marathon a big push next year, and to entice even more people to Tau Ce...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/09/Marathon-runner.jpg?w=300"
-    },
-    {
-      "title": "Halo 2 And 3 Veteran Returns To Franchise For Next Game As Halo Studios Boss Leaves",
-      "link": "https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/",
-      "desc": "Following the announcement that Activision had brought on Methodical Games to make the next Halo gam...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/HaloGame.png?w=300"
     }
   ],
   "movies": [
     {
-      "title": "Simu Liu Finally Spoke Out After The Internet Spent Days Figuring Out Which Marvel Star He And Anthony Mackie Hate",
-      "link": "https://www.cinemablend.com/movies/simu-liu-spoke-out-internet-figuring-out-which-marvel-star-anthony-mackie-hate",
-      "desc": "Fans have been having a field day with this.",
-      "img": "https://cdn.mos.cms.futurecdn.net/graa9dWy8JvsQ7EBennbiF-1920-80.jpg"
+      "title": "I Loved Hallmark’s Movie Inspired By A Holiday Song, And I Have Ideas For More",
+      "link": "https://www.cinemablend.com/movies/love-hallmark-snow-globe-town-inspired-holiday-song-ideas-taylor-swift-katy-perry",
+      "desc": "Someone get Hallmark on the phone.",
+      "img": "https://cdn.mos.cms.futurecdn.net/PofWPbCtjSNVeycoK3BVSV-1920-80.png"
     },
     {
-      "title": "I’ve Been Wondering How Spaceballs 2 Parodies Recent Star Wars Movies. Thank Gad For Josh Gad",
-      "link": "https://www.cinemablend.com/movies/wondering-spaceballs-2-parodies-recent-star-wars-movies-josh-gad",
-      "desc": "How are they awakening the Force...I mean, the Schwartz?",
-      "img": "https://cdn.mos.cms.futurecdn.net/jSJZYsCHKg98HZP5HHmoEg-1920-80.jpg"
+      "title": "See Dune's Anya Taylor-Joy Bravely Stick Her Hand In The NSFW Popcorn Bucket (With A Florence Pugh Assist)",
+      "link": "https://www.cinemablend.com/movies/dune-part-three-anya-taylor-joy-bravely-stick-hand-nsfw-popcorn-bucket-florence-pugh",
+      "desc": "The popcorn bucket might be the scariest thing ever!",
+      "img": "https://cdn.mos.cms.futurecdn.net/m6sgTeNRHSgsXJzEJceUe9-1920-80.jpg"
     },
     {
-      "title": "A Quiet Place 3 Star Got A ‘Rude Awakening’ On Set (But The Reason Makes Me Pumped For The Film)",
-      "link": "https://www.cinemablend.com/movies/a-quiet-place-3-star-got-rude-awakening-on-set-reason-makes-me-pumped-jack-oconnell",
-      "desc": "Bring on the threequel action!",
-      "img": "https://cdn.mos.cms.futurecdn.net/PFWmshWfoiQnRwDX2gQx8R-1920-80.jpg"
+      "title": "Violent Night 2’s Director Used The Oldest Scheme In Hollywood To Get One Kill Into The Movie",
+      "link": "https://www.cinemablend.com/movies/violent-night-2-director-studio-notes",
+      "desc": "Sometimes you just gotta play the long game.",
+      "img": "https://cdn.mos.cms.futurecdn.net/pfH7kNqkwzEp68gHjuoD44-1920-80.jpg"
     },
     {
-      "title": "This Christmas Movie Crossword Puzzle Is All About Villains",
-      "link": "https://www.cinemablend.com/movies/christmas-movie-quiz-villains-crossword-puzzle",
-      "desc": "The naughty list has entered the chat.",
-      "img": "https://cdn.mos.cms.futurecdn.net/EpLr3sLy6wDaNoerrpTS6h-1920-80.jpg"
+      "title": "The Avengers: Doomsday Reviews Aren’t What Fans Hoped, But The Ones From Top Critics Are Especially Brutal",
+      "link": "https://www.cinemablend.com/movies/avengers-doomsday-reviews-not-what-fans-hoped-top-critics-legacy-journalism-brutal-channing-tatum",
+      "desc": "Oh wow.",
+      "img": "https://cdn.mos.cms.futurecdn.net/skTjqHsDEhgZEiM5yPwMnY-1920-80.jpg"
     },
     {
-      "title": "Alan Cumming Requested One Change Be Made To His Romy And Michele Character For The Sequel",
-      "link": "https://www.cinemablend.com/movies/alan-cumming-one-change-romy-and-michele-character-sequel",
-      "desc": "Don't worry. Sandy is still rich.",
-      "img": "https://cdn.mos.cms.futurecdn.net/AfWCpxPAamqW2dKHFU9Hem-1920-80.jpg"
+      "title": "Dune & Doomsday Are Gonna Make A Billion Opening Weekend. So, What's The Fine Print?",
+      "link": "https://www.cinemablend.com/movies/dune-part-three-avengers-doomsday-make-billion-opening-weekend-what-fine-print",
+      "desc": "It could be a historic weekend at the box office, but the numbers tell a complicated story.",
+      "img": "https://cdn.mos.cms.futurecdn.net/XTgZYwTosio3VtsMVV9J8m-1920-80.jpg"
     },
     {
-      "title": "Jason Momoa Trained Hard For Dune. Then He Injured Himself In The Silliest Way",
-      "link": "https://www.cinemablend.com/movies/jason-momoa-trained-hard-dune-injured-silliest-way",
-      "desc": "This sounds like it hurt!",
-      "img": "https://cdn.mos.cms.futurecdn.net/nX2sWHfFg7nvKWJqRDMcXT-1920-80.jpg"
+      "title": "Karen Gillan Stunned In A Green Dress With A Plunging Neckline That’s Perfect For Jumanji",
+      "link": "https://www.cinemablend.com/movies/karen-gillan-stunned-in-green-dress-plunging-neckline-perfect-for-jumanji",
+      "desc": "And the leaf shawl is perfect, too.",
+      "img": "https://cdn.mos.cms.futurecdn.net/dmQsY9BwzmgsWpRwR3GLVm-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs",
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
-      "desc": "The theft has been going on for months and even involved employees working directly on the productio...",
-      "img": "https://cdn.mos.cms.futurecdn.net/jBucZjroVBQrZ2kdWyG5bb-1920-80.png"
+      "title": "LG's 45-inch 5K Tandem OLED pumps peak brightness to 1700 nits",
+      "link": "https://www.tomshardware.com/monitors/gaming-monitors/lgs-45-inch-tandem-oled-pumps-peak-brightness-to-1700-nits-ultragear-45gx950c-boasts-5k2k-resolution-and-an-ai-powered-assistant",
+      "desc": "LG's UltraGear 45GX950C features a Tandem OLED panel with a 5K2K resolution and 165 Hz refresh rate",
+      "img": "https://cdn.mos.cms.futurecdn.net/FBHWqrr8PnKmMtDVMCC88k-1920-80.jpg"
     },
     {
-      "title": "AceMagic Retro X5 2026 review: modern Ryzen muscle hides in a nostalgic plastic case",
-      "link": "https://www.tomshardware.com/desktops/mini-pcs/acemagic-retro-x5-2026-review",
-      "desc": "AceMagic has rejigged its Retro X5 NES-a-like mini PC, powering it with an AMD Ryzen AI 9 365 this t...",
-      "img": "https://cdn.mos.cms.futurecdn.net/EEp3qs6peojBimGsHEb4SY-1920-80.jpg"
+      "title": "Grand Theft Auto and Ocarina of Time broke video game records in November, spending hits $7.13 billion",
+      "link": "https://www.tomshardware.com/video-games/grand-theft-auto-and-ocarina-of-time-broke-video-game-records-in-november-spending-hits-usd7-13-billion-gta-vi-dethrones-avengers-endgame-as-highest-grossing-entertainment-launch-of-all-time",
+      "desc": "Video game sales rebounded after an otherwise stagnant year due to the launch of Grand Theft Auto VI...",
+      "img": "https://cdn.mos.cms.futurecdn.net/hT3gJ6THdSayjUytgT53Hh-1920-80.jpg"
     },
     {
-      "title": "‘World’s largest open library’ goes offline unexpectedly, servers hit by mystery enforcement action",
-      "link": "https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation",
-      "desc": "Anna's Archive might have been mortally wounded by the latest in a string of legal actions against i...",
-      "img": "https://cdn.mos.cms.futurecdn.net/aoANFKrKBsUQLwvN699Ga3-1920-80.jpg"
+      "title": "Broadcom-TOPPAN venture reportedly plans glass substrate pilot line for 2027",
+      "link": "https://www.tomshardware.com/tech-industry/manufacturing/broadcom-is-reportedly-adding-a-glass-substrate-pilot-line-to-its-ai-chip-supply-chain-toppan-joint-venture-plans-a-15-000-sheet-a-month-line-in-singapore-for-2027",
+      "desc": "Broadcom and TOPPAN’s AST joint venture reportedly plans a glass substrate pilot line in Singapore, ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/7xBM4p23pYcrj3JtjaYAoN-1920-80.jpg"
     },
     {
-      "title": "$80 medical imaging GPU converted into a gaming card with 8GB of VRAM, runs Fortnite at 75 FPS",
-      "link": "https://www.tomshardware.com/pc-components/gpus/usd80-medical-imaging-gpu-converted-into-a-gaming-card-with-8gb-of-vram-runs-fortnite-at-75-fps-runs-games-on-windows-11-thanks-to-unofficial-radeon-id-driver-packager",
-      "desc": "YouTuber RandomGaminginHD picked up a Barco MXRT-6700, an $80 GPU for medical imaging and turned it ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/9vWFUBkoDwAeTRZ7Ge7qbT-1920-80.jpg"
+      "title": "Grab a 2TB SSD from MSI for 14 cents per GB right now, saving $160",
+      "link": "https://www.tomshardware.com/pc-components/ssds/grab-a-2tb-ssd-from-msi-for-14-cents-per-gb-right-now-saving-usd160-a-budget-friendly-upgrade-for-your-gaming-pc-is-the-cheapest-gen-5-drive-on-sale-right-now-down-to-usd279-99",
+      "desc": "There's a $160 saving on a 2TB MSI Spatium M560 SSD to be had right now, $60 cheaper than any other ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/gw6aRNDm4jceGCszM7rTzR-1920-80.png"
     },
     {
-      "title": "Leaked Intel Nova Lake ‘die shot’ shows off massive 144 MB game-boosting L3 cache",
-      "link": "https://www.tomshardware.com/pc-components/cpus/leaked-intel-nova-lake-die-shot-shows-off-massive-144-mb-game-boosting-l3-cache-bfc-cache-and-tiled-cpu-layout-to-challenge-amds-stacked-x3d-tech",
-      "desc": "A newly-leaked render of the Intel Nova Lake desktop CPU appears to confirm rumors of a 144 MB \"BFC\"...",
-      "img": "https://cdn.mos.cms.futurecdn.net/bU79BiREt6AcKHDzyocbrj-1920-80.jpg"
+      "title": "Former Samsung employee sentenced to eight years in prison over alleged CXMT information leak",
+      "link": "https://www.tomshardware.com/tech-industry/manufacturing/former-samsung-employee-sentenced-to-eight-years-in-prison-over-alleged-cxmt-information-leak-suspects-family-states-he-was-tipping-off-south-korean-intelligence-on-leaked-samsung-technologies-from-chinese-memory-maker",
+      "desc": "A former Samsung and CXMT employee was sentenced to eight years in prison yesterday for handing over...",
+      "img": "https://cdn.mos.cms.futurecdn.net/g48WjtvAu6FXMvGNuGpYkd-1920-80.jpg"
     },
     {
-      "title": "Retro enthusiast vibe codes prototype 3D engine for NES with GPT-6.3 Astra",
-      "link": "https://www.tomshardware.com/video-games/nintendo/retro-enthusiast-vibe-codes-prototype-3d-engine-for-nes-with-gpt-6-3-astra-bx3d-brings-mario64-style-action-to-the-43-year-old-8-bit-console",
-      "desc": "A vibe-coded prototype 3D engine for the original Nintendo console from the 1980s appears to deliver...",
-      "img": "https://cdn.mos.cms.futurecdn.net/xv2RS7eumNSutaxmzShLBo-1920-80.jpg"
+      "title": "Lenovo could bring Nvidia's RTX Spark to its Legion gaming lineup",
+      "link": "https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut",
+      "desc": "Lenovo could unveil the Legion 7n at its January 6 Tech World event, potentially giving RTX Spark it...",
+      "img": "https://cdn.mos.cms.futurecdn.net/27F7rHXqesaDdqqdqyxZpG-1920-80.jpg"
     }
   ],
   "crypto": [
+    {
+      "title": "Russia, Brazil move to close gaps in crypto regulation",
+      "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png"
+    },
+    {
+      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+      "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion i...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KCZXGV1C50ET53JWS4RJ0V/hi-can-bitcoins-hard-cap-be-changed-3.jpg"
+    },
+    {
+      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+      "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker educ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0DK1MEVPJT6H4HB4B2BWJZ/congress-green-glow"
+    },
     {
       "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
       "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -131,62 +149,44 @@
       "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111.jpeg"
-    },
-    {
-      "title": "Tokenized stocks find an unlikely growth engine in memecoins",
-      "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XTT45HF7DNVDFWQYX09A81/memecoin-rain.png"
-    },
-    {
-      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-      "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1XX3XTX54JWVMQ8H83YQVF/hi-dollar-pegged-stablecoin-the-ultimate-growth-driver-for-crypto-lending-fireblocks.jpg"
-    },
-    {
-      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-      "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The proposal would let validators use quantum-resistant signatures to prove block finality without c...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2J0C2PCAGZC7WZDC6R7BJFX/hi-solana-ecosystem-expands-institutional-push-with-europe-focused-research-arm-1.jpg"
     }
   ],
   "various": [
     {
-      "title": "LG’s Enormous New Monitor Gives Up Screen Space to AI Chatbots",
-      "link": "https://gizmodo.com/lg-ultragear-ai-monitor-2000853797",
-      "desc": "Or LG will let you dedicate that part of your screen to something that’s actually useful.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/LG-UltraGear-evo-GX9-Monitor-1280x853.jpg"
+      "title": "Stanford Scientists Found Microplastics in the Tonsils of All 30 Children They Bothered Testing",
+      "link": "https://gizmodo.com/stanford-scientists-found-microplastics-in-the-tonsils-of-all-30-children-they-bothered-testing-2000853908",
+      "desc": "The researchers were also “surprised” to find “multiple different types of plastic” in the tonsil sa...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/child-drinking-plastic-cup--1280x853.jpeg"
     },
     {
-      "title": "The 21 Best Sci-Fi, Horror, and Fantasy TV Moments of 2026",
-      "link": "https://gizmodo.com/the-21-best-sci-fi-horror-and-fantasy-tv-moments-of-2026-2000853459",
-      "desc": "Cocktail parties gone wrong, epic fight scenes, wild returns and reunions, and multiple magic rings ...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/YIR_TV_moments-1280x853.jpg"
+      "title": "Anna’s Archive, Which Fed the AI Behemoth, Is Now Being Devoured",
+      "link": "https://gizmodo.com/annas-archive-which-fed-the-ai-behemoth-is-now-being-devoured-2000853771",
+      "desc": "Open internet martyr Aaron Swartz did not die for this.",
+      "img": "https://gizmodo.com/app/uploads/2022/03/4eee58150190f8df6a1b528f501d3fc4-1024x576.jpg"
     },
     {
-      "title": "Kindle Click Review: The Best Page-Turner Remote for Kindles Because It’s the Only Option",
-      "link": "https://gizmodo.com/kindle-click-review-page-turner-remote-2000852872",
-      "desc": "Amazon's first dedicated page-turner remote is, well, a page-turner remote.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Amazon-Kindle-Click-review-5-1280x853.jpg"
+      "title": "The ‘Play House’ Trailer Opens a Pandora’s Box of Cursed VHS Tapes",
+      "link": "https://gizmodo.com/the-play-house-trailer-opens-a-pandoras-box-of-cursed-vhs-tapes-2000853876",
+      "desc": "Focus Features hopes first-time feature director Nicolas Curcio's micro-budget horror will be its ne...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Play_House-1280x853.jpg"
     },
     {
-      "title": "‘Afterlife With Archie’ Casts ‘Sopranos’ Star Steve Schirripa",
-      "link": "https://gizmodo.com/afterlife-with-archie-casts-sopranos-star-steve-schirripa-2000853649",
-      "desc": "Plus, Brandon Cronenberg's collaboration with Dan Abnett reportedly finished filming last spring.",
-      "img": "https://gizmodo.com/app/uploads/2026/11/afterlife-with-archie-main-1280x853.jpg"
+      "title": "Online Sleuth Begins Reconstructing Shredded Epstein Files With ChatGPT-6.3 Astra",
+      "link": "https://gizmodo.com/online-sleuth-starts-reconstructing-shredded-epstein-files-with-chatgpt-6-3-astra-2000853796",
+      "desc": "President Trump vetoed legislation late Wednesday to make more files public.",
+      "img": "https://gizmodo.com/app/uploads/2024/03/6b2b665555050bf7f1c6f565591b3dc3-1024x576.jpg"
     },
     {
-      "title": "Here’s Why Everyone Is Talking About Howard Lutnick’s Senate Testimony",
-      "link": "https://gizmodo.com/heres-why-everyone-is-talking-about-howard-lutnicks-senate-testimony-2000853712",
-      "desc": "The Nvidia scandal never fails to deliver entertainment.",
-      "img": "https://gizmodo.com/app/uploads/2026/02/howard-lutnick-feb-10-2026-1280x853.jpg"
+      "title": "After Starting a Weight Loss Drug, a Man Couldn’t Stop Vomiting. Then He Fell Into a Coma and Died",
+      "link": "https://gizmodo.com/after-starting-a-weight-loss-drug-a-man-couldnt-stop-vomiting-then-he-fell-into-a-coma-and-died-2000853799",
+      "desc": "A recent case report illustrates how GLP-1 use can contribute to dangerous and potentially life-thre...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Generic-injection-pens-1280x853.jpg"
     },
     {
-      "title": "Senate Passes Its Own Version of Chinese Car Ban",
-      "link": "https://gizmodo.com/senate-passes-its-own-version-of-chinese-car-ban-2000853689",
-      "desc": "We're one step closer to a ban on Chinese cars until 2042.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/BYD-2025-1280x853.jpg"
+      "title": "The Polar Vortex Is About to Do Something Weird Right Before Christmas",
+      "link": "https://gizmodo.com/the-polar-vortex-is-about-to-do-something-weird-right-before-christmas-2000853772",
+      "desc": "The super El Niño has been keeping much of the country alarmingly warm, but forecasters expect tempe...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/aerial-view-of-a-snowy-town-1280x853.jpg"
     }
   ]
 }
