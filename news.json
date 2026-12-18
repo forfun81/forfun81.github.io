@@ -39,43 +39,67 @@
   ],
   "movies": [
     {
+      "title": "Zendaya Revealed One Thing She Does That ‘Annoys’ Tom Holland (And Sassy Response Is A+)",
+      "link": "https://www.cinemablend.com/movies/zendaya-revealed-one-thing-she-does-annoys-tom-holland",
+      "desc": "These two really are couple goals.",
+      "img": "https://cdn.mos.cms.futurecdn.net/NHXv25PNcoDLYGx3q5pjsZ-1920-80.jpg"
+    },
+    {
+      "title": "Dune 3 Made A BIG Change From The Book To That Death Scene, And I'm So Happy They Did",
+      "link": "https://www.cinemablend.com/movies/dune-3-big-change-book-messiah-chani-death-scene-so-happy-zendaya",
+      "desc": "SPOILERS ahead for Dune: Part III.",
+      "img": "https://cdn.mos.cms.futurecdn.net/7sBnx8wFDPMAZqBdHv2h7n-1920-80.jpg"
+    },
+    {
+      "title": "I Like To Think Of All The Avengers As Famous, But One Crashed The Set Just To See Robert Downey Jr.",
+      "link": "https://www.cinemablend.com/movies/like-think-all-avengers-famous-one-crashed-set-just-see-robert-downey-jr-vanessa-kirby",
+      "desc": "She may be an A-lister, but she's still a fangirl.",
+      "img": "https://cdn.mos.cms.futurecdn.net/2CpQYV3HgR4bFwNFRag8Q5-1920-80.jpg"
+    },
+    {
+      "title": "Why Aaron Taylor-Johnson Was Silent For 6 Weeks And Ate 500 Calories A Day While Prepping Werwulf",
+      "link": "https://www.cinemablend.com/movies/why-aaron-taylor-johnson-silent-6-weeks-ate-500-calories-day-werwulf",
+      "desc": "Now that's some serious dedication.",
+      "img": "https://cdn.mos.cms.futurecdn.net/CREvUwvCGFSarVAeVgLtxZ-1920-80.jpg"
+    },
+    {
+      "title": "The Russos Have A Hilarious Solution To Working With Tough Personalities On Avengers Sets",
+      "link": "https://www.cinemablend.com/movies/the-russos-hilarious-solution-working-tough-personalities-avengers-sets",
+      "desc": "That's one way to solve it.",
+      "img": "https://cdn.mos.cms.futurecdn.net/2ZJFhaxice4M7c8ALeUkWU-1920-80.jpg"
+    },
+    {
       "title": "Thousands Of People Have Signed A Petition Asking To Swap Meryl Streep Out As Aslan in New Narnia Movie",
       "link": "https://www.cinemablend.com/movies/thousands-signed-petition-swap-meryl-streep-aslan-narnia-magicians-nephew-greta-gerwig",
       "desc": "\"Netflix made a grave error...\"",
       "img": "https://cdn.mos.cms.futurecdn.net/CqR39NRZDoSF5CFdC7RinZ-1920-80.png"
-    },
-    {
-      "title": "Tom Cruise Is Supporting Dunesday, And Of Course People Are Namedropping Iron Man",
-      "link": "https://www.cinemablend.com/movies/tom-cruise-supporting-dunesday-fans-namedropping-iron-man",
-      "desc": "The actor is \"all in\" on the double feature.",
-      "img": "https://cdn.mos.cms.futurecdn.net/DUAHg3gv4Bxjv7Z3HAxT4H-1920-80.png"
-    },
-    {
-      "title": "I Have A Lot Of Questions About Who's Dead And Who's Alive After Avengers: Doomsday",
-      "link": "https://www.cinemablend.com/movies/questions-whos-dead-alive-avengers-doomsday-thor-mystique-spider-man-iron-man",
-      "desc": "ALL the SPOILERS are ahead!",
-      "img": "https://cdn.mos.cms.futurecdn.net/Dv6FEib2XqXWcZF9erbd35-1920-80.jpg"
-    },
-    {
-      "title": "‘So Many Butts.’ Movie Fans Are Reminiscing About Nude Scenes They Did Not See Coming",
-      "link": "https://www.cinemablend.com/movies/movie-fans-reminiscing-nude-scenes-did-not-see-coming-forgetting-sarah-marshall-you-can-see-everything",
-      "desc": "There's so many great examples.",
-      "img": "https://cdn.mos.cms.futurecdn.net/rXrDEkdr3Guv22gpBsJt6-1920-80.jpg"
-    },
-    {
-      "title": "Anya Taylor-Joy’s Rainbow Dress Is Giving More Super Mario Than Dune, But I Can’t Stop Looking",
-      "link": "https://www.cinemablend.com/movies/anya-taylor-joy-rainbow-dress-giving-super-mario-than-dune",
-      "desc": "It's giving more Rainbow Road than Arrakis (and I'm here for it).",
-      "img": "https://cdn.mos.cms.futurecdn.net/v8tdxPZwyKmW9eu4LUPdMG-1920-80.jpg"
-    },
-    {
-      "title": "Marvel Fans Are Taking A Note From The Snyder Cut Over Doomsday Edits",
-      "link": "https://www.cinemablend.com/movies/marvel-fans-taking-note-snyder-cut-doomsday-edits-letitia-wright",
-      "desc": "Yes, there's a hashtag involved.",
-      "img": "https://cdn.mos.cms.futurecdn.net/VsZQMbtw7NyFikjW4VS6f6-1920-80.jpg"
     }
   ],
   "tech": [
+    {
+      "title": "15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer",
+      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix",
+      "desc": "A Valve developer working on AMD drivers has released an update allowing old, low-VRAM GPUs to make ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/JAxh3M34PTunu2qFFY8jP7-1920-80.jpg"
+    },
+    {
+      "title": "Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing",
+      "link": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
+      "desc": "Micron has announced its financial results, seeing revenue jump by 366 percent, but it doesn't sound...",
+      "img": "https://cdn.mos.cms.futurecdn.net/DHmiBDE6X7D5zmazQqdPfG-1920-80.jpg"
+    },
+    {
+      "title": "Nintendo patent filing details AI trick for shrinking game files without losing quality",
+      "link": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times",
+      "desc": "Nintendo patent application US 2026/0406103 describes an AI-powered lossless compression method that...",
+      "img": "https://cdn.mos.cms.futurecdn.net/WpJiVrASCxzrxsTRCizY6E-1920-80.jpg"
+    },
+    {
+      "title": "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned",
+      "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
+      "desc": "Nvidia board members started talking to the Trump administration the day after Jensen Huang resigned...",
+      "img": "https://cdn.mos.cms.futurecdn.net/vdXJTrKjdyB8ZSWQCwqEaV-1920-80.jpg"
+    },
     {
       "title": "For the first time in 7 years, research teams unlock new superconductivity record",
       "link": "https://www.tomshardware.com/tech-industry/superconductors/for-the-first-time-in-7-years-research-teams-unlock-new-superconductivity-record-exotic-material-shows-onset-of-superconductivity-at-temps-exceeding-26-6-degrees-fahrenheit",
@@ -87,38 +111,14 @@
       "link": "https://www.tomshardware.com/video-games/playstation/ps5-goes-through-intense-cigarette-smoking-torture-tests-playstation-portal-shaken-in-bags-of-flour-sony-shares-qa-process-in-response-to-console-overheating-concerns-but-still-doesnt-address-gta-6-overheating-complaints",
       "desc": "After gamers complained about console overheating, Sony revealed some of its most interesting qualit...",
       "img": "https://cdn.mos.cms.futurecdn.net/maFgwMQTUaeEQ5LabmVSsW-1920-80.jpg"
-    },
-    {
-      "title": "AMD’s 22-core ‘Medusa Point’ APU surfaces with Radeon 960M graphics",
-      "link": "https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result",
-      "desc": "AMD's next-generation mobile processor could combine a 10-core Zen 6 APU with a 12-core chiplet, whi...",
-      "img": "https://cdn.mos.cms.futurecdn.net/9RbcgLQz2F5o3E3DkoVzeG-1920-80.jpg"
-    },
-    {
-      "title": "TP-Link Systems changes name to Arqorem in desperate effort to skirt US router ban",
-      "link": "https://www.tomshardware.com/networking/routers/tp-link-systems-changes-name-to-arqorem-in-desperate-effort-to-skirt-us-router-ban-parent-company-cites-confusion-over-chinese-ties-for-rebrand",
-      "desc": "TP-Link Systems gets a rebrand to Arqorem in the latest effort to appease US regulators",
-      "img": "https://cdn.mos.cms.futurecdn.net/xijyu9bT9sqrgoeJHNXn8a-1920-80.jpg"
-    },
-    {
-      "title": "Nvidia's RTX 3070 Ti is officially back from the dead in a limited run",
-      "link": "https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060",
-      "desc": "Gainward started selling a \"new\" RTX 3070 Ti in China, confirming previous rumors.",
-      "img": "https://cdn.mos.cms.futurecdn.net/fSGMkMVogAA2Kno5doRwvY-1920-80.jpg"
-    },
-    {
-      "title": "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/texas-researchers-show-closed-loop-ai-data-center-cooling-reduces-water-consumption-to-nearly-zero-with-digital-3d-model-off-site-usage-still-offsets-much-of-the-benefit-of-the-cooling-system",
-      "desc": "Closed-loop chip cooling could reduce on-site data center water consumption to near-zero, but it doe...",
-      "img": "https://cdn.mos.cms.futurecdn.net/vp9ChMgbsivtLzRbj9epB9-1920-80.jpg"
     }
   ],
   "crypto": [
     {
-      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-      "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg"
+      "title": "Binance restricts KuCoin transactions following EU sanctions",
+      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger c...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png"
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -127,66 +127,66 @@
       "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     },
     {
-      "title": "Bitget secures Dubai license for spot and margin crypto trading",
-      "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg"
+      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The decentralized AI network says it has secured its core infrastructure against quantum threats wit...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png"
     },
     {
-      "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-      "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclos...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4GT3NHMK2P5RPDHR6ERBSG/justin-sun-wlfi.jpg"
+      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The rules could drive up electricity costs for large power users, despite opposition from the Trump ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai.jpg"
     },
     {
-      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-      "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $4...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg"
+      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+      "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if se...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg"
     },
     {
-      "title": "OKX credits regulated derivatives for its European volume surge",
-      "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu.jpg"
+      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+      "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The decision marks the second instance of regulatory relief involving tokenized securities this week...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png"
     }
   ],
   "various": [
     {
-      "title": "Hackers May Be Making America’s Job Market Look Better Than It Is",
-      "link": "https://gizmodo.com/hackers-may-be-making-americas-job-market-look-better-than-it-is-2000854260",
-      "desc": "If you don't count all the unemployed people, unemployment looks very low.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/keyboard-hacker-1280x853.jpg"
+      "title": "Whistleblower Says FAA’s AI Tools Are Making Flying More Dangerous",
+      "link": "https://gizmodo.com/whistleblower-says-faas-ai-tools-are-making-flying-more-dangerous-2000854394",
+      "desc": "Anyway, safe travels this holiday season.",
+      "img": "https://gizmodo.com/app/uploads/2025/07/airport-radar-air-traffic-control-1280x853.jpg"
     },
     {
-      "title": "AI Agent Graduates From College With a Little Help From Human Deception",
-      "link": "https://gizmodo.com/ai-agent-graduates-from-college-with-a-little-help-from-human-deception-2000854163",
-      "desc": "An AI agent did the coursework, but its human creator still had to do the lying. One of his professo...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/graduation-cap-laptop-1280x853.jpg"
+      "title": "Green Yuri Fans Are Gonna Be Eating Good With Its Anime Adaptation",
+      "link": "https://gizmodo.com/the-guy-she-was-interested-in-wasnt-a-guy-at-all-green-yuri-anime-2000854323",
+      "desc": "CloverWorks' adaptation of 'The Guy She Was Interested in Wasn't a Guy at All' hits all the right no...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/The-Guy-She-Was-Interested-In-Wasnt-A-Guy-At-All-1280x853.jpg"
     },
     {
-      "title": "Denis Villeneuve Reveals His Favorite James Bond Movies",
-      "link": "https://gizmodo.com/denis-villeneuve-reveals-his-favorite-james-bond-movies-2000854268",
-      "desc": "He's a Sean Connery fan, for starters.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/James_Bond_Thunderball-1280x853.jpg"
+      "title": "Nvidia: We Had No Choice But to Bring Back Our Philandering CEO",
+      "link": "https://gizmodo.com/nvidia-we-had-no-choice-but-to-bring-back-its-philandering-ceo-2000854425",
+      "desc": "In a letter to Congress, Nvidia's board also disclosed that at least three separate Trump officials ...",
+      "img": "https://gizmodo.com/app/uploads/2026/04/Nvidia-Jensen-Huang-Project-Digits-and-Laptop-1280x853.jpg"
     },
     {
-      "title": "Ozempic’s Maker Just Got FDA Approval for Its Most Powerful Weight Loss Drug Yet",
-      "link": "https://gizmodo.com/ozempics-maker-just-got-fda-approval-for-its-most-powerful-weight-loss-drug-yet-2000854253",
-      "desc": "The newly FDA-approved weight loss drug Glemway led to 17% more weight loss in one clinical trial th...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Novo-US-Glemway-Manufacturing-1280x853.jpg"
+      "title": "OpenAI’s Latest Model Sees the World Around You, Screams",
+      "link": "https://gizmodo.com/openais-latest-model-sees-the-world-around-you-screams-2000854420",
+      "desc": "The company is still trying to figure out the reason behind the “statistically significant” uptick i...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/DigitalScream2-1280x855.jpg"
     },
     {
-      "title": "Anker Soundcore Space 2 Pro Review: A Perfect 10 in One Category",
-      "link": "https://gizmodo.com/anker-soundcore-space-2-pro-review-2000853455",
-      "desc": "The Space 2 Pro are solid in categories like sound and ANC, but there is one thing that separates th...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Anker-Soundcore-Space-2-Pro-review-1-1280x853.jpg"
+      "title": "The Circle Is Now Complete: George Lucas Is a ‘Star Wars’ Action Figure",
+      "link": "https://gizmodo.com/the-circle-is-now-complete-george-lucas-is-a-star-wars-action-figure-2000854331",
+      "desc": "The creator of Star Wars is getting a brand new figure to celebrate the franchise's 50th anniversary...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/George-Lucas-Star-Wars-toy-1280x853.jpg"
     },
     {
-      "title": "‘Spaceballs 2’ Is Already Taking Aim at ‘Avengers: Doomsday’",
-      "link": "https://gizmodo.com/spaceballs-2-is-already-taking-aim-at-avengers-doomsday-2000854264",
-      "desc": "A new 'Spaceballs: The New One' teaser pokes fun at Marvel's latest 'Avengers' movie and its slightl...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Spaceballs-2-Avengers-Doomsday-1280x853.jpg"
+      "title": "Geneviève Bujold, Star of David Cronenberg’s ‘Dead Ringers,’ Has Died",
+      "link": "https://gizmodo.com/genevieve-bujold-star-of-david-cronenbergs-dead-ringers-has-died-2000854372",
+      "desc": "The Oscar-nominated Canadian actress also appeared in the Michael Crichton-directed 'Coma' and the d...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Genevieve-Bujold-Earthquake-1280x853.jpg"
     }
   ]
 }
