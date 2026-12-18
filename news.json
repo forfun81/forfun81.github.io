@@ -1,43 +1,49 @@
 {
   "games": [
     {
+      "title": "GTA 5 Saw Sales Surge During GTA 6 Launch Month",
+      "link": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
+      "desc": "Rockstar's GTA 6 was the biggest video game launch in US history and the No. 1 best-selling game in ...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA5.jpg?w=300"
+    },
+    {
+      "title": "The Legend Of Zelda Movie Is Getting Its Own Nintendo Direct Next Week",
+      "link": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-is-getting-its-own-nintendo-direct-next-week/",
+      "desc": "Nintendo has one more Direct broadcast for 2026, and this time, the spotlight will be on its upcomin...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Zelda-Direct.jpg?w=300"
+    },
+    {
+      "title": "007 First Light Sequel Officially Announced — “The Best Is Yet To Come,” Amazon Says",
+      "link": "https://www.gamespot.com/articles/007-first-light-sequel-officially-confirmed/",
+      "desc": "IO Interactive has officially announced that a sequel to 007 First Light is on the way. However, it ...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/firstlight-1.png?w=300"
+    },
+    {
+      "title": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
+      "link": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
+      "desc": "GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Ma...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-pool.jpg?w=300"
+    },
+    {
+      "title": "Onimusha: Way Of The Sword Director Is Already Thinking About What Comes Next",
+      "link": "https://www.gamespot.com/articles/onimusha-way-of-the-sword-director-is-already-thinking-about-what-comes-next/",
+      "desc": "2026 was a fab year for action games, with Onimusha: Way of the Sword being a big highlight. With a ...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Onimusha-Way-of-the-Sword-Blade-Lock.jpg?w=300"
+    },
+    {
       "title": "After Resident Evil’s Huge Success, Its Producer’s Next Gaming Movie Has New Life",
       "link": "https://www.gamespot.com/articles/after-resident-evils-huge-success-its-producers-next-gaming-movie-has-new-life/",
       "desc": "A movie based on the horror game Outlast was announced in 2024, with The Hunger Games and Twilight s...",
       "img": "https://www.gamespot.com/wp-content/uploads/2026/12/outlastgame.png?w=300"
-    },
-    {
-      "title": "Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well”",
-      "link": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/",
-      "desc": "The PlayStation 5 is doing \"very well,\" according to Sony CEO Hiroko Totoki, and as such, the compan...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/PS5.png?w=300"
-    },
-    {
-      "title": "Clair Obscur’s Live Concert Sold Out An 81,338-Seat Arena, So It’s Getting Another Date",
-      "link": "https://www.gamespot.com/articles/clair-obscurs-live-concert-sold-out-an-81338-seat-arena-so-its-getting-another-date/",
-      "desc": "After announcing last week during The Game Awards that Clair Obscur: Expedition 33 will be doing wha...",
-      "img": "https://www.gamespot.com/wp-content/uploads/original/1624/16240817/4545867-clair-obscur-landscape.jpg?w=300"
-    },
-    {
-      "title": "China’s GTA 6 Ban Expands After Taiwan Flag Controversy",
-      "link": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
-      "desc": "GTA 6 might be banned in China, but that doesn't mean that it's impossible to purchase. But livestre...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/1a284d0865d55-screenshotUrl.jpg?w=300"
-    },
-    {
-      "title": "Witcher 4 Dev “In Awe” Of GTA 6, Won’t Try To Replicate It",
-      "link": "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/",
-      "desc": "The Witcher 4's narrative director is \"in awe\" of what Rockstar Games achieved with Grand Theft Auto...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/w4.png?w=300"
-    },
-    {
-      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The First",
-      "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
-      "desc": "The Epic Games Store continues to give away a free game each week, and this week's offering is anoth...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/06/My-Time-at-Sandrock.jpg?w=300"
     }
   ],
   "movies": [
+    {
+      "title": "Marvel Fans Are Taking A Note From The Snyder Cut Over Doomsday Edits",
+      "link": "https://www.cinemablend.com/movies/marvel-fans-taking-note-snyder-cut-doomsday-edits-letitia-wright",
+      "desc": "Yes, there's a hashtag involved.",
+      "img": "https://cdn.mos.cms.futurecdn.net/VsZQMbtw7NyFikjW4VS6f6-1920-80.jpg"
+    },
     {
       "title": "As A Fan Of The Prestige, It’s Wild To Hear Christopher Nolan Was Worried It Would Fail",
       "link": "https://www.cinemablend.com/movies/fan-the-prestige-wild-hear-christopher-nolan-was-worried-it-would-fail",
@@ -67,59 +73,47 @@
       "link": "https://www.cinemablend.com/movies/avengers-doomsday-made-reference-credits-scene-you-might-have-missed-savage-land",
       "desc": "The MCU will never be the same.",
       "img": "https://cdn.mos.cms.futurecdn.net/WrzZ4aZmErWUVGTLFFwLM-1920-80.jpg"
-    },
-    {
-      "title": "See A Plaza Hotel Employee Get Tipped In Gum, And Get The Home Alone Reference Immediately",
-      "link": "https://www.cinemablend.com/movies/see-plaza-hotel-employee-get-tipped-gum-get-home-alone-lost-in-new-york-reference-immediately",
-      "desc": "It's better than no tip, right?",
-      "img": "https://cdn.mos.cms.futurecdn.net/KAsXZ95G3g4TaTZFKteV24-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
-      "link": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
-      "desc": "He also partially put the blame of export control failures to other members of the Trump administrat...",
-      "img": "https://cdn.mos.cms.futurecdn.net/ctXCGi8ozHNWRCsxB5feKf-1920-80.png"
+      "title": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap",
+      "link": "https://www.tomshardware.com/desktops/mini-pcs/strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-but-extra-ram-cant-fix-amds-compute-gap-nvidias-gb10-and-apple-silicon-squeeze-amds-uma-socs-on-performance-despite-early-start",
+      "desc": "Strix Halo’s widespread availability hasn’t translated to dominance among local AI trailblazers. The...",
+      "img": "https://cdn.mos.cms.futurecdn.net/gouCtmSHKJJLP8CP9BpbQ3-1920-80.jpg"
     },
     {
-      "title": "Consumer external SSD prices plunge by up to 60% in Japan",
-      "link": "https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally",
-      "desc": "Buffalo's price cuts are exclusive to the Japanese market and only apply to external SSDs. Price cut...",
-      "img": "https://cdn.mos.cms.futurecdn.net/2BFzeyA9q4pv4v9D4xPFmZ-1920-80.jpg"
+      "title": "Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey",
+      "link": "https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey",
+      "desc": "The Acer Predator Atlas 8 matches the MSI Claw 8 EX AI+ with Intel's Arc G3 Extreme at 1200p and cos...",
+      "img": "https://cdn.mos.cms.futurecdn.net/EvojFBFpDgSeiGbkVnA3CV-1920-80.jpg"
     },
     {
-      "title": "Micron announces $25 billion HBM packaging facility in New York state",
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
-      "desc": "This site is located less than 50 miles from the $100 billion 'megafab' Micron is building in Clay, ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/cNodKFqUP7AKiserXW6p4T-1920-80.png"
+      "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+      "desc": "Nvidia is seeking to lend servers to data center providers instead of selling them to adopt a new bu...",
+      "img": "https://cdn.mos.cms.futurecdn.net/iaLn9eep6ryDrWj6V9zkb9-1920-80.jpg"
     },
     {
-      "title": "LG's 45-inch 5K Tandem OLED pumps peak brightness to 1700 nits",
-      "link": "https://www.tomshardware.com/monitors/gaming-monitors/lgs-45-inch-tandem-oled-pumps-peak-brightness-to-1700-nits-ultragear-45gx950c-boasts-5k2k-resolution-and-an-ai-powered-assistant",
-      "desc": "LG's UltraGear 45GX950C features a Tandem OLED panel with a 5K2K resolution and 165 Hz refresh rate",
-      "img": "https://cdn.mos.cms.futurecdn.net/FBHWqrr8PnKmMtDVMCC88k-1920-80.jpg"
+      "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
+      "desc": "The Chinese tech giant is asking some of its customers to bring their own HBM chips for the Huawei A...",
+      "img": "https://cdn.mos.cms.futurecdn.net/GgPdYEHgr4MXhF4VFT3HtR-1920-80.png"
     },
     {
-      "title": "Grand Theft Auto and Ocarina of Time broke video game records in November, spending hits $7.13 billion",
-      "link": "https://www.tomshardware.com/video-games/grand-theft-auto-and-ocarina-of-time-broke-video-game-records-in-november-spending-hits-usd7-13-billion-gta-vi-dethrones-avengers-endgame-as-highest-grossing-entertainment-launch-of-all-time",
-      "desc": "Video game sales rebounded after an otherwise stagnant year due to the launch of Grand Theft Auto VI...",
-      "img": "https://cdn.mos.cms.futurecdn.net/hT3gJ6THdSayjUytgT53Hh-1920-80.jpg"
+      "title": "Laptop touchpads are bigger than ever, thanks to new laptops and shifting standards",
+      "link": "https://www.tomshardware.com/laptops/laptop-touchpads-are-bigger-than-ever-thanks-to-new-laptops-and-shifting-standards-taller-screens-higher-resolution-and-complex-gestures-are-behind-the-change",
+      "desc": "Over the last few years, laptop touchpads have increased in size. A number of design influences and ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/rk7X4juWkeBvcBGecouguT-1920-80.jpg"
     },
     {
-      "title": "Broadcom-TOPPAN venture reportedly plans glass substrate pilot line for 2027",
-      "link": "https://www.tomshardware.com/tech-industry/manufacturing/broadcom-is-reportedly-adding-a-glass-substrate-pilot-line-to-its-ai-chip-supply-chain-toppan-joint-venture-plans-a-15-000-sheet-a-month-line-in-singapore-for-2027",
-      "desc": "Broadcom and TOPPAN’s AST joint venture reportedly plans a glass substrate pilot line in Singapore, ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/7xBM4p23pYcrj3JtjaYAoN-1920-80.jpg"
+      "title": "Chinese AI hyperscalers seek to reduce memory purchases under long-term commitments",
+      "link": "https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions",
+      "desc": "Demand from Chinese hyperscalers for 3D NAND and DRAM is getting weaker as CXMT and YMTC are ramping...",
+      "img": "https://cdn.mos.cms.futurecdn.net/7xYnxUZcYTW9m5r62TLgaG-1920-80.jpg"
     }
   ],
   "crypto": [
-    {
-      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-      "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3X4WBRWQRN3CP6RYNVS6XJ/hi-ethereum-eth-vs-tether.jpg"
-    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -127,66 +121,72 @@
       "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     },
     {
-      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-      "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg"
+      "title": "Bitget secures Dubai license for spot and margin crypto trading",
+      "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg"
     },
     {
-      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-      "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Aus...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg"
+      "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+      "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclos...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4GT3NHMK2P5RPDHR6ERBSG/justin-sun-wlfi.jpg"
     },
     {
-      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitco...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg"
+      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $4...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg"
     },
     {
-      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-      "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png"
+      "title": "OKX credits regulated derivatives for its European volume surge",
+      "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu.jpg"
+    },
+    {
+      "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+      "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The revised proposal would give Bitcoin users more control over how they protect their funds against...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA45KR86PNQAVG2ZKHRH5RBC/who-is-satoshi-again-quantum-computer.jpg"
     }
   ],
   "various": [
     {
-      "title": "U.S. Bankers ‘Rattled’ By Wave of AI-Agent-Powered, Self-Directing Cyberattacks",
-      "link": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089",
-      "desc": "According to the Wall Street Journal, many recent attacks involve an agentic offensive framework cal...",
-      "img": "https://gizmodo.com/app/uploads/2026/11/chase-bank-1280x853.jpg"
+      "title": "Those Rumored OpenAI Earbuds Really Weren’t OpenAI Earbuds at All",
+      "link": "https://gizmodo.com/openai-earbuds-thinking-machines-ai-gadget-2000854161",
+      "desc": "Thinking Machines features the shiny wireless earbuds that surfaced in February in its latest launch...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/thinking-machines-earbuds-1280x853.jpg"
     },
     {
-      "title": "Grid Operator Warns If Power Outages Hit, Data Centers Will Get Their Lights Turned Off",
-      "link": "https://gizmodo.com/grid-operator-warns-if-power-outages-hit-data-centers-will-get-their-lights-turned-off-2000854013",
-      "desc": "Or they just get ahead of the problem and shut them off now.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/data-center-1280x853.jpg"
+      "title": "Physicists Finally Cracked ‘Room-Temperature’ Superconductivity—but It’s Still a Bit Chilly",
+      "link": "https://gizmodo.com/physicists-finally-cracked-room-temperature-superconductivity-but-its-still-a-bit-chilly-2000854096",
+      "desc": "Three institutions independently confirmed what’s apparently the first-ever material to carry an ele...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Diamond-Anvil-Cell-Germany-1280x853.jpg"
     },
     {
-      "title": "Nvidia’s Board Chair and Directors Summoned for Public Senate Hearing, and Its Stock Price Is… Soaring?",
-      "link": "https://gizmodo.com/nvidias-board-chair-and-directors-summoned-for-public-senate-hearing-and-its-stock-price-is-soaring-2000853962",
-      "desc": "You can thank Secretary of Commerce Howard Lutnick for that.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/jensen-testifies-1280x853.jpg"
+      "title": "Crypto Spent $100 Million Against Sherrod Brown. Now He’ll Oversee the Industry in the Senate",
+      "link": "https://gizmodo.com/crypto-spent-100-million-against-sherrod-brown-now-hell-oversee-the-industry-in-the-senate-2000853857",
+      "desc": "“An amazing only-in-DC story about an industry with unlimited money and zero strategic sense.”",
+      "img": "https://gizmodo.com/app/uploads/2026/12/sherrod-brown-crypto-1280x853.jpg"
     },
     {
-      "title": "FCC Votes to Let Broadcasters Like Right-Wing Giant Sinclair Take Over More TV Stations on ‘Case-By-Case Basis’",
-      "link": "https://gizmodo.com/fcc-votes-to-let-broadcasters-like-right-wing-giant-sinclair-take-over-more-tv-stations-on-case-by-case-basis-2000854070",
-      "desc": "Surely this won't lead to MAGA FCC Chair Brendan Carr rewarding ideological allies like Sinclair.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/sinclair-1280x720.jpg"
+      "title": "There May Finally Be a Good Reason to Use Googlebooks",
+      "link": "https://gizmodo.com/googlebook-linux-apps-lab-2000854171",
+      "desc": "Native Linux and Android apps on one laptop? Yes, please.",
+      "img": "https://gizmodo.com/app/uploads/2026/11/Acer-Googlebook-14-review-12-1280x853.jpg"
     },
     {
-      "title": "Your Winter 2027 Anime Guide: What to Watch and Where It’s Streaming",
-      "link": "https://gizmodo.com/winter-2027-anime-guide-what-to-watch-and-where-its-streaming-2000853924",
-      "desc": "From 'The One Piece' to 'The Guy She Was Interested In Wasn't A Guy At All,' this winter's anime lin...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/MarrriageToxin-The-One-Piece-The-Guy-She-Was-Interested-In-Wasnt-A-Guy-At-All-1280x853.jpg"
+      "title": "Can We Treat AI as a Creative Collaborator? This Artist Found Out",
+      "link": "https://gizmodo.com/can-we-treat-ai-as-a-creative-collaborator-this-artist-found-out-2000853969",
+      "desc": "From conversations with a humanoid robot to composing music with ChatGPT, Stephanie Dinkins has spen...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Stephanie-Dinkins_final-1280x853.jpg"
     },
     {
-      "title": "Howard Lutnick Is the Most Blameless Man in Washington, According to Howard Lutnick",
-      "link": "https://gizmodo.com/howard-lutnick-is-the-most-blameless-man-in-washington-according-to-howard-lutnick-2000853974",
-      "desc": "The Commerce Secretary took a page straight out of the Trumpian playbook during a combative hearing ...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/lutnick-senate-hearing-1280x853.jpg"
+      "title": "Man Sets LEGO Star Wars World Record Against Zero Competition",
+      "link": "https://gizmodo.com/man-sets-lego-star-wars-world-record-against-zero-competition-2000853815",
+      "desc": "It's a very specialized world record, but it's a world record nonetheless.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/LEGO-Star-Destroyer-record-e1797600883860-1280x852.jpg"
     }
   ]
 }
