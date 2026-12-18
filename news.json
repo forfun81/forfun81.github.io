@@ -115,6 +115,24 @@
   ],
   "crypto": [
     {
+      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+      "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3X4WBRWQRN3CP6RYNVS6XJ/hi-ethereum-eth-vs-tether.jpg"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+      "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg"
+    },
+    {
       "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
       "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Aus...",
@@ -131,27 +149,15 @@
       "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and ...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
-    },
-    {
-      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-      "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png"
-    },
-    {
-      "title": "Japan’s megabanks near stablecoin trading approval: Report",
-      "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial t...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2QN2A35212W0B0EV78Y6DC/skjapan.png"
     }
   ],
   "various": [
+    {
+      "title": "U.S. Bankers ‘Rattled’ By Wave of AI-Agent-Powered, Self-Directing Cyberattacks",
+      "link": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089",
+      "desc": "According to the Wall Street Journal, many recent attacks involve an agentic offensive framework cal...",
+      "img": "https://gizmodo.com/app/uploads/2026/11/chase-bank-1280x853.jpg"
+    },
     {
       "title": "Grid Operator Warns If Power Outages Hit, Data Centers Will Get Their Lights Turned Off",
       "link": "https://gizmodo.com/grid-operator-warns-if-power-outages-hit-data-centers-will-get-their-lights-turned-off-2000854013",
@@ -181,12 +187,6 @@
       "link": "https://gizmodo.com/howard-lutnick-is-the-most-blameless-man-in-washington-according-to-howard-lutnick-2000853974",
       "desc": "The Commerce Secretary took a page straight out of the Trumpian playbook during a combative hearing ...",
       "img": "https://gizmodo.com/app/uploads/2026/12/lutnick-senate-hearing-1280x853.jpg"
-    },
-    {
-      "title": "Anthropic Is Betting $100 Million That AI Can Rewrite the Rules of Biology",
-      "link": "https://gizmodo.com/anthropic-is-betting-100-million-that-ai-can-rewrite-the-rules-of-biology-2000853869",
-      "desc": "Claude agents found hundreds of molecular biology theories, and Anthropic wants scientists to prove ...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/dario-amodei-1280x853.jpg"
     }
   ]
 }
