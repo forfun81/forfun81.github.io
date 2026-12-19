@@ -1,6 +1,12 @@
 {
   "games": [
     {
+      "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
+      "link": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
+      "desc": "Skydance and Xbox announced a deal on Friday to expand their existing partnership with a new Halo mo...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Halo.jpg?w=300"
+    },
+    {
       "title": "Spligate Dev Teases New Games After Last Projects Failed, And They Won’t Be Live-Service",
       "link": "https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/",
       "desc": "Developer 1047 Games has teased what it's making next, and it's not going to be anything like the st...",
@@ -29,15 +35,15 @@
       "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
       "desc": "The Epic Games Store continues to give away a free game each week, and this week's offering is anoth...",
       "img": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300"
-    },
-    {
-      "title": "007 First Light Studio Embraces AI For Workflows, But Stresses Importance Of “Humanity” In Making Games",
-      "link": "https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games/",
-      "desc": "007 First Light used \"zero AI,\" but developer IO Interactive is interested in using the technology t...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/firstlightbond.jpg?w=300"
     }
   ],
   "movies": [
+    {
+      "title": "There’s A Wild Doomsday Theory About Ant-Man and Cassie’s Phone Call That I’m Actually Buying",
+      "link": "https://www.cinemablend.com/movies/wild-doomsday-theory-ant-man-cassie-phone-call-im-actually-buying-secret-wars",
+      "desc": "This could mean big things for Secret Wars.",
+      "img": "https://cdn.mos.cms.futurecdn.net/JsApD7GSMeAYGNUwBdKy3m-1920-80.jpg"
+    },
     {
       "title": "Spaceballs 2 Is Taking Shots At Avengers: Doomsday’s InfinityVision Drama, And Tis The Season",
       "link": "https://www.cinemablend.com/movies/spaceballs-2-taking-shots-avengers-doomsday-infinityvision-drama-tis-season",
@@ -57,7 +63,7 @@
       "img": "https://cdn.mos.cms.futurecdn.net/cNPjHT5KptkpzyWa63B85T-1920-80.png"
     },
     {
-      "title": "Zendaya Revealed One Thing She Does That ‘Annoys’ Tom Holland (And Sassy Response Is A+)",
+      "title": "Zendaya Revealed One Thing She Does That ‘Annoys’ Tom Holland (And Her Sassy Response Is A+)",
       "link": "https://www.cinemablend.com/movies/zendaya-revealed-one-thing-she-does-annoys-tom-holland",
       "desc": "These two really are couple goals.",
       "img": "https://cdn.mos.cms.futurecdn.net/NHXv25PNcoDLYGx3q5pjsZ-1920-80.jpg"
@@ -67,50 +73,44 @@
       "link": "https://www.cinemablend.com/movies/dune-3-big-change-book-messiah-chani-death-scene-so-happy-zendaya",
       "desc": "SPOILERS ahead for Dune: Part III.",
       "img": "https://cdn.mos.cms.futurecdn.net/7sBnx8wFDPMAZqBdHv2h7n-1920-80.jpg"
-    },
-    {
-      "title": "I Like To Think Of All The Avengers As Famous, But One Crashed The Set Just To See Robert Downey Jr.",
-      "link": "https://www.cinemablend.com/movies/like-think-all-avengers-famous-one-crashed-set-just-see-robert-downey-jr-vanessa-kirby",
-      "desc": "She may be an A-lister, but she's still a fangirl.",
-      "img": "https://cdn.mos.cms.futurecdn.net/2CpQYV3HgR4bFwNFRag8Q5-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer",
-      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix",
-      "desc": "A Valve developer working on AMD drivers has released an update allowing old, low-VRAM GPUs to make ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/JAxh3M34PTunu2qFFY8jP7-1920-80.jpg"
+      "title": "NZXT warranty swap sent a customer used RAM and SSDs in place of his $3,000 workstation",
+      "link": "https://www.tomshardware.com/desktops/gaming-pcs/nzxt-warranty-swap-sent-a-customer-used-ram-and-ssds-in-place-of-his-usd3-000-workstation-emails-show-the-rma-process-that-took-months",
+      "desc": "After months of issues with an NZXT prebuilt, this Redditor got a replacement PC, only to run into m...",
+      "img": "https://cdn.mos.cms.futurecdn.net/Q8AZHxznCsWErrof6F3ZJj-1920-80.png"
     },
     {
-      "title": "Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing",
-      "link": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
-      "desc": "Micron has announced its financial results, seeing revenue jump by 366 percent, but it doesn't sound...",
-      "img": "https://cdn.mos.cms.futurecdn.net/DHmiBDE6X7D5zmazQqdPfG-1920-80.jpg"
+      "title": "Save up to 39% on a new Elegoo 3D printer before the holidays, starting from $159",
+      "link": "https://www.tomshardware.com/3d-printing/save-up-to-39-percent-on-a-new-elegoo-3d-printer-before-the-holidays-starting-from-usd159-score-christmas-sale-discounts-on-top-resin-and-fdm-models-with-extra-savings-on-bundles-and-consumables",
+      "desc": "Elegoo's Christmas sale means you can score savings of up to 39% on one of these filament and resin ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/cFFLLp7FTFyWXDiojAj3s6-1920-80.png"
     },
     {
-      "title": "Nintendo patent filing details AI trick for shrinking game files without losing quality",
-      "link": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times",
-      "desc": "Nintendo patent application US 2026/0406103 describes an AI-powered lossless compression method that...",
-      "img": "https://cdn.mos.cms.futurecdn.net/WpJiVrASCxzrxsTRCizY6E-1920-80.jpg"
+      "title": "Dune II 3D remake expands game footprint from four to 5,000 floppy disks",
+      "link": "https://www.tomshardware.com/video-games/retro-gaming/dune-ii-3d-remake-expands-game-footprint-from-four-to-5-000-floppy-disks-thankfully-dune-20k-is-actually-a-free-7-7gb-zip-download-with-no-diskettes-required",
+      "desc": "A fan project based on Westwood's seminal RTS title Dune II has been released 24 years after the ori...",
+      "img": "https://cdn.mos.cms.futurecdn.net/emaxcferSy4JC6ZzwVUVbe-1920-80.jpg"
     },
     {
-      "title": "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned",
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
-      "desc": "Nvidia board members started talking to the Trump administration the day after Jensen Huang resigned...",
-      "img": "https://cdn.mos.cms.futurecdn.net/vdXJTrKjdyB8ZSWQCwqEaV-1920-80.jpg"
+      "title": "Upgrade to a Mini PC and save on space and power",
+      "link": "https://www.tomshardware.com/desktops/mini-pcs/upgrade-to-a-mini-pc-and-save-on-space-and-power-choose-from-acemagic-beelink-geekom-gmktec-and-minisforum",
+      "desc": "Grab one of these great mini PC deals for the holidays and enhance your setup.",
+      "img": "https://cdn.mos.cms.futurecdn.net/mRJZdumUBcnEy7fxBgVU9L-1920-80.jpg"
     },
     {
-      "title": "For the first time in 7 years, research teams unlock new superconductivity record",
-      "link": "https://www.tomshardware.com/tech-industry/superconductors/for-the-first-time-in-7-years-research-teams-unlock-new-superconductivity-record-exotic-material-shows-onset-of-superconductivity-at-temps-exceeding-26-6-degrees-fahrenheit",
-      "desc": "Three research groups from China and Germany achieved the onset of superconductivity at around 26.6 ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/fGhE3CKXrAvnY8HtsAMUi-1920-80.png"
+      "title": "Give yourself the gift of an ad-free Tom's Hardware this holiday season",
+      "link": "https://www.tomshardware.com/gift-guides-seasonal-sales/give-yourself-the-gift-of-an-ad-free-toms-hardware-this-holiday-season-unlock-access-to-bench-deeper-stories-and-much-more-with-a-premium-subscription",
+      "desc": "Kick back with some of our most in-depth articles and an uninterrupted reading experience for the ho...",
+      "img": "https://cdn.mos.cms.futurecdn.net/Wn22Ey3H5NwCk8tYN2m9RY-1920-80.jpg"
     },
     {
-      "title": "PS5 goes through intense cigarette smoking torture tests, PlayStation Portal shaken in bags of flour",
-      "link": "https://www.tomshardware.com/video-games/playstation/ps5-goes-through-intense-cigarette-smoking-torture-tests-playstation-portal-shaken-in-bags-of-flour-sony-shares-qa-process-in-response-to-console-overheating-concerns-but-still-doesnt-address-gta-6-overheating-complaints",
-      "desc": "After gamers complained about console overheating, Sony revealed some of its most interesting qualit...",
-      "img": "https://cdn.mos.cms.futurecdn.net/maFgwMQTUaeEQ5LabmVSsW-1920-80.jpg"
+      "title": "PBS station recovers 50 terabytes of 70-year-old TV archives after cloud provider went under",
+      "link": "https://www.tomshardware.com/software/cloud-storage/pbs-station-recovers-50-terabytes-of-70-year-old-tv-archives-after-cloud-provider-went-under-court-ordered-iron-mountain-to-cooperate-but-station-had-to-pay-overdue-storage-fees",
+      "desc": "Nine PBS has recovered its TV archive after suing Iron Mountain over data stranded when cloud vendor...",
+      "img": "https://cdn.mos.cms.futurecdn.net/WVMd7mn5YGPzvTTh9MpPa7-1920-80.jpg"
     }
   ],
   "crypto": [
@@ -153,6 +153,12 @@
   ],
   "various": [
     {
+      "title": "Developer Uses AI to Build a 3D ‘Mario 64’-Style Game for the NES",
+      "link": "https://gizmodo.com/developer-uses-ai-to-build-a-3d-mario-64-style-game-for-the-nes-2000854343",
+      "desc": "A little coding black magic has brought a Super Mario 64-style experience to Nintendo’s original 8-b...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Oblo-screen-e1797630661829-1280x853.jpg"
+    },
+    {
       "title": "Maduro Raid Soldier Who Won $400,000 in Polymarket Bets Convicted of Wire Fraud",
       "link": "https://gizmodo.com/maduro-raid-soldier-who-won-400000-in-polymarket-bets-convicted-of-wire-fraud-2000854522",
       "desc": "Four other charges didn't stick.",
@@ -181,12 +187,6 @@
       "link": "https://gizmodo.com/nvidia-we-had-no-choice-but-to-bring-back-its-philandering-ceo-2000854425",
       "desc": "In a letter to Congress, Nvidia's board also disclosed that at least three separate Trump officials ...",
       "img": "https://gizmodo.com/app/uploads/2026/04/Nvidia-Jensen-Huang-Project-Digits-and-Laptop-1280x853.jpg"
-    },
-    {
-      "title": "OpenAI’s Latest Model Sees the World Around You, Screams",
-      "link": "https://gizmodo.com/openais-latest-model-sees-the-world-around-you-screams-2000854420",
-      "desc": "The company is still trying to figure out the reason behind the “statistically significant” uptick i...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/DigitalScream2-1280x855.jpg"
     }
   ]
 }
