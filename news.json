@@ -1,6 +1,12 @@
 {
   "games": [
     {
+      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
+      "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+      "desc": "The Epic Games Store continues to give away a free game each week, and this week's offering is anoth...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300"
+    },
+    {
       "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
       "link": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
       "desc": "Skydance and Xbox announced a deal on Friday to expand their existing partnership with a new Halo mo...",
@@ -29,15 +35,21 @@
       "link": "https://www.gamespot.com/articles/the-best-co-op-games-of-2026-according-to-metacritic/",
       "desc": "Video games have made for some of the best social experiences for decades, and in 2026, grabbing a c...",
       "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-Co-op-games-2026-Metacritic.jpg?w=300"
-    },
-    {
-      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
-      "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
-      "desc": "The Epic Games Store continues to give away a free game each week, and this week's offering is anoth...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300"
     }
   ],
   "movies": [
+    {
+      "title": "The Russos Can Predict Avengers ‘Controversy.’ What That Means For Secret Wars",
+      "link": "https://www.cinemablend.com/movies/russos-predict-avengers-controversy-secret-wars",
+      "desc": "Their work on Doomsday is currently causing quite a stir.",
+      "img": "https://cdn.mos.cms.futurecdn.net/p3PRRAUrkwHe8wP9D2n4VP-1920-80.jpg"
+    },
+    {
+      "title": "Karen Gillan Shared A Corseted Jumanji Moment I Didn’t Get To See Before",
+      "link": "https://www.cinemablend.com/movies/karen-gillan-reveals-corseted-outfit-jumanji-moment",
+      "desc": "Looks like her half-shirt and short-shorts days are over!",
+      "img": "https://cdn.mos.cms.futurecdn.net/tjJKjif4QCajVte26YGcyS-1920-80.jpg"
+    },
     {
       "title": "There’s A Wild Doomsday Theory About Ant-Man and Cassie’s Phone Call That I’m Actually Buying",
       "link": "https://www.cinemablend.com/movies/wild-doomsday-theory-ant-man-cassie-phone-call-im-actually-buying-secret-wars",
@@ -61,56 +73,44 @@
       "link": "https://www.cinemablend.com/streaming-news/ray-gunn-long-in-making-a-lot-actors-brad-bird-wanted-dead",
       "desc": "It's been a long time coming.",
       "img": "https://cdn.mos.cms.futurecdn.net/cNPjHT5KptkpzyWa63B85T-1920-80.png"
-    },
-    {
-      "title": "Zendaya Revealed One Thing She Does That ‘Annoys’ Tom Holland (And Her Sassy Response Is A+)",
-      "link": "https://www.cinemablend.com/movies/zendaya-revealed-one-thing-she-does-annoys-tom-holland",
-      "desc": "These two really are couple goals.",
-      "img": "https://cdn.mos.cms.futurecdn.net/NHXv25PNcoDLYGx3q5pjsZ-1920-80.jpg"
-    },
-    {
-      "title": "Dune 3 Made A BIG Change From The Book To That Death Scene, And I'm So Happy They Did",
-      "link": "https://www.cinemablend.com/movies/dune-3-big-change-book-messiah-chani-death-scene-so-happy-zendaya",
-      "desc": "SPOILERS ahead for Dune: Part III.",
-      "img": "https://cdn.mos.cms.futurecdn.net/7sBnx8wFDPMAZqBdHv2h7n-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "NZXT warranty swap sent a customer used RAM and SSDs in place of his $3,000 workstation",
-      "link": "https://www.tomshardware.com/desktops/gaming-pcs/nzxt-warranty-swap-sent-a-customer-used-ram-and-ssds-in-place-of-his-usd3-000-workstation-emails-show-the-rma-process-that-took-months",
-      "desc": "After months of issues with an NZXT prebuilt, this Redditor got a replacement PC, only to run into m...",
-      "img": "https://cdn.mos.cms.futurecdn.net/Q8AZHxznCsWErrof6F3ZJj-1920-80.png"
+      "title": "Raspberry Pi confirms it will close its flagship store in Cambridge",
+      "link": "https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores",
+      "desc": "Raspberry Pi says it will close its flagship store in Cambridge before the year is out.",
+      "img": "https://cdn.mos.cms.futurecdn.net/gMsa4EUfEGCrxoSsGkXH3F-1920-80.jpg"
     },
     {
-      "title": "Save up to 39% on a new Elegoo 3D printer before the holidays, starting from $159",
-      "link": "https://www.tomshardware.com/3d-printing/save-up-to-39-percent-on-a-new-elegoo-3d-printer-before-the-holidays-starting-from-usd159-score-christmas-sale-discounts-on-top-resin-and-fdm-models-with-extra-savings-on-bundles-and-consumables",
-      "desc": "Elegoo's Christmas sale means you can score savings of up to 39% on one of these filament and resin ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/cFFLLp7FTFyWXDiojAj3s6-1920-80.png"
+      "title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
+      "link": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
+      "desc": "Unitcom introduced the Memory Re line of gaming PCs, which paired an AMD Ryzen 7 5700X CPU with a si...",
+      "img": "https://cdn.mos.cms.futurecdn.net/gFRiUEY6TqpGUqf35kYEM3-1920-80.png"
     },
     {
-      "title": "Dune II 3D remake expands game footprint from four to 5,000 floppy disks",
-      "link": "https://www.tomshardware.com/video-games/retro-gaming/dune-ii-3d-remake-expands-game-footprint-from-four-to-5-000-floppy-disks-thankfully-dune-20k-is-actually-a-free-7-7gb-zip-download-with-no-diskettes-required",
-      "desc": "A fan project based on Westwood's seminal RTS title Dune II has been released 24 years after the ori...",
-      "img": "https://cdn.mos.cms.futurecdn.net/emaxcferSy4JC6ZzwVUVbe-1920-80.jpg"
+      "title": "Asus ROG Strix XG259QWPG Ace 25-inch OLED eSports gaming monitor review: FHD at 540 Hz",
+      "link": "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg259qwpg-ace-25-inch-oled-esports-gaming-monitor-review",
+      "desc": "The Asus ROG Strix XG259QWPG Ace is an eSports competition display built around a 25-inch Tandem WOL...",
+      "img": "https://cdn.mos.cms.futurecdn.net/vKAd96qCm5fnZudvwdKUkc-1920-80.jpg"
     },
     {
-      "title": "Upgrade to a Mini PC and save on space and power",
-      "link": "https://www.tomshardware.com/desktops/mini-pcs/upgrade-to-a-mini-pc-and-save-on-space-and-power-choose-from-acemagic-beelink-geekom-gmktec-and-minisforum",
-      "desc": "Grab one of these great mini PC deals for the holidays and enhance your setup.",
-      "img": "https://cdn.mos.cms.futurecdn.net/mRJZdumUBcnEy7fxBgVU9L-1920-80.jpg"
+      "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+      "desc": "Nvidia passes responsibility for unauthorized access to its hardware to cloud service providers.",
+      "img": "https://cdn.mos.cms.futurecdn.net/rMEtrL4LyKa5zyZtuiwKpP-1920-80.jpg"
     },
     {
-      "title": "Give yourself the gift of an ad-free Tom's Hardware this holiday season",
-      "link": "https://www.tomshardware.com/gift-guides-seasonal-sales/give-yourself-the-gift-of-an-ad-free-toms-hardware-this-holiday-season-unlock-access-to-bench-deeper-stories-and-much-more-with-a-premium-subscription",
-      "desc": "Kick back with some of our most in-depth articles and an uninterrupted reading experience for the ho...",
-      "img": "https://cdn.mos.cms.futurecdn.net/Wn22Ey3H5NwCk8tYN2m9RY-1920-80.jpg"
+      "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
+      "desc": "Tesla's semiconductor R&D facility will be larger than the Albany NanoTech R&D complex and is set to...",
+      "img": "https://cdn.mos.cms.futurecdn.net/XSmGCAUBerwsBhZgUEkxS-1920-80.jpg"
     },
     {
-      "title": "PBS station recovers 50 terabytes of 70-year-old TV archives after cloud provider went under",
-      "link": "https://www.tomshardware.com/software/cloud-storage/pbs-station-recovers-50-terabytes-of-70-year-old-tv-archives-after-cloud-provider-went-under-court-ordered-iron-mountain-to-cooperate-but-station-had-to-pay-overdue-storage-fees",
-      "desc": "Nine PBS has recovered its TV archive after suing Iron Mountain over data stranded when cloud vendor...",
-      "img": "https://cdn.mos.cms.futurecdn.net/WVMd7mn5YGPzvTTh9MpPa7-1920-80.jpg"
+      "title": "Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU",
+      "link": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c",
+      "desc": "TrashBench carved out the internals of an old AC outdoor unit and put an Intel Core i9-14900K and RT...",
+      "img": "https://cdn.mos.cms.futurecdn.net/pvzufZSS2FjVzMwqvVR3x8-1920-80.png"
     }
   ],
   "crypto": [
@@ -153,40 +153,40 @@
   ],
   "various": [
     {
+      "title": "The Head of the FAA Reportedly Wants Human Traffic Control Decisions to Be the ‘Exception’",
+      "link": "https://gizmodo.com/the-head-of-the-faa-reportedly-wants-human-traffic-control-decisions-to-be-the-exception-2000854549",
+      "desc": "FAA administrator Bryan Bedford is reportedly pushing for more AI oversight, and human \"control by e...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/bryan-bedford-faa-1280x853.jpg"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Shouldn’t Have Been (Allegedly) Made Like This",
+      "link": "https://gizmodo.com/avengers-doomsday-shouldnt-have-been-allegedly-made-like-this-2000854482",
+      "desc": "A big movie like 'Avengers: Doomsday' will require some extra work, but is it worth this kind of has...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-doom-dolby-1280x853.jpg"
+    },
+    {
+      "title": "Slice It Up With a New ‘Kagurabachi’ Trailer",
+      "link": "https://gizmodo.com/slice-it-up-with-a-new-kagurabachi-trailer-2000854533",
+      "desc": "What was once a meme amongst shonen heads will be a full-blown shonen anime when 'Kagurabachi' lands...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/kagurabachi-anime-hed-1280x853.jpg"
+    },
+    {
+      "title": "VPN Company Windscribe Leaves Canada, and Trolls Canada, Over Surveillance",
+      "link": "https://gizmodo.com/vpn-company-windscribe-leaves-canada-and-trolls-canada-over-surveillance-2000854282",
+      "desc": "The Toronto-based company says it will move its headquarters elsewhere because of Bill C-22, the cou...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Windscribe-ElbowsApp-Mark-Carney-Parody-Message-1280x853.jpg"
+    },
+    {
+      "title": "Over 1 Million Circular Saw Blades Recalled Over Detaching Teeth",
+      "link": "https://gizmodo.com/over-1-million-circular-saw-blades-recalled-over-detaching-teeth-2000854475",
+      "desc": "Dozens of users have reported detached teeth, with one experiencing permanent vision loss.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/dewalt-saw-1280x853.jpg"
+    },
+    {
       "title": "Developer Uses AI to Build a 3D ‘Mario 64’-Style Game for the NES",
       "link": "https://gizmodo.com/developer-uses-ai-to-build-a-3d-mario-64-style-game-for-the-nes-2000854343",
       "desc": "A little coding black magic has brought a Super Mario 64-style experience to Nintendo’s original 8-b...",
       "img": "https://gizmodo.com/app/uploads/2026/12/Oblo-screen-e1797630661829-1280x853.jpg"
-    },
-    {
-      "title": "Maduro Raid Soldier Who Won $400,000 in Polymarket Bets Convicted of Wire Fraud",
-      "link": "https://gizmodo.com/maduro-raid-soldier-who-won-400000-in-polymarket-bets-convicted-of-wire-fraud-2000854522",
-      "desc": "Four other charges didn't stick.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/GettyImages-2253851943-1280x853.jpg"
-    },
-    {
-      "title": "Google DeepMind Safety Researcher Resigns, Warns of ‘AI Chernobyl’",
-      "link": "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503",
-      "desc": "Neel Nanda joins a growing list of resignations from frontier labs over AI safety.",
-      "img": "https://gizmodo.com/app/uploads/2026/10/Google-DeepMind-1280x853.jpg"
-    },
-    {
-      "title": "Whistleblower Says FAA’s AI Tools Are Making Flying More Dangerous",
-      "link": "https://gizmodo.com/whistleblower-says-faas-ai-tools-are-making-flying-more-dangerous-2000854394",
-      "desc": "Anyway, safe travels this holiday season.",
-      "img": "https://gizmodo.com/app/uploads/2025/07/airport-radar-air-traffic-control-1280x853.jpg"
-    },
-    {
-      "title": "Green Yuri Fans Are Gonna Be Eating Good With Its Anime Adaptation",
-      "link": "https://gizmodo.com/the-guy-she-was-interested-in-wasnt-a-guy-at-all-green-yuri-anime-2000854323",
-      "desc": "CloverWorks' adaptation of 'The Guy She Was Interested in Wasn't a Guy at All' hits all the right no...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/The-Guy-She-Was-Interested-In-Wasnt-A-Guy-At-All-1280x853.jpg"
-    },
-    {
-      "title": "Nvidia: We Had No Choice But to Bring Back Our Philandering CEO",
-      "link": "https://gizmodo.com/nvidia-we-had-no-choice-but-to-bring-back-its-philandering-ceo-2000854425",
-      "desc": "In a letter to Congress, Nvidia's board also disclosed that at least three separate Trump officials ...",
-      "img": "https://gizmodo.com/app/uploads/2026/04/Nvidia-Jensen-Huang-Project-Digits-and-Laptop-1280x853.jpg"
     }
   ]
 }
