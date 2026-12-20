@@ -39,6 +39,24 @@
   ],
   "movies": [
     {
+      "title": "It’s Been More Than 20 Years, And Jack Black Still Can’t Believe One Beloved Movie Cast Him",
+      "link": "https://www.cinemablend.com/movies/jack-black-still-cant-believe-the-holiday-casting",
+      "desc": "Even a successful movie star can have imposter syndrome.",
+      "img": "https://cdn.mos.cms.futurecdn.net/4JAU32XMMvmGcMKdnBYZ9o-1920-80.jpg"
+    },
+    {
+      "title": "2 Broke Girls Wasn’t The Only Time Kat Dennings Dealt With An Uncomfortable Body Incident",
+      "link": "https://www.cinemablend.com/television/2-broke-girls-kat-dennings-uncomfortable-body-incident-nick-and-norahs-infinite-playlist",
+      "desc": "The Shifting Gears star speaks out.",
+      "img": "https://cdn.mos.cms.futurecdn.net/RHgoZ7NSFZRbpwitZgtZh4-1920-80.jpg"
+    },
+    {
+      "title": "To The Surprise Of No One, Avengers: Doomsday Made Outrageous Money At The Weekend Box Office",
+      "link": "https://www.cinemablend.com/movies/avengers-doomsday-box-office-dune-three-dunesday",
+      "desc": "Diving into a pile of coins in a cartoon-level money.",
+      "img": "https://cdn.mos.cms.futurecdn.net/Dv6FEib2XqXWcZF9erbd35-1920-80.jpg"
+    },
+    {
       "title": "More Fans Than You’d Think Missed THAT Fantastic Four Joke Made In Front Of Chris Evans In Doomsday",
       "link": "https://www.cinemablend.com/movies/fans-missed-fantastic-four-joke-chris-evans-steve-rogers-james-avengers-doomsday",
       "desc": "Avengers: Doomsday includes a hilarious callback to Chris Evans' superhero past.",
@@ -55,65 +73,53 @@
       "link": "https://www.cinemablend.com/movies/sebastian-stan-talks-batman-part-ii-role-transformation-incognito-public-camera-test",
       "desc": "Seriously, what are we about to see?",
       "img": "https://cdn.mos.cms.futurecdn.net/iSw5CUuWuD7zsUegKdQjJW-1920-80.jpg"
-    },
-    {
-      "title": "I Think There's A Clear Plot Hole In Dune 3 I Need To Talk Out",
-      "link": "https://www.cinemablend.com/movies/plot-hole-dune-3-leto-ghanima-ancestral-memories",
-      "desc": "Did anyone else notice this?",
-      "img": "https://cdn.mos.cms.futurecdn.net/RfPnrDZJK487Gu4yT7HjT-1920-80.jpg"
-    },
-    {
-      "title": "Digger Flopped, But I Appreciate A Producer’s Honest Take On Making The Tom Cruise Movie",
-      "link": "https://www.cinemablend.com/movies/digger-producer-shared-take-after-tom-cruise-movie-flopped",
-      "desc": "This is a positive way to look at it.",
-      "img": "https://cdn.mos.cms.futurecdn.net/FR6BekNnrdibTFZkQZo6kc-1920-80.jpg"
-    },
-    {
-      "title": "I Got Emotional Watching Home Alone After Catherine O’Hara’s Death This Year. I’m Not The Only One",
-      "link": "https://www.cinemablend.com/movies/emotional-watching-home-alone-after-catherine-oharas-death",
-      "desc": "I definitely needed a box of tissues.",
-      "img": "https://cdn.mos.cms.futurecdn.net/5n74HYk8Lwo9S2XnQBUCid-1920-80.jpg"
     }
   ],
   "tech": [
+    {
+      "title": "Axiloop MC8 hands-on — $1,499 eight-tool Klipper 3D printer undercuts Bambu Lab's H3C by $1,000",
+      "link": "https://www.tomshardware.com/3d-printing/axiloop-mc8-hands-on-usd1-499-eight-tool-klipper-3d-printer-undercuts-bambu-labs-h3c-by-usd1-000",
+      "desc": "This Klipper eight-tool 3D printer undercuts Bambu Lab’s H3C.",
+      "img": "https://cdn.mos.cms.futurecdn.net/6sCmexsSv6DSPj2arZbECU-1920-80.jpg"
+    },
+    {
+      "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List",
+      "link": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
+      "desc": "Tokyo-based firms Ubitus, Visual Technology, and NHP Solution were added to the export control list,...",
+      "img": "https://cdn.mos.cms.futurecdn.net/P9KFeX4ogx3XHFrEKoAYLC-1920-80.jpg"
+    },
+    {
+      "title": "New PC power supplies include a built-in battery to keep your PC running during outages and blackouts",
+      "link": "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out",
+      "desc": "Taiwanese power supply specialist FSP has released a new range of EnerXCube PC PSUs designed to keep...",
+      "img": "https://cdn.mos.cms.futurecdn.net/zzDLSp2c7yBWL9FuKocWEA-1920-80.jpg"
+    },
+    {
+      "title": "Get 70% off Meshy 7.5 — create detailed 3D game models that go easy on your GPU",
+      "link": "https://www.tomshardware.com/software/get-70-percent-off-meshy-7-5-create-detailed-3d-game-models-that-go-easy-on-your-gpu",
+      "desc": "Try Meshy 7.5, Meshy's newest AI 3D model generator, for 70% off. New customers pay only $6 for the ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/CJup9A8P8hoozEGNC4NrFT-1920-80.png"
+    },
+    {
+      "title": "Ukraine airdrops explosive ground robots from aerial drones to blow up Russian dugouts",
+      "link": "https://www.tomshardware.com/tech-industry/drones/ukraine-airdrops-explosive-ground-robots-from-aerial-drones-to-blow-up-russian-dugouts-10-month-operation-whale-recaptures-over-300-square-miles-across-a-45-mile-frontline",
+      "desc": "The Ukrainians successfully recaptured over 300 square miles of territory with the help of these uni...",
+      "img": "https://cdn.mos.cms.futurecdn.net/zviGc2n7TXrjxExftyTCyf-1920-80.jpg"
+    },
     {
       "title": "be quiet! Dark Power Pro 14 IO 1600W power supply review: Pricey, but reasonable for its class",
       "link": "https://www.tomshardware.com/pc-components/power-supplies/be-quiet-dark-power-pro-14-io-1600w-power-supply-review",
       "desc": "be quiet!'s flagship returns with a CWT-built Titanium platform, an 800W fanless window, and IO Cent...",
       "img": "https://cdn.mos.cms.futurecdn.net/tXRyfbWiKpEtupgjFmxKsU-1920-80.jpg"
-    },
-    {
-      "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results",
-      "desc": "Available today for all major browsers, Just the Links scrubs AI overviews from Google Search and Bi...",
-      "img": "https://cdn.mos.cms.futurecdn.net/X2KHRscoj94WyzbczddYRD-1920-80.jpg"
-    },
-    {
-      "title": "Intel-backed open-source AV2 encoder is now available for testing",
-      "link": "https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1",
-      "desc": "SVT-AV2 released, potential adopters can now evaluate AV2 encoder for viability.",
-      "img": "https://cdn.mos.cms.futurecdn.net/dDPuBqge5jXGDgh2acTuQG-1920-80.jpg"
-    },
-    {
-      "title": "Researchers develop an energy-efficient LLM that cuts energy use 96% and uses only2.5 watts to produce 100 words per second",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
-      "desc": "The team removed matrix multiplication from LLM processing and replaced it with more basic arithmeti...",
-      "img": "https://cdn.mos.cms.futurecdn.net/T6XFraUQWtJWGr3ZneeERk-1920-80.jpg"
-    },
-    {
-      "title": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints",
-      "link": "https://www.tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry",
-      "desc": "SeedSigner lead developer asked Claude to make him a 3D print watcher that matches a simulated print...",
-      "img": "https://cdn.mos.cms.futurecdn.net/CWEFFbRwBnNw8w739WpSq5-1920-80.jpg"
-    },
-    {
-      "title": "Open-source Stuttometer pinpoints PC game stutter causes in real time",
-      "link": "https://www.tomshardware.com/video-games/pc-gaming/open-source-stuttometer-pinpoints-pc-game-stutter-causes-in-real-time-runs-on-24mb-of-ram-with-no-dll-injection-or-kernel-drivers",
-      "desc": "Stuttometer runs quietly in the background, and when it detects a frame spike, it freezes a ~280 ms ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/TUweS44TApv36DmtrkbV6m-1920-80.jpg"
     }
   ],
   "crypto": [
+    {
+      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fight...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0M82T6GJT83ZQSGFCH1S1H/2026-year-in-review.png"
+    },
     {
       "title": "How the fight against financial crime is helping criminals",
       "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -143,15 +149,33 @@
       "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg"
-    },
-    {
-      "title": "Binance restricts KuCoin transactions following EU sanctions",
-      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger c...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png"
     }
   ],
   "various": [
+    {
+      "title": "The Big New Trailers and Info From Jump Festa 2027",
+      "link": "https://gizmodo.com/the-big-new-trailers-and-info-from-jump-festa-2027-2000854573",
+      "desc": "'Dan Da Dan,' 'My Hero Academia,' and more came to this year's Jump Festa with big news for their fa...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/jump-festa2027-hed-1280x853.jpg"
+    },
+    {
+      "title": "Open Channel: What’d You Think of ‘Avengers: Doomsday’ and ‘Dune: Part Three’?",
+      "link": "https://gizmodo.com/open-channel-whatd-you-think-of-avengers-doomsday-and-dune-part-three-2000854554",
+      "desc": "It's time: whether you saw 'Dune: Part Three,' 'Avengers: Doomsday,' or both, we'd like to know how ...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-Chris-Evans-1280x853.jpg"
+    },
+    {
+      "title": "You’ll Never Guess What the Wokest Walmart Heiress Is Speaking Out Against",
+      "link": "https://gizmodo.com/youll-never-guess-what-the-wokest-walmart-heiress-is-speaking-out-against-2000854580",
+      "desc": "Just kidding. I'm sure you have guessed by now.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/christy-walton-walmart-heir-1280x881.jpg"
+    },
+    {
+      "title": "Flock Moves to Delete Old Police Searches as Another Cop is Charged With LPR-Based Stalking",
+      "link": "https://gizmodo.com/flock-moves-to-delete-old-police-searches-as-another-cop-is-charged-with-lpr-based-stalking-2000854575",
+      "desc": "The company that promised permanent audit logs is now putting an expiration date on them.",
+      "img": "https://gizmodo.com/app/uploads/2026/09/flock-camera-miami-2026-1280x853.jpg"
+    },
     {
       "title": "Robert Eggers Might Not Scare Up a ‘Christmas Carol’ Movie Anymore",
       "link": "https://gizmodo.com/robert-eggers-might-not-scare-up-a-christmas-carol-movie-anymore-2000854487",
@@ -163,30 +187,6 @@
       "link": "https://gizmodo.com/39-sci-fi-fantasy-and-horror-authors-pick-their-favorite-sci-fi-fantasy-and-horror-books-of-2026-2000852016",
       "desc": "What were your favorite current sci-fi, fantasy, and horror authors reading and loving this year? io...",
       "img": "https://gizmodo.com/app/uploads/2026/12/YIR_Authors_on_Authors-2-2-1280x853.jpg"
-    },
-    {
-      "title": "Hot Mics Are Literally Everywhere Right Now",
-      "link": "https://gizmodo.com/hot-mics-are-everywhere-ai-gadgets-2000852856",
-      "desc": "Between always-listening devices from Apple and Amazon and AI earbuds from Plaud and Nothing, the wo...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Hot-Mics-are-everywhere-2-1280x853.jpg"
-    },
-    {
-      "title": "‘Some Legitimate Research Will Be Blocked’: Anthropic Adds Unpopular New ’Safegaurd’",
-      "link": "https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556",
-      "desc": "AI social media is not happy about this.",
-      "img": "https://gizmodo.com/app/uploads/2026/03/dario-amodei-legal-brief-1280x865.jpg"
-    },
-    {
-      "title": "‘Dan Da Dan’ Is Getting a Third Season and a Movie",
-      "link": "https://gizmodo.com/dan-da-dan-anime-season-3-release-date-movie-announcement-science-saru-2000854165",
-      "desc": "Science Saru's madcap, lovey-dovey sci-fi anime is doubling down with a third season next July and a...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Dan-Da-Dan-Science-Saru-1280x853.jpg"
-    },
-    {
-      "title": "Skydance Will Try Making ‘Halo’ and ‘Warcraft’ Adaptation-Worthy Again",
-      "link": "https://gizmodo.com/skydance-will-try-making-halo-and-warcraft-adaptation-worthy-again-2000854536",
-      "desc": "'Halo' gets a movie, 'Warcraft' comes to TV, and most importantly for Xbox, it gets a do-over on ada...",
-      "img": "https://gizmodo.com/app/uploads/2025/10/halo-campaign-evolved-1280x853.jpg"
     }
   ]
 }
