@@ -77,6 +77,12 @@
   ],
   "tech": [
     {
+      "title": "42% of tested websites with 'reject all' cookies option still loaded tracking services anyway",
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/42-percent-of-tested-websites-with-reject-all-cookies-option-still-loaded-tracking-services-anyway-97-percent-lack-strong-content-security-policy-and-47-9-percent-earn-poor-or-failing-marks",
+      "desc": "OpenDingo said that only 5,383 websites out of the 40,2156 it has tested confirmed and followed visi...",
+      "img": "https://cdn.mos.cms.futurecdn.net/SS9HUuGkoiusDFKnhifSLn-1920-80.png"
+    },
+    {
       "title": "Raspberry Pi confirms it will close its flagship store in Cambridge",
       "link": "https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores",
       "desc": "Raspberry Pi says it will close its flagship store in Cambridge before the year is out.",
@@ -105,15 +111,21 @@
       "link": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
       "desc": "Tesla's semiconductor R&D facility will be larger than the Albany NanoTech R&D complex and is set to...",
       "img": "https://cdn.mos.cms.futurecdn.net/XSmGCAUBerwsBhZgUEkxS-1920-80.jpg"
-    },
-    {
-      "title": "Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU",
-      "link": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c",
-      "desc": "TrashBench carved out the internals of an old AC outdoor unit and put an Intel Core i9-14900K and RT...",
-      "img": "https://cdn.mos.cms.futurecdn.net/pvzufZSS2FjVzMwqvVR3x8-1920-80.png"
     }
   ],
   "crypto": [
+    {
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Developers have scheduled two upgrades for the Hegótá fork next year",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg"
+    },
+    {
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg"
+    },
     {
       "title": "Binance restricts KuCoin transactions following EU sanctions",
       "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -137,21 +149,15 @@
       "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The rules could drive up electricity costs for large power users, despite opposition from the Trump ...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai.jpg"
-    },
-    {
-      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-      "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if se...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg"
-    },
-    {
-      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The decision marks the second instance of regulatory relief involving tokenized securities this week...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png"
     }
   ],
   "various": [
+    {
+      "title": "‘Some Legitimate Research Will Be Blocked’: Anthropic Adds Unpopular New ’Safegaurd’",
+      "link": "https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556",
+      "desc": "AI social media is not happy about this.",
+      "img": "https://gizmodo.com/app/uploads/2026/03/dario-amodei-legal-brief-1280x865.jpg"
+    },
     {
       "title": "‘Dan Da Dan’ Is Getting a Third Season and a Movie",
       "link": "https://gizmodo.com/dan-da-dan-anime-season-3-release-date-movie-announcement-science-saru-2000854165",
@@ -181,12 +187,6 @@
       "link": "https://gizmodo.com/the-head-of-the-faa-reportedly-wants-human-traffic-control-decisions-to-be-the-exception-2000854549",
       "desc": "FAA administrator Bryan Bedford is reportedly pushing for more AI oversight, and human \"control by e...",
       "img": "https://gizmodo.com/app/uploads/2026/12/bryan-bedford-faa-1280x853.jpg"
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Shouldn’t Have Been (Allegedly) Made Like This",
-      "link": "https://gizmodo.com/avengers-doomsday-shouldnt-have-been-allegedly-made-like-this-2000854482",
-      "desc": "A big movie like 'Avengers: Doomsday' will require some extra work, but is it worth this kind of has...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-doom-dolby-1280x853.jpg"
     }
   ]
 }
