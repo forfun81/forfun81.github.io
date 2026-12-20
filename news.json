@@ -39,6 +39,30 @@
   ],
   "movies": [
     {
+      "title": "Toothless Has A Santa Hat At Epic Universe, And It’s The Christmas Touch I Didn’t Know I Needed",
+      "link": "https://www.cinemablend.com/theme-parks/toothless-gets-santa-hat-epic-universe-christmas",
+      "desc": "How did Toothless manage to get even cuter?",
+      "img": "https://cdn.mos.cms.futurecdn.net/iqugq4xiyfdDSnhWwmZzHN-1920-80.jpg"
+    },
+    {
+      "title": "One Reason Brad Pitt Is Reportedly Feeling ‘Pressure’ From His Family Amid The Holidays",
+      "link": "https://www.cinemablend.com/movies/brad-pitt-reportedly-feeling-pressure-family-ines-de-ramon",
+      "desc": "They apparently want Pitt to take a big step.",
+      "img": "https://cdn.mos.cms.futurecdn.net/mEijSuN9J9gRfZAN2pLeeL-1920-80.jpg"
+    },
+    {
+      "title": "Tom Cruise’s Jerry Maguire Co-Star Just Dropped A God-Tier Story About What A Legend He Is",
+      "link": "https://www.cinemablend.com/movies/tom-cruise-jerry-maguire-co-star-just-dropped-god-tier-story-filming-jay-mohr",
+      "desc": "He really is the GOAT!",
+      "img": "https://cdn.mos.cms.futurecdn.net/GM93PUq4DUkmbj38svZzqe-1920-80.jpg"
+    },
+    {
+      "title": "I Finally Get The Hint Paul Rudd Was Trying To Give Fans Before Doomsday's Premiere",
+      "link": "https://www.cinemablend.com/movies/finally-get-paul-rudd-hint-before-doomsday",
+      "desc": "The context for this is so bittersweet.",
+      "img": "https://cdn.mos.cms.futurecdn.net/bLrBtbnmXZgjKviVcSMEZ5-1920-80.jpg"
+    },
+    {
       "title": "It’s Been More Than 20 Years, And Jack Black Still Can’t Believe One Beloved Movie Cast Him",
       "link": "https://www.cinemablend.com/movies/jack-black-still-cant-believe-the-holiday-casting",
       "desc": "Even a successful movie star can have imposter syndrome.",
@@ -49,33 +73,15 @@
       "link": "https://www.cinemablend.com/television/2-broke-girls-kat-dennings-uncomfortable-body-incident-nick-and-norahs-infinite-playlist",
       "desc": "The Shifting Gears star speaks out.",
       "img": "https://cdn.mos.cms.futurecdn.net/RHgoZ7NSFZRbpwitZgtZh4-1920-80.jpg"
-    },
-    {
-      "title": "To The Surprise Of No One, Avengers: Doomsday Made Outrageous Money At The Weekend Box Office",
-      "link": "https://www.cinemablend.com/movies/avengers-doomsday-box-office-dune-three-dunesday",
-      "desc": "Diving into a pile of coins in a cartoon-level money.",
-      "img": "https://cdn.mos.cms.futurecdn.net/Dv6FEib2XqXWcZF9erbd35-1920-80.jpg"
-    },
-    {
-      "title": "More Fans Than You’d Think Missed THAT Fantastic Four Joke Made In Front Of Chris Evans In Doomsday",
-      "link": "https://www.cinemablend.com/movies/fans-missed-fantastic-four-joke-chris-evans-steve-rogers-james-avengers-doomsday",
-      "desc": "Avengers: Doomsday includes a hilarious callback to Chris Evans' superhero past.",
-      "img": "https://cdn.mos.cms.futurecdn.net/Kf9Pyvp3Rwp8hy5ZnGWoxe-1920-80.jpg"
-    },
-    {
-      "title": "David Corenswet Says His Squat Goals Are ‘Nothing Impressive,’ But C'mon Bro",
-      "link": "https://www.cinemablend.com/movies/david-corenswet--squat-goals-mr-irrelevant-superman-1.5x-opinion-workout",
-      "desc": "He's Superman, after all.",
-      "img": "https://cdn.mos.cms.futurecdn.net/AqxhhcxWTkGiBWW3i4qDND-1920-80.jpg"
-    },
-    {
-      "title": "I've Wondered Who Sebastian Stan Plays In The Batman: Part II. His Incognito Comments Have Me Shook",
-      "link": "https://www.cinemablend.com/movies/sebastian-stan-talks-batman-part-ii-role-transformation-incognito-public-camera-test",
-      "desc": "Seriously, what are we about to see?",
-      "img": "https://cdn.mos.cms.futurecdn.net/iSw5CUuWuD7zsUegKdQjJW-1920-80.jpg"
     }
   ],
   "tech": [
+    {
+      "title": "XGIMI built a laser engraver with a projector inside",
+      "link": "https://www.tomshardware.com/maker-stem/xgimi-built-a-laser-engraver-with-a-projector-inside-dual-60w-makezen-laser-ditches-vague-red-dots-debuts-at-ces-2027",
+      "desc": "Projection company XGIMI brings its light expertise to consumer lasers.",
+      "img": "https://cdn.mos.cms.futurecdn.net/Bn2JAPonX5iH3Brbss7gjS-1920-80.jpg"
+    },
     {
       "title": "Axiloop MC8 hands-on — $1,499 eight-tool Klipper 3D printer undercuts Bambu Lab's H3C by $1,000",
       "link": "https://www.tomshardware.com/3d-printing/axiloop-mc8-hands-on-usd1-499-eight-tool-klipper-3d-printer-undercuts-bambu-labs-h3c-by-usd1-000",
@@ -105,12 +111,6 @@
       "link": "https://www.tomshardware.com/tech-industry/drones/ukraine-airdrops-explosive-ground-robots-from-aerial-drones-to-blow-up-russian-dugouts-10-month-operation-whale-recaptures-over-300-square-miles-across-a-45-mile-frontline",
       "desc": "The Ukrainians successfully recaptured over 300 square miles of territory with the help of these uni...",
       "img": "https://cdn.mos.cms.futurecdn.net/zviGc2n7TXrjxExftyTCyf-1920-80.jpg"
-    },
-    {
-      "title": "be quiet! Dark Power Pro 14 IO 1600W power supply review: Pricey, but reasonable for its class",
-      "link": "https://www.tomshardware.com/pc-components/power-supplies/be-quiet-dark-power-pro-14-io-1600w-power-supply-review",
-      "desc": "be quiet!'s flagship returns with a CWT-built Titanium platform, an 800W fanless window, and IO Cent...",
-      "img": "https://cdn.mos.cms.futurecdn.net/tXRyfbWiKpEtupgjFmxKsU-1920-80.jpg"
     }
   ],
   "crypto": [
@@ -153,6 +153,18 @@
   ],
   "various": [
     {
+      "title": "Did the FDA Really Just Approve a Bleach-Injection Trial for Cancer Patients?",
+      "link": "https://gizmodo.com/did-the-fda-really-just-approve-a-bleach-injection-trial-for-cancer-patients-2000854597",
+      "desc": "Some FDA-related links relevant to this story are dead, and we have questions.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/nirvana-bleach-album-cover-1280x996.jpg"
+    },
+    {
+      "title": "Watch the ‘Avengers: Doomsday’ Post-Credits Done in Cardboard",
+      "link": "https://gizmodo.com/watch-the-avengers-doomsday-post-credits-done-in-cardboard-2000854590",
+      "desc": "\"No Infinity Vision for 'Avengers: Doomsday'? Psh, no problem,\" said an indie New York theater.",
+      "img": "https://gizmodo.com/app/uploads/2026/11/Avengers-Doomsday-doom-hand-1280x853.jpg"
+    },
+    {
       "title": "The Big New Trailers and Info From Jump Festa 2027",
       "link": "https://gizmodo.com/the-big-new-trailers-and-info-from-jump-festa-2027-2000854573",
       "desc": "'Dan Da Dan,' 'My Hero Academia,' and more came to this year's Jump Festa with big news for their fa...",
@@ -175,18 +187,6 @@
       "link": "https://gizmodo.com/flock-moves-to-delete-old-police-searches-as-another-cop-is-charged-with-lpr-based-stalking-2000854575",
       "desc": "The company that promised permanent audit logs is now putting an expiration date on them.",
       "img": "https://gizmodo.com/app/uploads/2026/09/flock-camera-miami-2026-1280x853.jpg"
-    },
-    {
-      "title": "Robert Eggers Might Not Scare Up a ‘Christmas Carol’ Movie Anymore",
-      "link": "https://gizmodo.com/robert-eggers-might-not-scare-up-a-christmas-carol-movie-anymore-2000854487",
-      "desc": "The 'Werwulf' director seemed to have his own spin on 'A Christmas Carol' cooked up, but would Skyda...",
-      "img": "https://gizmodo.com/app/uploads/2025/06/Robert-Eggers-Nosferatu-1280x853.jpg"
-    },
-    {
-      "title": "39 Sci-Fi, Fantasy, and Horror Authors Pick Their Favorite Sci-Fi, Fantasy, and Horror Books of 2026",
-      "link": "https://gizmodo.com/39-sci-fi-fantasy-and-horror-authors-pick-their-favorite-sci-fi-fantasy-and-horror-books-of-2026-2000852016",
-      "desc": "What were your favorite current sci-fi, fantasy, and horror authors reading and loving this year? io...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/YIR_Authors_on_Authors-2-2-1280x853.jpg"
     }
   ]
 }
