@@ -39,81 +39,99 @@
   ],
   "movies": [
     {
+      "title": "More Fans Than You’d Think Missed THAT Fantastic Four Joke Made In Front Of Chris Evans In Doomsday",
+      "link": "https://www.cinemablend.com/movies/fans-missed-fantastic-four-joke-chris-evans-steve-rogers-james-avengers-doomsday",
+      "desc": "Avengers: Doomsday includes a hilarious callback to Chris Evans' superhero past.",
+      "img": "https://cdn.mos.cms.futurecdn.net/Kf9Pyvp3Rwp8hy5ZnGWoxe-1920-80.jpg"
+    },
+    {
+      "title": "David Corenswet Says His Squat Goals Are ‘Nothing Impressive,’ But C'mon Bro",
+      "link": "https://www.cinemablend.com/movies/david-corenswet--squat-goals-mr-irrelevant-superman-1.5x-opinion-workout",
+      "desc": "He's Superman, after all.",
+      "img": "https://cdn.mos.cms.futurecdn.net/AqxhhcxWTkGiBWW3i4qDND-1920-80.jpg"
+    },
+    {
+      "title": "I've Wondered Who Sebastian Stan Plays In The Batman: Part II. His Incognito Comments Have Me Shook",
+      "link": "https://www.cinemablend.com/movies/sebastian-stan-talks-batman-part-ii-role-transformation-incognito-public-camera-test",
+      "desc": "Seriously, what are we about to see?",
+      "img": "https://cdn.mos.cms.futurecdn.net/iSw5CUuWuD7zsUegKdQjJW-1920-80.jpg"
+    },
+    {
+      "title": "I Think There's A Clear Plot Hole In Dune 3 I Need To Talk Out",
+      "link": "https://www.cinemablend.com/movies/plot-hole-dune-3-leto-ghanima-ancestral-memories",
+      "desc": "Did anyone else notice this?",
+      "img": "https://cdn.mos.cms.futurecdn.net/RfPnrDZJK487Gu4yT7HjT-1920-80.jpg"
+    },
+    {
       "title": "Digger Flopped, But I Appreciate A Producer’s Honest Take On Making The Tom Cruise Movie",
       "link": "https://www.cinemablend.com/movies/digger-producer-shared-take-after-tom-cruise-movie-flopped",
       "desc": "This is a positive way to look at it.",
       "img": "https://cdn.mos.cms.futurecdn.net/FR6BekNnrdibTFZkQZo6kc-1920-80.jpg"
     },
     {
-      "title": "I Got Very Emotional Watching Home Alone After Catherine O’Hara’s Death This Year, And I’m Not The Only One",
+      "title": "I Got Emotional Watching Home Alone After Catherine O’Hara’s Death This Year. I’m Not The Only One",
       "link": "https://www.cinemablend.com/movies/emotional-watching-home-alone-after-catherine-oharas-death",
       "desc": "I definitely needed a box of tissues.",
       "img": "https://cdn.mos.cms.futurecdn.net/5n74HYk8Lwo9S2XnQBUCid-1920-80.jpg"
-    },
-    {
-      "title": "Who Is The MVP Of Avengers: Doomsday? Many Fans Have The Same Pick (And I Totally Agree)",
-      "link": "https://www.cinemablend.com/movies/who-mvp-avengers-doomsday-fans-pick-i-agree-sue-storm",
-      "desc": "She took our breath away.",
-      "img": "https://cdn.mos.cms.futurecdn.net/4ctyTyv9aDiT2Gmr2nA6ag-1920-80.png"
-    },
-    {
-      "title": "Someone Just Pitched Nathan Fielder As The Next Bond Villain, And I Love Denis Villeneuve’s Response",
-      "link": "https://www.cinemablend.com/movies/lance-oppenheim-pitched-nathan-fielder-next-bond-villain-denis-villeneuve-response",
-      "desc": "I can actually see this vision.",
-      "img": "https://cdn.mos.cms.futurecdn.net/o5tKN85qxxKFfFJWLZhQeR-1920-80.jpg"
-    },
-    {
-      "title": "The ‘Meaningful’ Moment Angelina Jolie Shared With Daughter Shiloh Ahead Of That Privacy Statement",
-      "link": "https://www.cinemablend.com/movies/angelina-jolie-shared-meaningful-moment-shiloh-before-privacy-statement",
-      "desc": "Angelina Jolie showed up for her daughter's dance show.",
-      "img": "https://cdn.mos.cms.futurecdn.net/Gcwgi8udW7eNAWu8P8Cmca-1920-80.png"
-    },
-    {
-      "title": "Zendaya (And I) Knew THAT Dune: Part Three Scene Would Get Meme-ed, And They Don’t Disappoint",
-      "link": "https://www.cinemablend.com/movies/zendaya-knew-dune-part-three-dance-scene-meme",
-      "desc": "The path was obvious...",
-      "img": "https://cdn.mos.cms.futurecdn.net/hBbrBB9cn8rFd4hkRu4wE-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "42% of tested websites with 'reject all' cookies option still loaded tracking services anyway",
-      "link": "https://www.tomshardware.com/tech-industry/cyber-security/42-percent-of-tested-websites-with-reject-all-cookies-option-still-loaded-tracking-services-anyway-97-percent-lack-strong-content-security-policy-and-47-9-percent-earn-poor-or-failing-marks",
-      "desc": "OpenDingo said that only 5,383 websites out of the 40,2156 it has tested confirmed and followed visi...",
-      "img": "https://cdn.mos.cms.futurecdn.net/SS9HUuGkoiusDFKnhifSLn-1920-80.png"
+      "title": "be quiet! Dark Power Pro 14 IO 1600W power supply review: Pricey, but reasonable for its class",
+      "link": "https://www.tomshardware.com/pc-components/power-supplies/be-quiet-dark-power-pro-14-io-1600w-power-supply-review",
+      "desc": "be quiet!'s flagship returns with a CWT-built Titanium platform, an 800W fanless window, and IO Cent...",
+      "img": "https://cdn.mos.cms.futurecdn.net/tXRyfbWiKpEtupgjFmxKsU-1920-80.jpg"
     },
     {
-      "title": "Raspberry Pi confirms it will close its flagship store in Cambridge",
-      "link": "https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores",
-      "desc": "Raspberry Pi says it will close its flagship store in Cambridge before the year is out.",
-      "img": "https://cdn.mos.cms.futurecdn.net/gMsa4EUfEGCrxoSsGkXH3F-1920-80.jpg"
+      "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results",
+      "desc": "Available today for all major browsers, Just the Links scrubs AI overviews from Google Search and Bi...",
+      "img": "https://cdn.mos.cms.futurecdn.net/X2KHRscoj94WyzbczddYRD-1920-80.jpg"
     },
     {
-      "title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
-      "link": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
-      "desc": "Unitcom introduced the Memory Re line of gaming PCs, which paired an AMD Ryzen 7 5700X CPU with a si...",
-      "img": "https://cdn.mos.cms.futurecdn.net/gFRiUEY6TqpGUqf35kYEM3-1920-80.png"
+      "title": "Intel-backed open-source AV2 encoder is now available for testing",
+      "link": "https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1",
+      "desc": "SVT-AV2 released, potential adopters can now evaluate AV2 encoder for viability.",
+      "img": "https://cdn.mos.cms.futurecdn.net/dDPuBqge5jXGDgh2acTuQG-1920-80.jpg"
     },
     {
-      "title": "Asus ROG Strix XG259QWPG Ace 25-inch OLED eSports gaming monitor review: FHD at 540 Hz",
-      "link": "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg259qwpg-ace-25-inch-oled-esports-gaming-monitor-review",
-      "desc": "The Asus ROG Strix XG259QWPG Ace is an eSports competition display built around a 25-inch Tandem WOL...",
-      "img": "https://cdn.mos.cms.futurecdn.net/vKAd96qCm5fnZudvwdKUkc-1920-80.jpg"
+      "title": "Researchers develop an energy-efficient LLM that cuts energy use 96% and uses only2.5 watts to produce 100 words per second",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+      "desc": "The team removed matrix multiplication from LLM processing and replaced it with more basic arithmeti...",
+      "img": "https://cdn.mos.cms.futurecdn.net/T6XFraUQWtJWGr3ZneeERk-1920-80.jpg"
     },
     {
-      "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
-      "desc": "Nvidia passes responsibility for unauthorized access to its hardware to cloud service providers.",
-      "img": "https://cdn.mos.cms.futurecdn.net/rMEtrL4LyKa5zyZtuiwKpP-1920-80.jpg"
+      "title": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints",
+      "link": "https://www.tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry",
+      "desc": "SeedSigner lead developer asked Claude to make him a 3D print watcher that matches a simulated print...",
+      "img": "https://cdn.mos.cms.futurecdn.net/CWEFFbRwBnNw8w739WpSq5-1920-80.jpg"
     },
     {
-      "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months",
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
-      "desc": "Tesla's semiconductor R&D facility will be larger than the Albany NanoTech R&D complex and is set to...",
-      "img": "https://cdn.mos.cms.futurecdn.net/XSmGCAUBerwsBhZgUEkxS-1920-80.jpg"
+      "title": "Open-source Stuttometer pinpoints PC game stutter causes in real time",
+      "link": "https://www.tomshardware.com/video-games/pc-gaming/open-source-stuttometer-pinpoints-pc-game-stutter-causes-in-real-time-runs-on-24mb-of-ram-with-no-dll-injection-or-kernel-drivers",
+      "desc": "Stuttometer runs quietly in the background, and when it detects a frame spike, it freezes a ~280 ms ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/TUweS44TApv36DmtrkbV6m-1920-80.jpg"
     }
   ],
   "crypto": [
+    {
+      "title": "How the fight against financial crime is helping criminals",
+      "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax offic...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+      "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9MGVTKWD4GF9XVJX6W1ZSY/where-can-you-acquire-master-degree-in-crypto2.jpg"
+    },
     {
       "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
       "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -131,27 +149,27 @@
       "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger c...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
-    },
-    {
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The decentralized AI network says it has secured its core infrastructure against quantum threats wit...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png"
-    },
-    {
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The rules could drive up electricity costs for large power users, despite opposition from the Trump ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai.jpg"
     }
   ],
   "various": [
+    {
+      "title": "Robert Eggers Might Not Scare Up a ‘Christmas Carol’ Movie Anymore",
+      "link": "https://gizmodo.com/robert-eggers-might-not-scare-up-a-christmas-carol-movie-anymore-2000854487",
+      "desc": "The 'Werwulf' director seemed to have his own spin on 'A Christmas Carol' cooked up, but would Skyda...",
+      "img": "https://gizmodo.com/app/uploads/2025/06/Robert-Eggers-Nosferatu-1280x853.jpg"
+    },
+    {
+      "title": "39 Sci-Fi, Fantasy, and Horror Authors Pick Their Favorite Sci-Fi, Fantasy, and Horror Books of 2026",
+      "link": "https://gizmodo.com/39-sci-fi-fantasy-and-horror-authors-pick-their-favorite-sci-fi-fantasy-and-horror-books-of-2026-2000852016",
+      "desc": "What were your favorite current sci-fi, fantasy, and horror authors reading and loving this year? io...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/YIR_Authors_on_Authors-2-2-1280x853.jpg"
+    },
+    {
+      "title": "Hot Mics Are Literally Everywhere Right Now",
+      "link": "https://gizmodo.com/hot-mics-are-everywhere-ai-gadgets-2000852856",
+      "desc": "Between always-listening devices from Apple and Amazon and AI earbuds from Plaud and Nothing, the wo...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Hot-Mics-are-everywhere-2-1280x853.jpg"
+    },
     {
       "title": "‘Some Legitimate Research Will Be Blocked’: Anthropic Adds Unpopular New ’Safegaurd’",
       "link": "https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556",
@@ -169,24 +187,6 @@
       "link": "https://gizmodo.com/skydance-will-try-making-halo-and-warcraft-adaptation-worthy-again-2000854536",
       "desc": "'Halo' gets a movie, 'Warcraft' comes to TV, and most importantly for Xbox, it gets a do-over on ada...",
       "img": "https://gizmodo.com/app/uploads/2025/10/halo-campaign-evolved-1280x853.jpg"
-    },
-    {
-      "title": "With Veto, Hochul Puts Her Attempt to Blunt Surveillance Pricing Law Out of Its Misery",
-      "link": "https://gizmodo.com/with-veto-hochul-puts-her-attempt-to-blunt-surveillance-pricing-law-out-of-its-misery-2000854553",
-      "desc": "It could have been much worse for surveillance pricing dislikers.",
-      "img": "https://gizmodo.com/app/uploads/2026/11/Hochul-1280x853.jpg"
-    },
-    {
-      "title": "James Bond Will Return In a ‘007 First Light’ Sequel",
-      "link": "https://gizmodo.com/james-bond-will-return-in-a-007-first-light-sequel-2000854418",
-      "desc": "Less than a year after launch, IO Interactive's '007 First Light' already has a sequel guaranteed.",
-      "img": "https://gizmodo.com/app/uploads/2025/09/007-bondgame-hed-1280x853.jpg"
-    },
-    {
-      "title": "The Head of the FAA Reportedly Wants Human Traffic Control Decisions to Be the ‘Exception’",
-      "link": "https://gizmodo.com/the-head-of-the-faa-reportedly-wants-human-traffic-control-decisions-to-be-the-exception-2000854549",
-      "desc": "FAA administrator Bryan Bedford is reportedly pushing for more AI oversight, and human \"control by e...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/bryan-bedford-faa-1280x853.jpg"
     }
   ]
 }
