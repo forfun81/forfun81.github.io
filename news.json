@@ -115,6 +115,24 @@
   ],
   "crypto": [
     {
+      "title": "Bitget secures MiCA license in Austria, eyes European expansion",
+      "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABSJ91A6GJW278BBYXTJVWE/bitget-logo-on-box.jpeg"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABBKBF9H4R4XBVJ5CJ4KM9K/hi-bitcoin-supply-michael-saylor-4.jpg"
+    },
+    {
       "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
       "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI...",
@@ -131,24 +149,6 @@
       "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax offic...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
-    },
-    {
-      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-      "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9MGVTKWD4GF9XVJX6W1ZSY/where-can-you-acquire-master-degree-in-crypto2.jpg"
-    },
-    {
-      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-      "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Developers have scheduled two upgrades for the Hegótá fork next year",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg"
     }
   ],
   "various": [
