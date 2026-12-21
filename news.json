@@ -39,6 +39,12 @@
   ],
   "movies": [
     {
+      "title": "Nothing Like Jumanji’s The Rock Telling You Karen Gillan’s Kicked Your Butt And Your Rib Broke",
+      "link": "https://www.cinemablend.com/movies/jumanji-the-rock-told-alex-wolff-karen-gillan-kicked-broke-rib",
+      "desc": "Don’t mess with Karen Gillan!",
+      "img": "https://cdn.mos.cms.futurecdn.net/WBLqHZnhskKvfXKWjQ7FhM-1920-80.jpg"
+    },
+    {
       "title": "Toothless Has A Santa Hat At Epic Universe, And It’s The Christmas Touch I Didn’t Know I Needed",
       "link": "https://www.cinemablend.com/theme-parks/toothless-gets-santa-hat-epic-universe-christmas",
       "desc": "How did Toothless manage to get even cuter?",
@@ -67,12 +73,6 @@
       "link": "https://www.cinemablend.com/movies/jack-black-still-cant-believe-the-holiday-casting",
       "desc": "Even a successful movie star can have imposter syndrome.",
       "img": "https://cdn.mos.cms.futurecdn.net/4JAU32XMMvmGcMKdnBYZ9o-1920-80.jpg"
-    },
-    {
-      "title": "2 Broke Girls Wasn’t The Only Time Kat Dennings Dealt With An Uncomfortable Body Incident",
-      "link": "https://www.cinemablend.com/television/2-broke-girls-kat-dennings-uncomfortable-body-incident-nick-and-norahs-infinite-playlist",
-      "desc": "The Shifting Gears star speaks out.",
-      "img": "https://cdn.mos.cms.futurecdn.net/RHgoZ7NSFZRbpwitZgtZh4-1920-80.jpg"
     }
   ],
   "tech": [
@@ -115,6 +115,12 @@
   ],
   "crypto": [
     {
+      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg"
+    },
+    {
       "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
       "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fight...",
@@ -143,12 +149,6 @@
       "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Developers have scheduled two upgrades for the Hegótá fork next year",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg"
-    },
-    {
-      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-      "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg"
     }
   ],
   "various": [
