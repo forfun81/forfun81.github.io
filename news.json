@@ -115,6 +115,24 @@
   ],
   "crypto": [
     {
+      "title": "Ondo founder’s mother plans to hire new CEO after court victory",
+      "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO follo...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAE7FC3DFBN36R2ESMNT0DFY/giving-off-office-badge.jpg"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADX3JW7JSMRFR08X6XW9AJP/hi-crypto-bankruptcy-laws-remain-a-mystery-1.jpg"
+    },
+    {
       "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
       "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Exposed information included email addresses and subscription details, but did not include sensitive...",
@@ -131,27 +149,15 @@
       "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
-    },
-    {
-      "title": "US Congress passes bill to ban prediction market bets on war, death",
-      "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD48WX0YKC8R7W4934YD8H5/top-10-congresspeople-involved-in-crypto1.png"
-    },
-    {
-      "title": "AI models cast doubt on agentic payments gaining traction in 2027",
-      "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD2HP0RZHGNWBGX3AA4NN1R/hi-how-to-utilize-ai-agents-in-decentralized-finance-defi-platforms-1.jpg"
     }
   ],
   "various": [
+    {
+      "title": "Cryptography Group Calls for ‘Fair and Non-Discriminatory’ AI Access",
+      "link": "https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048",
+      "desc": "The International Association for Cryptologic Research says existing inequalities will deepen if AI ...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Anthropic-1280x853.jpeg"
+    },
     {
       "title": "Chip Export Control Bill Goes to Trump’s Desk After 331-to-Zero Vote in House",
       "link": "https://gizmodo.com/chip-export-control-bill-goes-to-trumps-desk-after-331-to-zero-vote-in-house-2000855095",
@@ -181,12 +187,6 @@
       "link": "https://gizmodo.com/jensen-huang-knows-hes-on-the-naughty-list-this-year-2000854900",
       "desc": "And he likes it that way.",
       "img": "https://gizmodo.com/app/uploads/2026/12/jensen-christmas-message-employees-1280x853.jpg"
-    },
-    {
-      "title": "Anthropic Doubles Down on Decision to Add Controversial New Safeguard to Claude",
-      "link": "https://gizmodo.com/anthropic-doubles-down-on-decision-to-add-controversial-new-safeguard-to-claude-2000854976",
-      "desc": "The company sparked a boycott movement across social media after it announced on Friday that its new...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Amodei-1280x854.jpeg"
     }
   ]
 }
