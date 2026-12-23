@@ -39,6 +39,24 @@
   ],
   "movies": [
     {
+      "title": "Clint Eastwood, Legendary Actor And Director, Has Died At 96",
+      "link": "https://www.cinemablend.com/movies/clint-eastwood-died-96",
+      "desc": "We've lost a true icon.",
+      "img": "https://cdn.mos.cms.futurecdn.net/d8T5nNnmuG5VwvDXXdkzgA-1920-80.jpg"
+    },
+    {
+      "title": "Netflix’s Ray Gunn Apparently Has An Incredibles Easter Egg (And I Can’t Believe I Missed It)",
+      "link": "https://www.cinemablend.com/movies/netflix-ray-gunn-incredibles-easter-egg-pixar",
+      "desc": "I'm honestly ashamed of myself for not noticing this.",
+      "img": "https://cdn.mos.cms.futurecdn.net/fFXDjdjKCoigGCfcrGvznG-1920-80.jpg"
+    },
+    {
+      "title": "The Debut Stars Got Real With Me About Being Up Against Taylor Swift During Awards Season",
+      "link": "https://www.cinemablend.com/movies/the-debut-up-against-taylor-swift-awards-season-jesse-eisenberg-julianne-moore-interview",
+      "desc": "What's it like to compete against Taylor Swift?",
+      "img": "https://cdn.mos.cms.futurecdn.net/zWfNPfPUXgCjwy3PTLUAfm-1920-80.png"
+    },
+    {
       "title": "Celebrities Often Get Fit For Roles. Jason Momoa Hitting The Pasta After Is Refreshing",
       "link": "https://www.cinemablend.com/movies/celebrities-fit-roles-jason-momoa-hitting-pasta-after-refreshing",
       "desc": "I can relate to Jason Momoa’s love of pasta.",
@@ -55,24 +73,6 @@
       "link": "https://www.cinemablend.com/movies/i-hate-i-loved-final-moment-avengers-doomsday-iron-man-robert-downey-jr",
       "desc": "Talk about mixed emotions.",
       "img": "https://cdn.mos.cms.futurecdn.net/vAuMyFniMvz9Eih7mg4taE-1920-80.png"
-    },
-    {
-      "title": "David Corenswet Shared His Take On Man Of Tomorrow’s Brainiac, And I’m Both Scared And Excited",
-      "link": "https://www.cinemablend.com/movies/david-corenswet-shared-take-man-of-tomorrow-brainiac-scared-excited",
-      "desc": "Bring on the DC action.",
-      "img": "https://cdn.mos.cms.futurecdn.net/FEE4gEjyiofEHpvdtJoEJb-1920-80.png"
-    },
-    {
-      "title": "Why I’m Excited For Digger’s VOD Release (And Not Just The Obvious Reason)",
-      "link": "https://www.cinemablend.com/movies/excited-digger-vod-digital-release-not-just-obvious-reason",
-      "desc": "I've been waiting for Digger to arrive on digital!",
-      "img": "https://cdn.mos.cms.futurecdn.net/YbGRu6smDc7JPPBe54h7Se-1920-80.jpg"
-    },
-    {
-      "title": "Zendaya Was In Four Movies This Year. Two Had One Wild Thing In Common",
-      "link": "https://www.cinemablend.com/movies/zendaya-four-movies-2026-wild-thing-common-spider-man-brand-new-day-dune-part-three",
-      "desc": "Did you notice this?",
-      "img": "https://cdn.mos.cms.futurecdn.net/DbmyVJXRrXkyxjB9aiFbzC-1920-80.png"
     }
   ],
   "tech": [
@@ -115,22 +115,28 @@
   ],
   "crypto": [
     {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "title": "Governments take services offline as AI hackers threaten Christmas",
+      "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid conce...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1H2YME5WK16MEE643RQSSVQ/layoffs-fired-human-resource-hr-leaving-quit-closing-breaking-news-3.jpg"
+    },
+    {
       "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
       "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups,...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAG685ETZ89BY9NRK3X4JZG0/hi-banks-and-blockchain-1.jpg"
     },
     {
-      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
       "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in ...",
+      "desc": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses.",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     },
     {
       "title": "Gemini expands prediction market business as crypto trading slows",
@@ -143,15 +149,27 @@
       "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late ...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFBMWZVCCDM2Q76MAPH7M5C/hi-blockchain-in-sport-is-seeing-use-cases-now-not-just-talk-about-the-tech.png"
-    },
-    {
-      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-      "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFHSNYAZDH09QP8E2C3QH2H/bullish-cup-v2.png"
     }
   ],
   "various": [
+    {
+      "title": "Trump May Veto Unanimously-Passed AI Chip Export Control Bill, Because That Worked With the Epstein Files, Right?",
+      "link": "https://gizmodo.com/trump-may-veto-unanimously-passed-ai-chip-export-control-bill-because-that-worked-with-the-epstein-files-right-2000855840",
+      "desc": "The things Trump will do for Nvidia's stock price.",
+      "img": "https://gizmodo.com/app/uploads/2026/11/TrumpandHuang-1280x853.jpg"
+    },
+    {
+      "title": "Anthropic Publishes Notes on Bitcoin’s Potential Cryptography Upgrade and Zcash Praise",
+      "link": "https://gizmodo.com/anthropic-publishes-notes-on-bitcoins-potential-cryptography-upgrade-and-zcash-praise-2000855777",
+      "desc": "The AI lab behind some of the vague cryptography warnings rattling Bitcoin is now publishing notes o...",
+      "img": "https://gizmodo.com/app/uploads/2026/06/Anthropic-1280x853.jpg"
+    },
+    {
+      "title": "Grammarly Settles With Authors Who Sued It for Creating AI Doppelgangers Without Permission",
+      "link": "https://gizmodo.com/grammarly-settles-with-authors-who-sued-it-for-creating-ai-doppelgangers-without-permission-2000855819",
+      "desc": "Its much-maligned \"expert review\" feature used the names and writing styles of numerous authors, non...",
+      "img": "https://gizmodo.com/app/uploads/2026/03/Shishir-Mehrotra-CEO-of-Grammarly-1280x853.jpg"
+    },
     {
       "title": "S&P Downgrades Nvidia to AA-, Warns It May Go Lower If Investigators Find More Dirt",
       "link": "https://gizmodo.com/sp-downgrades-nvidia-to-aa-warns-it-may-go-lower-if-investigators-find-more-dirt-2000855791",
@@ -169,24 +187,6 @@
       "link": "https://gizmodo.com/the-secret-trail-of-crypto-payments-to-trump-is-finally-coming-into-focus-2000855771",
       "desc": "A ProPublica investigation traced hundreds of millions of dollars in crypto payments to wallets link...",
       "img": "https://gizmodo.com/app/uploads/2026/12/donald-eric-trump-crypto-1280x853.jpg"
-    },
-    {
-      "title": "Palantir Co-Founder Joe Lonsdale Says Company Was Built to Gain ‘Unfair Leverage’ Over Islam",
-      "link": "https://gizmodo.com/palantir-co-founder-joe-lonsdale-says-company-was-built-to-gain-unfair-leverage-over-islam-2000855445",
-      "desc": "Saying the quiet part out loud.",
-      "img": "https://gizmodo.com/app/uploads/2022/09/96f61bb34289cffb20d6f3e9a666ca38-1024x576.jpg"
-    },
-    {
-      "title": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment",
-      "link": "https://gizmodo.com/ai-safety-watchdog-warns-humans-cannot-fully-account-for-all-the-risks-of-ai-misalignment-2000855673",
-      "desc": "Well, that's promising.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Anthropic-1280x853.jpeg"
-    },
-    {
-      "title": "With Muse Network, Meta Brings Its Social Media Playbook to AI Agents",
-      "link": "https://gizmodo.com/with-muse-network-meta-brings-its-social-media-playbook-to-ai-agents-2000855709",
-      "desc": "Zuckerberg is hoping to dominate the AI market with “billions of Muses” working on behalf of individ...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Muse-1280x853.jpeg"
     }
   ]
 }
