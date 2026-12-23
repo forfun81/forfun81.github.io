@@ -1,6 +1,12 @@
 {
   "games": [
     {
+      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
+      "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+      "desc": "The Epic Games Store continues to give away a free game each week, and this week's offering is anoth...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300"
+    },
+    {
       "title": "The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals",
       "link": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/",
       "desc": "While most people are taking the week off for some festive fun, Nintendo dropped a new Direct themed...",
@@ -29,15 +35,33 @@
       "link": "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/",
       "desc": "The Witcher 4  features acclaimed singer-songwriter Lady Gaga as Aurelia, but will she sing in the h...",
       "img": "https://www.gamespot.com/wp-content/uploads/2026/12/Witcher4LadyGaga.png?w=300"
-    },
-    {
-      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
-      "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
-      "desc": "The Epic Games Store continues to give away a free game each week, and this week's offering is anoth...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300"
     }
   ],
   "movies": [
+    {
+      "title": "The Trailer For Curry Barker’s Obsession Follow-Up Is Here. It’s Not What I Expected",
+      "link": "https://www.cinemablend.com/movies/anything-but-ghosts-trailer-curry-barker-obsession-follow-up-suprising",
+      "desc": "I'm ready to see another film from the rising star.",
+      "img": "https://cdn.mos.cms.futurecdn.net/iKd5qBU9Eiryq3NUwzujj6-1920-80.jpg"
+    },
+    {
+      "title": "I Didn’t Expect Chris Pratt To Mention A 15-Foot Gingerbread House While Talking Schwarzenegger Christmas",
+      "link": "https://www.cinemablend.com/movies/i-didnt-expect-chris-pratt-mention-15-foot-gingerbread-house-schwarzenegger-christmas",
+      "desc": "The man with the bag brings the biggest gifts.",
+      "img": "https://cdn.mos.cms.futurecdn.net/JwKCVtLLSShskBY75Ugtzg-1920-80.jpg"
+    },
+    {
+      "title": "I’ve Seen Home Alone A Million Times, But I Just Realized Something New About The Ending",
+      "link": "https://www.cinemablend.com/movies/ive-seen-home-alone-million-times-just-realized-new-ending",
+      "desc": "It's all starting to make sense!",
+      "img": "https://cdn.mos.cms.futurecdn.net/hPHTZLRvRAVg6MT6srXxdY-1920-80.jpg"
+    },
+    {
+      "title": "Our Chaotic Interview With Anthony Mackie & Simu Liu Is The Buddy Comedy I Didn't Know I Needed",
+      "link": "https://www.cinemablend.com/movies/chaotic-interview-anthony-mackie-simu-liu-buddy-comedy-energy",
+      "desc": "Get these two an original movie ASAP!",
+      "img": "https://cdn.mos.cms.futurecdn.net/nc3ZNxx7bnW9W89u35AFtN-1920-80.jpg"
+    },
     {
       "title": "Clint Eastwood, Legendary Actor And Director, Has Died At 96",
       "link": "https://www.cinemablend.com/movies/clint-eastwood-died-96",
@@ -49,109 +73,109 @@
       "link": "https://www.cinemablend.com/movies/netflix-ray-gunn-incredibles-easter-egg-pixar",
       "desc": "I'm honestly ashamed of myself for not noticing this.",
       "img": "https://cdn.mos.cms.futurecdn.net/fFXDjdjKCoigGCfcrGvznG-1920-80.jpg"
-    },
-    {
-      "title": "The Debut Stars Got Real With Me About Being Up Against Taylor Swift During Awards Season",
-      "link": "https://www.cinemablend.com/movies/the-debut-up-against-taylor-swift-awards-season-jesse-eisenberg-julianne-moore-interview",
-      "desc": "What's it like to compete against Taylor Swift?",
-      "img": "https://cdn.mos.cms.futurecdn.net/zWfNPfPUXgCjwy3PTLUAfm-1920-80.png"
-    },
-    {
-      "title": "Celebrities Often Get Fit For Roles. Jason Momoa Hitting The Pasta After Is Refreshing",
-      "link": "https://www.cinemablend.com/movies/celebrities-fit-roles-jason-momoa-hitting-pasta-after-refreshing",
-      "desc": "I can relate to Jason Momoa’s love of pasta.",
-      "img": "https://cdn.mos.cms.futurecdn.net/zqsf7dvY6iCC5QJTq5r7Hg-1920-80.jpg"
-    },
-    {
-      "title": "Emma Stone’s Four-Word Take On La La Land's Ending Just Answered A Question I’ve Always Had",
-      "link": "https://www.cinemablend.com/movies/emma-stone-four-word-take-la-la-land-ending-answered-question-mia-sebastian",
-      "desc": "This movie gets me every time.",
-      "img": "https://cdn.mos.cms.futurecdn.net/49xJhxw27ZZTBEjxFhwoPH-1920-80.png"
-    },
-    {
-      "title": "I Hate How Much I Loved The Final Moment Of Avengers: Doomsday",
-      "link": "https://www.cinemablend.com/movies/i-hate-i-loved-final-moment-avengers-doomsday-iron-man-robert-downey-jr",
-      "desc": "Talk about mixed emotions.",
-      "img": "https://cdn.mos.cms.futurecdn.net/vAuMyFniMvz9Eih7mg4taE-1920-80.png"
     }
   ],
   "tech": [
     {
-      "title": "$8 million computer component theft ring busted, 15 suspects indicted after California warehouses and trucks hit",
-      "link": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed",
-      "desc": "A group of 15 people has been indicted on multiple charges, including conspiracy, after they were al...",
-      "img": "https://cdn.mos.cms.futurecdn.net/v5x6nQVMgNVrxdV9ubtnPS-1920-80.jpg"
+      "title": "No time left for deliveries? Here are some last-minute digital gift ideas for Christmas 2026 for the techie in your life",
+      "link": "https://www.tomshardware.com/gift-guides-seasonal-sales/no-time-left-for-deliveries-here-are-some-last-minute-digital-gift-ideas-for-christmas-2026-for-the-techie-in-your-life",
+      "desc": "When there's no time left for a delivery, a digital gift is another option for a last-minute present...",
+      "img": "https://cdn.mos.cms.futurecdn.net/eFBLwGC4Yu5bD6bLvp5w2c-1920-80.jpg"
     },
     {
-      "title": "Longsys fights memory shortages with new LPDIMM form factor",
-      "link": "https://www.tomshardware.com/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules",
-      "desc": "Longsys just launched its LPDIMM, LPDDR5/5x on a replaceable SODIMM stick, combining the convenience...",
-      "img": "https://cdn.mos.cms.futurecdn.net/owgr9S8x3CNJmCC23wHdGL-1920-80.jpg"
+      "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+      "desc": "How is the proliferation of custom silicon set to affect AI and HPC markets going forward? And we ex...",
+      "img": "https://cdn.mos.cms.futurecdn.net/BmCLctM6aSnQLJTGKsBWRJ-1920-80.jpg"
     },
     {
-      "title": "G.Skill Flare X5X DDR5-6000 C36 2x16GB review: Quiet looks, strong EXPO ULL performance",
-      "link": "https://www.tomshardware.com/pc-components/ram/g-skill-flare-x5x-ddr5-6000-c36-2x16gb-review",
-      "desc": "Tuned EXPO ULL sub-timings make the G.Skill Flare X5X DDR5-6000 C36 one of the fastest memory kits o...",
-      "img": "https://cdn.mos.cms.futurecdn.net/7MJEKMfU7pStky3PNg2aiW-1920-80.jpg"
+      "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs — works on RX 9000 cards too",
+      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+      "desc": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X...",
+      "img": "https://cdn.mos.cms.futurecdn.net/6nta6BCLU36WmP2YccZKB5-1920-80.jpg"
     },
     {
-      "title": "New ‘GPUScope’ exploit uses GPU activity to spy across Chrome and Firefox tabs",
-      "link": "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning",
-      "desc": "The browser attack uses JavaScript to observe and identify delay patterns in GPU task completion. A ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/YFFrf4eYE3Q6QpkEfGBua5-1920-80.jpg"
+      "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts — previous bonus payouts reduced productivity in other Samsung Electronics divisions",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
+      "desc": "Samsung Electronics will pay semiconductor workers performance bonuses up to 100% of their base sala...",
+      "img": "https://cdn.mos.cms.futurecdn.net/LfKC4ux6U3kDuWKCaGCJG8-1920-80.jpg"
     },
     {
-      "title": "Asus teases 5 new next-gen ROG OLED gaming monitors ahead of CES",
-      "link": "https://www.tomshardware.com/monitors/gaming-monitors/asus-teases-5-new-next-gen-rog-oled-gaming-monitors-ahead-of-ces-tandem-rgb-qd-oled-and-woled-up-to-720-hz-and-1-800-nits-peak-brightness",
-      "desc": "The flagship ROG Swift OLED PG32UCDN is a triple-mode Tandem RGB QD-OLED that offers an impressive r...",
-      "img": "https://cdn.mos.cms.futurecdn.net/yX2RPfpb2ZqqtUgZb93hiT-1920-80.jpg"
+      "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US  — ARTEX pentesting tool exploits poor security policies to gain access at a range of institutions",
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
+      "desc": "Identity and access management firm Okta has detected a new pattern of agentic AI-driven attacks aga...",
+      "img": "https://cdn.mos.cms.futurecdn.net/iiBPT3tVuXkSdD4xCKSR9m-1920-80.png"
     },
     {
-      "title": "Linux 7.5 makes cheap USB flash drives up to 3x faster",
-      "link": "https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant",
-      "desc": "Linux 7.5's new kernel patch addresses a years-long issue where USB 3.0 flash drives mounted with FA...",
-      "img": "https://cdn.mos.cms.futurecdn.net/wsenVePzWYxwm5o7q2Yeza-1920-80.jpg"
+      "title": "Latest SteamOS preview makes Nvidia GPUs workable at last — near-stable support comes with the caveat of an awkward installation process",
+      "link": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
+      "desc": "Valve bills SteamOS 3.10.2 as \"a small update,\" but Reddit users say it unlocks near-stable Nvidia G...",
+      "img": "https://cdn.mos.cms.futurecdn.net/xdhgqixy5N9VJosEoHKxLB-1920-80.jpg"
     }
   ],
   "crypto": [
     {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+      "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trus...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHD51G8B4CQQQYXSMMBRF6N/united-arab-emirates-map-wlfi-1.jpg"
     },
     {
-      "title": "Governments take services offline as AI hackers threaten Christmas",
-      "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid conce...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1H2YME5WK16MEE643RQSSVQ/layoffs-fired-human-resource-hr-leaving-quit-closing-breaking-news-3.jpg"
+      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+      "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg"
     },
     {
-      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-      "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups,...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAG685ETZ89BY9NRK3X4JZG0/hi-banks-and-blockchain-1.jpg"
+      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+      "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAH8YFKQQPS3K33E9T54K2P2/hand-coin-laptop-hack-crypto.jpg"
     },
     {
-      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
-      "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses.",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg"
+      "title": "How to survive a merry little crypto interrogation this Christmas",
+      "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCJXJZ4SC8WRHWW4S0X9SH/christmas-dinner-questions-family.png"
     },
     {
-      "title": "Gemini expands prediction market business as crypto trading slows",
-      "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Po...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFFVM5EF557KSRQT36933J2/winklevoss-twins-with-football.png"
+      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+      "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities a...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAH3WVRMCGPMA6JBS4AXJJDK/hi-france-is-taking-steps-towards-a-cbdc-pushing-for-an-eu-token2.jpg"
     },
     {
-      "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-      "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFBMWZVCCDM2Q76MAPH7M5C/hi-blockchain-in-sport-is-seeing-use-cases-now-not-just-talk-about-the-tech.png"
+      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+      "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin deve...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M45MNAH6T9X0V6SRTWP10EC6/bitcoin-lazer-eyes-and-bull-run-graph-6.jpg"
     }
   ],
   "various": [
+    {
+      "title": "‘Werwulf’ May Be the World’s First Bleak-Buster",
+      "link": "https://gizmodo.com/werwulf-review-robert-eggers-movie-film-aaron-taylor-johnson-2000851419",
+      "desc": "Aaron Taylor-Johnson, Lily-Rose Depp, and Willem Dafoe star in the harrowing film from Robert Eggers...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Werwulf-movie-review-1280x853.jpg"
+    },
+    {
+      "title": "All Hell Breaks Loose in the First Trailer for Curry Barker’s ‘Anything but Ghosts’",
+      "link": "https://gizmodo.com/curry-barker-obsession-anything-but-ghosts-trailer-2000856096",
+      "desc": "'Anything But Ghosts,' starring David Harbour, Aaron Paul, and Bryce Dallas Howard, sees a trio of c...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Anything-But-Ghosts-Curry-Barker-Chris-Reinacher-Cooper-Tomlinson-1280x855.jpg"
+    },
+    {
+      "title": "Kevin Feige Promises the MCU Will Be Simple Again Post-‘Secret Wars’",
+      "link": "https://gizmodo.com/kevin-feige-promises-the-mcu-will-be-simple-again-post-secret-wars-2000855774",
+      "desc": "2028's 'X-Men,' 'Ghost Rider,' and 'Black Panther III' will all be set in the same, singular univers...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Feige-Downey-Doomsday-premiere-1280x853.jpg"
+    },
+    {
+      "title": "Could ‘Iron Man 4’ Be in the Works at Marvel?",
+      "link": "https://gizmodo.com/could-iron-man-4-be-in-the-works-at-marvel-2000855678",
+      "desc": "Plus, a new clip from Jeremy Saulnier's 'Slayground.'",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Iron-Man-ms-1280x853.jpg"
+    },
     {
       "title": "Trump May Veto Unanimously-Passed AI Chip Export Control Bill, Because That Worked With the Epstein Files, Right?",
       "link": "https://gizmodo.com/trump-may-veto-unanimously-passed-ai-chip-export-control-bill-because-that-worked-with-the-epstein-files-right-2000855840",
@@ -163,30 +187,6 @@
       "link": "https://gizmodo.com/anthropic-publishes-notes-on-bitcoins-potential-cryptography-upgrade-and-zcash-praise-2000855777",
       "desc": "The AI lab behind some of the vague cryptography warnings rattling Bitcoin is now publishing notes o...",
       "img": "https://gizmodo.com/app/uploads/2026/06/Anthropic-1280x853.jpg"
-    },
-    {
-      "title": "Grammarly Settles With Authors Who Sued It for Creating AI Doppelgangers Without Permission",
-      "link": "https://gizmodo.com/grammarly-settles-with-authors-who-sued-it-for-creating-ai-doppelgangers-without-permission-2000855819",
-      "desc": "Its much-maligned \"expert review\" feature used the names and writing styles of numerous authors, non...",
-      "img": "https://gizmodo.com/app/uploads/2026/03/Shishir-Mehrotra-CEO-of-Grammarly-1280x853.jpg"
-    },
-    {
-      "title": "S&P Downgrades Nvidia to AA-, Warns It May Go Lower If Investigators Find More Dirt",
-      "link": "https://gizmodo.com/sp-downgrades-nvidia-to-aa-warns-it-may-go-lower-if-investigators-find-more-dirt-2000855791",
-      "desc": "Nvidia has \"deficiencies in executive oversight, management accountability, and risk management,\" S&...",
-      "img": "https://gizmodo.com/app/uploads/2026/11/Nvidia-1280x853.jpg"
-    },
-    {
-      "title": "Lauren Boebert Says She’s Not Making Foot Fetish Content After Resigning From Congress",
-      "link": "https://gizmodo.com/lauren-boebert-says-shes-not-making-foot-fetish-content-after-resigning-from-congress-2000855638",
-      "desc": "\"Of course\" there have been bare feet requests, Boebert said.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/lauren-boebert-makeup-cameo-1280x853.jpg"
-    },
-    {
-      "title": "The Secret Trail of Crypto Payments to Trump Is Finally Coming Into Focus",
-      "link": "https://gizmodo.com/the-secret-trail-of-crypto-payments-to-trump-is-finally-coming-into-focus-2000855771",
-      "desc": "A ProPublica investigation traced hundreds of millions of dollars in crypto payments to wallets link...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/donald-eric-trump-crypto-1280x853.jpg"
     }
   ]
 }
