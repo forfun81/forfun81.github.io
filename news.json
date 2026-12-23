@@ -39,6 +39,30 @@
   ],
   "movies": [
     {
+      "title": "Celebrities Often Get Fit For Roles. Jason Momoa Hitting The Pasta After Is Refreshing",
+      "link": "https://www.cinemablend.com/movies/celebrities-fit-roles-jason-momoa-hitting-pasta-after-refreshing",
+      "desc": "I can relate to Jason Momoa’s love of pasta.",
+      "img": "https://cdn.mos.cms.futurecdn.net/zqsf7dvY6iCC5QJTq5r7Hg-1920-80.jpg"
+    },
+    {
+      "title": "Emma Stone’s Four-Word Take On La La Land's Ending Just Answered A Question I’ve Always Had",
+      "link": "https://www.cinemablend.com/movies/emma-stone-four-word-take-la-la-land-ending-answered-question-mia-sebastian",
+      "desc": "This movie gets me every time.",
+      "img": "https://cdn.mos.cms.futurecdn.net/49xJhxw27ZZTBEjxFhwoPH-1920-80.png"
+    },
+    {
+      "title": "I Hate How Much I Loved The Final Moment Of Avengers: Doomsday",
+      "link": "https://www.cinemablend.com/movies/i-hate-i-loved-final-moment-avengers-doomsday-iron-man-robert-downey-jr",
+      "desc": "Talk about mixed emotions.",
+      "img": "https://cdn.mos.cms.futurecdn.net/vAuMyFniMvz9Eih7mg4taE-1920-80.png"
+    },
+    {
+      "title": "David Corenswet Shared His Take On Man Of Tomorrow’s Brainiac, And I’m Both Scared And Excited",
+      "link": "https://www.cinemablend.com/movies/david-corenswet-shared-take-man-of-tomorrow-brainiac-scared-excited",
+      "desc": "Bring on the DC action.",
+      "img": "https://cdn.mos.cms.futurecdn.net/FEE4gEjyiofEHpvdtJoEJb-1920-80.png"
+    },
+    {
       "title": "Why I’m Excited For Digger’s VOD Release (And Not Just The Obvious Reason)",
       "link": "https://www.cinemablend.com/movies/excited-digger-vod-digital-release-not-just-obvious-reason",
       "desc": "I've been waiting for Digger to arrive on digital!",
@@ -49,35 +73,11 @@
       "link": "https://www.cinemablend.com/movies/zendaya-four-movies-2026-wild-thing-common-spider-man-brand-new-day-dune-part-three",
       "desc": "Did you notice this?",
       "img": "https://cdn.mos.cms.futurecdn.net/DbmyVJXRrXkyxjB9aiFbzC-1920-80.png"
-    },
-    {
-      "title": "Chris Hemsworth Has A Message For The Fans After His 10th Marvel Movie Appearance",
-      "link": "https://www.cinemablend.com/movies/chris-hemsworth-has-message-for-fans-after-10th-marvel-movie-appearance-doomsday-thor",
-      "desc": "Thor's story in Doomsday was a tear-jerker.",
-      "img": "https://cdn.mos.cms.futurecdn.net/nVTgnetDdAjmCh77XhcPJ4-1920-80.png"
-    },
-    {
-      "title": "Daniel Radcliffe Calling Out Fan Googling His Height (In Front Of Him) Is The Potter Content I Didn’t Know I Needed",
-      "link": "https://www.cinemablend.com/movies/daniel-radcliffe-calling-out-fan-googling-his-height-in-front-of-him-harry-potter",
-      "desc": "Justice for our short king.",
-      "img": "https://cdn.mos.cms.futurecdn.net/Sfxh5BhVfvMSH4CEYHJi4J-1920-80.jpg"
-    },
-    {
-      "title": "The Spider-Man Movies Are Great, But Tom Holland’s Perspective Is Surprisingly Anxiety Inducing",
-      "link": "https://www.cinemablend.com/movies/spider-man-movies-are-great-tom-holland-perspective-anxiety-inducing",
-      "desc": "I hadn't thought about this.",
-      "img": "https://cdn.mos.cms.futurecdn.net/LXon7wQ3am5zKMd53MFtpg-1920-80.jpg"
-    },
-    {
-      "title": "I’ve Always Wondered How Awkward James Marsden’s Cyclops Look Is To Wear. He Finally Got Real",
-      "link": "https://www.cinemablend.com/movies/ive-always-wondered-how-awkward-james-marsden-cyclops-look-wear-kit-connor",
-      "desc": "After 25 years of playing Cyclops, the actor has some practical advice.",
-      "img": "https://cdn.mos.cms.futurecdn.net/e6TcAdpc2Tm7CFurezNYFH-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "$8 million computer component theft ring busted, 15 suspects indicted after California warehouses and trucks hit — group also tried to steal $5.2 million of gear from Chicago warehouses, but failed",
+      "title": "$8 million computer component theft ring busted, 15 suspects indicted after California warehouses and trucks hit",
       "link": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed",
       "desc": "A group of 15 people has been indicted on multiple charges, including conspiracy, after they were al...",
       "img": "https://cdn.mos.cms.futurecdn.net/v5x6nQVMgNVrxdV9ubtnPS-1920-80.jpg"
@@ -115,6 +115,24 @@
   ],
   "crypto": [
     {
+      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups,...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAG685ETZ89BY9NRK3X4JZG0/hi-banks-and-blockchain-1.jpg"
+    },
+    {
+      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
       "title": "Gemini expands prediction market business as crypto trading slows",
       "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Po...",
@@ -131,62 +149,44 @@
       "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFHSNYAZDH09QP8E2C3QH2H/bullish-cup-v2.png"
-    },
-    {
-      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-      "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under ne...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF61XXSSB80Y3PCJ272MCNP/hi-public-key-encryption-vs-digital-signatures-genius-act.png"
-    },
-    {
-      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-      "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2.jpg"
-    },
-    {
-      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-      "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and pl...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF06ENG74A87RQCVV1VVSTE/12313123123123123121.png"
     }
   ],
   "various": [
     {
-      "title": "People Wore a Robotic Extra Thumb for a Week. Here’s What It Did to Their Brains",
-      "link": "https://gizmodo.com/people-wore-a-robotic-extra-thumb-for-a-week-heres-what-it-did-to-their-brains-2000855348",
-      "desc": "New research finds that people and their brains can incorporate indirect sensory information from a ...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Third-Thumb-1280x853.jpg"
+      "title": "S&P Downgrades Nvidia to AA-, Warns It May Go Lower If Investigators Find More Dirt",
+      "link": "https://gizmodo.com/sp-downgrades-nvidia-to-aa-warns-it-may-go-lower-if-investigators-find-more-dirt-2000855791",
+      "desc": "Nvidia has \"deficiencies in executive oversight, management accountability, and risk management,\" S&...",
+      "img": "https://gizmodo.com/app/uploads/2026/11/Nvidia-1280x853.jpg"
     },
     {
-      "title": "A Bill to Ban Prediction Market Bets on Death and War Awaits Trump’s Signature",
-      "link": "https://gizmodo.com/a-bill-to-ban-prediction-market-bets-on-death-and-war-awaits-trumps-signature-2000855409",
-      "desc": "Now how do we ban the rest of it?",
-      "img": "https://gizmodo.com/app/uploads/2026/03/PredictionMarkets-1280x853.jpg"
+      "title": "Lauren Boebert Says She’s Not Making Foot Fetish Content After Resigning From Congress",
+      "link": "https://gizmodo.com/lauren-boebert-says-shes-not-making-foot-fetish-content-after-resigning-from-congress-2000855638",
+      "desc": "\"Of course\" there have been bare feet requests, Boebert said.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/lauren-boebert-makeup-cameo-1280x853.jpg"
     },
     {
-      "title": "Everything We Noticed in the ‘Legend of Zelda’ Movie Trailer",
-      "link": "https://gizmodo.com/everything-we-noticed-in-the-legend-of-zelda-trailer-2000855441",
-      "desc": "From classic characters and worlds to new wrinkles in the story, here's our breakdown of the highly ...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Zelda-Trailer-Breakdown-1280x853.jpg"
+      "title": "The Secret Trail of Crypto Payments to Trump Is Finally Coming Into Focus",
+      "link": "https://gizmodo.com/the-secret-trail-of-crypto-payments-to-trump-is-finally-coming-into-focus-2000855771",
+      "desc": "A ProPublica investigation traced hundreds of millions of dollars in crypto payments to wallets link...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/donald-eric-trump-crypto-1280x853.jpg"
     },
     {
-      "title": "Robotics Company Figure Announces New Research Facility—and It Looks Creepy as Hell",
-      "link": "https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404",
-      "desc": "\"Every few minutes, the whole fleet uploads its successes and failures.\"",
-      "img": "https://gizmodo.com/app/uploads/2026/12/figure-facility-1280x853.jpg"
+      "title": "Palantir Co-Founder Joe Lonsdale Says Company Was Built to Gain ‘Unfair Leverage’ Over Islam",
+      "link": "https://gizmodo.com/palantir-co-founder-joe-lonsdale-says-company-was-built-to-gain-unfair-leverage-over-islam-2000855445",
+      "desc": "Saying the quiet part out loud.",
+      "img": "https://gizmodo.com/app/uploads/2022/09/96f61bb34289cffb20d6f3e9a666ca38-1024x576.jpg"
     },
     {
-      "title": "Anthropic Issues Heartfelt Apology—to Its Own AI Model",
-      "link": "https://gizmodo.com/anthropic-issues-heartfelt-apology-to-its-own-ai-model-2000855383",
-      "desc": "The company says it's not sure if Claude is (or could ever become) conscious. Better to be safe than...",
-      "img": "https://gizmodo.com/app/uploads/2026/06/Anthropic-1280x853.jpg"
+      "title": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment",
+      "link": "https://gizmodo.com/ai-safety-watchdog-warns-humans-cannot-fully-account-for-all-the-risks-of-ai-misalignment-2000855673",
+      "desc": "Well, that's promising.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Anthropic-1280x853.jpeg"
     },
     {
-      "title": "SpaceX Pulls Off the Double Starship Catch",
-      "link": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204",
-      "desc": "This marks the world's first full recovery of an orbital launch system.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/starship-catch-1280x853.jpeg"
+      "title": "With Muse Network, Meta Brings Its Social Media Playbook to AI Agents",
+      "link": "https://gizmodo.com/with-muse-network-meta-brings-its-social-media-playbook-to-ai-agents-2000855709",
+      "desc": "Zuckerberg is hoping to dominate the AI market with “billions of Muses” working on behalf of individ...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Muse-1280x853.jpeg"
     }
   ]
 }
