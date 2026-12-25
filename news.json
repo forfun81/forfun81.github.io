@@ -39,6 +39,24 @@
   ],
   "movies": [
     {
+      "title": "Clint Eastwood Had The Most Clint Eastwood Reason For Getting Into Acting",
+      "link": "https://www.cinemablend.com/movies/clint-eastwood-why-how-got-into-acting",
+      "desc": "No one ever had to tell Clint twice.",
+      "img": "https://cdn.mos.cms.futurecdn.net/zQqZenGg2sZ7qsHVLysMq7-1920-80.jpg"
+    },
+    {
+      "title": "I Watch Holidate Every Christmas, But I Think It Highlights A Struggle Rom-Coms Have Now",
+      "link": "https://www.cinemablend.com/streaming-news/i-watch-holidate-every-christmas-struggle-rom-coms-netflix-release-versus-big-screen",
+      "desc": "The movie brings me Christmas cheer, but it's not the success it would have been in years past.",
+      "img": "https://cdn.mos.cms.futurecdn.net/FsMDc2FnxRanH2entKciZU-1920-80.jpg"
+    },
+    {
+      "title": "There's One Lowkey Impressive Gag In Home Alone, And I Looked Up How They Did It",
+      "link": "https://www.cinemablend.com/movies/home-alone-gag-lowkey-impressive-how-they-did-it",
+      "desc": "A simple scene that works perfectly.",
+      "img": "https://cdn.mos.cms.futurecdn.net/hPHTZLRvRAVg6MT6srXxdY-1920-80.jpg"
+    },
+    {
       "title": "This Love Actually Parody Eviscerates Andrew Lincoln And Keira Knightley's Famous Scene In Less Than 4 Minutes",
       "link": "https://www.cinemablend.com/movies/love-actually-parody-eviscerates-andrew-lincoln-keira-knightley-famous-scene",
       "desc": "20+ years and we're still dissecting this romantic comedy.",
@@ -55,62 +73,44 @@
       "link": "https://www.cinemablend.com/movies/julianne-moore-the-debut-cast-are-amazing-precisely-because-theyre-not-amazing-paul-giamatti",
       "desc": "Let's give everyone their flowers here!",
       "img": "https://cdn.mos.cms.futurecdn.net/BNv7K5UskWeUMTGakyeWUL-1920-80.jpg"
-    },
-    {
-      "title": "Reese Witherspoon Has One Piece Of Advice For (Stressed) Moms Over The Holidays",
-      "link": "https://www.cinemablend.com/movies/reese-witherspoon-has-one-piece-of-advice-for-stressed-moms-over-the-holidays",
-      "desc": "From one mom to all the others...",
-      "img": "https://cdn.mos.cms.futurecdn.net/k9jtH34iSKfbGbMq8xq3FR-1920-80.jpg"
-    },
-    {
-      "title": "The Late, Great Don Rickles Roasting The Late, Great Clint Eastwood Has Me In My Feels",
-      "link": "https://www.cinemablend.com/movies/don-rickles-clint-eastwood-roast",
-      "desc": "They don't make 'em like this anymore.",
-      "img": "https://cdn.mos.cms.futurecdn.net/d8T5nNnmuG5VwvDXXdkzgA-1920-80.jpg"
-    },
-    {
-      "title": "*NSYNC ‘Bye Bye Bye’ Coordinator Gets Real About VMA’s Snub & Why He’s Suing Marvel Over Deadpool",
-      "link": "https://www.cinemablend.com/movies/nsync-bye-bye-bye-coordinator-darrin-dewitt-henson-vmas-snub-why-suing-marvel-deadpool",
-      "desc": "He's got stuff to talk about in the wake of Timberlake.",
-      "img": "https://cdn.mos.cms.futurecdn.net/eQR3HKEv89S496MRxyifVg-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
-      "link": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
-      "desc": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia c...",
-      "img": "https://cdn.mos.cms.futurecdn.net/9s4UsdKsEMr8jgYi7ejnqS-1920-80.jpg"
+      "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
+      "desc": "Inzai City residents are suing the private company that approved the project, arguing that these are...",
+      "img": "https://cdn.mos.cms.futurecdn.net/SbNvBWUfbPVkt2pAPk8Ccm-1920-80.png"
     },
     {
-      "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips",
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
-      "desc": "AI tech companies want to ensure that they have a continuous supply of memory chips to avoid costly ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/7kzT6AooiLQM6sBGz8YDKg-1920-80.jpg"
+      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales — iconic blank media maker is also on the lookout for good news about cassettes, Blu-rays, and flash drives",
+      "link": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+      "desc": "Iconic blank media mogul Maxell has taken to social media to cheer a reported boom in the sales of C...",
+      "img": "https://cdn.mos.cms.futurecdn.net/ham7YNNptEDdKwBvCDFpQ7-1920-80.jpg"
     },
     {
-      "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material",
-      "link": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
-      "desc": "A Redditor repasting a second-hand MSI GeForce GTX 1650 Ventus found double-sided tape on the card’s...",
-      "img": "https://cdn.mos.cms.futurecdn.net/Jy2YSXbQ24V6QaV7hLx5Wn-1920-80.jpg"
+      "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
+      "desc": "xQc rips off an upcoming Steam game using Claude and has the original game's indie developer \"disapp...",
+      "img": "https://cdn.mos.cms.futurecdn.net/cwHz8y8jDJUPaRwz7BnnaM-1920-80.jpg"
     },
     {
-      "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022",
-      "link": "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
-      "desc": "It's not completely clear that this is a problem, so far, but it's also not certain that it isn't.",
-      "img": "https://cdn.mos.cms.futurecdn.net/axaDcaXvvCqeP54Tabc7TF-1920-80.jpg"
+      "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
+      "desc": "Ampixa Labs has fit its open-source sanoTTS text-to-speech model, all 8,979 parameters of it, into o...",
+      "img": "https://cdn.mos.cms.futurecdn.net/mqvfhvfjCPxMrnSopyQXVd-1920-80.jpg"
     },
     {
-      "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for psuedo-SLC drives to Windows Insiders",
-      "link": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
-      "desc": "After introducing a native NVMe driver to Windows Server last year, Microsoft confirms it's working ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/gcvqJobK3ytR69aF9RYcmQ-1920-80.jpg"
+      "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
+      "link": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+      "desc": "President Trump said that the bill would hurt the U.S. economy.",
+      "img": "https://cdn.mos.cms.futurecdn.net/BzZHce3ENXr3ovHF9F4yVh-1920-80.jpg"
     },
     {
-      "title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks",
-      "link": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
-      "desc": "Investors are betting that printed paper could protect companies against cyberattack-driven data los...",
-      "img": "https://cdn.mos.cms.futurecdn.net/VekNuWopCQRA2xQg6sTZAa-1920-80.png"
+      "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+      "desc": "A lawsuit alleges that Cerebras’ wafer-scale AI chips wear out far faster than its IPO filings repre...",
+      "img": "https://cdn.mos.cms.futurecdn.net/TYHar4cKk6op3UJSMcj3Qn-1920-80.jpg"
     }
   ],
   "crypto": [
@@ -119,6 +119,24 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png"
+    },
+    {
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” i...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPAA979FFFW9B58N706H5HV/christmas-themed-bitcoin-50k.png"
+    },
+    {
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAP3Z9W7FS7T4A4FZFNJ764M/analysis-analytic-xmas-tree-present-happy-new-year.jpg"
     },
     {
       "title": "6 of the biggest crypto security questions this year",
@@ -131,62 +149,44 @@
       "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "AI advances are pushing banks to upgrade their security systems years earlier than expected, accordi...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg"
-    },
-    {
-      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RTGB6W8ZNJPV69XHVA5WD7/hi-crypto-mixers-and-crosschain-bridges-how-hackers-hide-stolen-assets.jpg"
-    },
-    {
-      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak E...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAMDNQYCWT459JS6SWVFKV2A/hi-can-bitcoins-hard-cap-of-21-million-be-changed-1.jpg"
-    },
-    {
-      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-      "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4AKW3XPT7HT038RPJCR9B5F/digital-bank-russia.jpg"
     }
   ],
   "various": [
     {
-      "title": "OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched",
-      "link": "https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680",
-      "desc": "The company also revealed that its Chief Scientist, Jakub Pachocki, attended the wedding as a guest.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/OpenAI-Agent-Wedding-1280x853.jpg"
+      "title": "Archaeologists May Have Found the Tomb of Ramses II’s Son—the World’s ‘First Egyptologist’",
+      "link": "https://gizmodo.com/archaeologists-may-have-found-the-tomb-of-ramses-iis-son-the-worlds-first-egyptologist-2000856458",
+      "desc": "After all this time, ancient Egypt still has many more secrets to give up.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/egypt-prince-Khaemwaset-burial-shaft-artifacts-1280x853.jpg"
     },
     {
-      "title": "Hochul Signs One of Nation’s Most Stringent Data Center Regulations Into Law",
-      "link": "https://gizmodo.com/hochul-signs-one-of-nations-most-stringent-data-center-regulations-into-law-2000856660",
-      "desc": "The legislation extends and strengthens Hochul's own executive order.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/kathy-hochul-1280x854.jpg"
+      "title": "Our Favorite io9 Stories of 2026",
+      "link": "https://gizmodo.com/our-favorite-io9-stories-of-2026-2000856689",
+      "desc": "Not to brag, but we totally called the 'Obsession' obsession.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Staff-picks-1280x853.jpg"
     },
     {
-      "title": "Merry Christmas! Enjoy This Livestream of an AI-Proof Analog Code Broadcast",
-      "link": "https://gizmodo.com/merry-christmas-enjoy-this-livestream-of-an-ai-proof-analog-code-broadcast-2000856633",
-      "desc": "It makes a crackling sound, but it ain't a burning log.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/uvb-76-the-buzzer-1-1280x596.jpg"
+      "title": "2026 Was Crypto’s Worst Year Ever (and It Isn’t Even Close)",
+      "link": "https://gizmodo.com/2026-was-cryptos-worst-year-ever-and-it-isnt-even-close-2000854214",
+      "desc": "At this point, crypto prices are the least of the industry’s worries.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/crypo-year-in-review-1280x853.jpg"
     },
     {
-      "title": "How Creative Cloud Became the Canary in Our Tech Dystopian Coal Mine",
-      "link": "https://gizmodo.com/how-creative-cloud-became-the-canary-in-our-tech-dystopian-coal-mine-2000856312",
-      "desc": "\"What if everyone was a landlord except you? Wouldn't that be great?\" — Adobe, probably",
-      "img": "https://gizmodo.com/app/uploads/2026/12/hbomberguy-1280x853.png"
+      "title": "This Year’s Horror Success Means So Much More",
+      "link": "https://gizmodo.com/this-years-horror-success-means-so-much-more-2000856430",
+      "desc": "Yes, it's great for horror that 'Obsession' and 'Backrooms' crushed, but there's another larger win ...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Backrooms-year-in-review-1280x853.jpg"
     },
     {
-      "title": "Robert Eggers on Why ‘Werwulf’ Had to Be as Brutal as It Is",
-      "link": "https://gizmodo.com/robert-eggers-on-why-werwulf-had-to-be-as-brutal-as-it-is-2000856387",
-      "desc": "io9 spoke with the director of the new monster movie starring Aaron Taylor-Johnson and Lily-Rose Dep...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Werwulf-Robert-Eggers-interview-1280x853.jpg"
+      "title": "Meta’s Muse Charm Makes Me Feel Like an Absolute Chump",
+      "link": "https://gizmodo.com/meta-muse-charm-ai-review-2000855534",
+      "desc": "Nobody needs this silly AI keychain.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Meta-Muse-Charm-review-03-1280x853.jpg"
     },
     {
-      "title": "Too Many Kids in This California Suburb Have Gotten a Rare Bone Cancer. No One Knows Why",
-      "link": "https://gizmodo.com/too-many-kids-in-this-california-suburb-have-gotten-a-rare-bone-cancer-no-one-knows-why-2000856364",
-      "desc": "The California Department of Public Health has concluded that a cluster of Ewing sarcoma is affectin...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Ladera-Ranch-1280x853.jpg"
+      "title": "Pentagon Invents New Term for Privatized Cyber Warfare, Says Don’t Worry, It’s NOT Pirates",
+      "link": "https://gizmodo.com/pentagon-invents-new-term-for-privatized-cyber-warfare-says-dont-worry-its-not-pirates-2000856657",
+      "desc": "A Pentagon official said “Cyber Effects as a Service” or CEaaS does not involve handing out \"letters...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Howard-Pyle-Pirates-1280x1074.jpg"
     }
   ]
 }
