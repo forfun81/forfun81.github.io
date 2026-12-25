@@ -39,6 +39,24 @@
   ],
   "movies": [
     {
+      "title": "Bucky's Metal Arm Has Had Unintended Consequences In Sebastian Stan's Personal Life",
+      "link": "https://www.cinemablend.com/movies/bucky-barnes-metal-arm-unintended-consequences-sebastian-stans-airport-travel-tsa",
+      "desc": "Not TSA agents getting cute!",
+      "img": "https://cdn.mos.cms.futurecdn.net/7WsSZiGzPuXvVThawyyUzF-1920-80.jpg"
+    },
+    {
+      "title": "Chris Hemsworth Relates To Fat Thor Around The Holidays, And I’m Right There With Him",
+      "link": "https://www.cinemablend.com/movies/chris-hemsworth-fat-thor-christmas-i-relate",
+      "desc": "The best part about the holidays is the food.",
+      "img": "https://cdn.mos.cms.futurecdn.net/WTPUErcDdy3CEgdhEEMbBn-1920-80.jpg"
+    },
+    {
+      "title": "I Bet You Can Guess Which Home Alone Movie President Trump Likes The Best",
+      "link": "https://www.cinemablend.com/movies/home-alone-president-trump-cameo-sequel",
+      "desc": "I bet you can guess his reason too.",
+      "img": "https://cdn.mos.cms.futurecdn.net/VLz4HafoKFnwU4J2mcfbmH-1920-80.jpg"
+    },
+    {
       "title": "Clint Eastwood Had The Most Clint Eastwood Reason For Getting Into Acting",
       "link": "https://www.cinemablend.com/movies/clint-eastwood-why-how-got-into-acting",
       "desc": "No one ever had to tell Clint twice.",
@@ -55,27 +73,27 @@
       "link": "https://www.cinemablend.com/movies/home-alone-gag-lowkey-impressive-how-they-did-it",
       "desc": "A simple scene that works perfectly.",
       "img": "https://cdn.mos.cms.futurecdn.net/hPHTZLRvRAVg6MT6srXxdY-1920-80.jpg"
-    },
-    {
-      "title": "This Love Actually Parody Eviscerates Andrew Lincoln And Keira Knightley's Famous Scene In Less Than 4 Minutes",
-      "link": "https://www.cinemablend.com/movies/love-actually-parody-eviscerates-andrew-lincoln-keira-knightley-famous-scene",
-      "desc": "20+ years and we're still dissecting this romantic comedy.",
-      "img": "https://cdn.mos.cms.futurecdn.net/R9K9pSSv96ThFx5J5fp2Qi-1920-80.jpg"
-    },
-    {
-      "title": "Jason Sudeikis Has A Thing Where He Can't Remember What Foods Taste Like",
-      "link": "https://www.cinemablend.com/television/jason-sudeikis-cant-remember-what-foods-taste-like",
-      "desc": "This year in weird celebrity stories.",
-      "img": "https://cdn.mos.cms.futurecdn.net/ZmTPcZfHsuxhkUP6iBNdSL-1920-80.jpg"
-    },
-    {
-      "title": "Julianne Moore And The Debut Cast Are Amazing, Precisely Because They're Not Amazing",
-      "link": "https://www.cinemablend.com/movies/julianne-moore-the-debut-cast-are-amazing-precisely-because-theyre-not-amazing-paul-giamatti",
-      "desc": "Let's give everyone their flowers here!",
-      "img": "https://cdn.mos.cms.futurecdn.net/BNv7K5UskWeUMTGakyeWUL-1920-80.jpg"
     }
   ],
   "tech": [
+    {
+      "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopters",
+      "link": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters",
+      "desc": "Tech Ingredients democratizes drone defense with a homemade drone killer that costs around $270 in t...",
+      "img": "https://cdn.mos.cms.futurecdn.net/ZAKr5P477BEHmzgL45dSdM-1920-80.jpg"
+    },
+    {
+      "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
+      "link": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
+      "desc": "The T-Force Delta RGB DDR5-6400 C32 is a new memory kit that hit the market. Can it outperform the e...",
+      "img": "https://cdn.mos.cms.futurecdn.net/JpBNWPDrJ4GTGtuGKs4cDh-1920-80.jpg"
+    },
+    {
+      "title": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
+      "link": "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals",
+      "desc": "Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal...",
+      "img": "https://cdn.mos.cms.futurecdn.net/xN6vkZM4PytgpPm2MZVo65-1920-80.jpg"
+    },
     {
       "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others",
       "link": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
@@ -83,37 +101,31 @@
       "img": "https://cdn.mos.cms.futurecdn.net/SbNvBWUfbPVkt2pAPk8Ccm-1920-80.png"
     },
     {
-      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales — iconic blank media maker is also on the lookout for good news about cassettes, Blu-rays, and flash drives",
+      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
       "link": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
       "desc": "Iconic blank media mogul Maxell has taken to social media to cheer a reported boom in the sales of C...",
       "img": "https://cdn.mos.cms.futurecdn.net/ham7YNNptEDdKwBvCDFpQ7-1920-80.jpg"
     },
     {
-      "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow",
+      "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash",
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
       "desc": "xQc rips off an upcoming Steam game using Claude and has the original game's indie developer \"disapp...",
       "img": "https://cdn.mos.cms.futurecdn.net/cwHz8y8jDJUPaRwz7BnnaM-1920-80.jpg"
-    },
-    {
-      "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
-      "desc": "Ampixa Labs has fit its open-source sanoTTS text-to-speech model, all 8,979 parameters of it, into o...",
-      "img": "https://cdn.mos.cms.futurecdn.net/mqvfhvfjCPxMrnSopyQXVd-1920-80.jpg"
-    },
-    {
-      "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
-      "link": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
-      "desc": "President Trump said that the bill would hurt the U.S. economy.",
-      "img": "https://cdn.mos.cms.futurecdn.net/BzZHce3ENXr3ovHF9F4yVh-1920-80.jpg"
-    },
-    {
-      "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
-      "desc": "A lawsuit alleges that Cerebras’ wafer-scale AI chips wear out far faster than its IPO filings repre...",
-      "img": "https://cdn.mos.cms.futurecdn.net/TYHar4cKk6op3UJSMcj3Qn-1920-80.jpg"
     }
   ],
   "crypto": [
+    {
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its origi...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACY27H3SVWGH3JYRKSZPH8H/hi-true-or-false-91-of-surveys-about-bitcoin-and-crypto-are-totally-wrong.jpg"
+    },
+    {
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months foll...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -137,21 +149,15 @@
       "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAP3Z9W7FS7T4A4FZFNJ764M/analysis-analytic-xmas-tree-present-happy-new-year.jpg"
-    },
-    {
-      "title": "6 of the biggest crypto security questions this year",
-      "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on ho...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W0QDTN1QHQPDM9HFNBKK8T/hi-quadrigacx-ceo-died-what-next.jpg"
-    },
-    {
-      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-      "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "AI advances are pushing banks to upgrade their security systems years earlier than expected, accordi...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg"
     }
   ],
   "various": [
+    {
+      "title": "‘Wake Up, O Man’: Pope and King’s Christmas Messages Both Fret About AI",
+      "link": "https://gizmodo.com/pope-christmas-ai-2000856705",
+      "desc": "How can one not?",
+      "img": "https://gizmodo.com/app/uploads/2026/12/pope-christmas-ai-1280x854.jpg"
+    },
     {
       "title": "Archaeologists May Have Found the Tomb of Ramses II’s Son—the World’s ‘First Egyptologist’",
       "link": "https://gizmodo.com/archaeologists-may-have-found-the-tomb-of-ramses-iis-son-the-worlds-first-egyptologist-2000856458",
@@ -181,12 +187,6 @@
       "link": "https://gizmodo.com/meta-muse-charm-ai-review-2000855534",
       "desc": "Nobody needs this silly AI keychain.",
       "img": "https://gizmodo.com/app/uploads/2026/12/Meta-Muse-Charm-review-03-1280x853.jpg"
-    },
-    {
-      "title": "Pentagon Invents New Term for Privatized Cyber Warfare, Says Don’t Worry, It’s NOT Pirates",
-      "link": "https://gizmodo.com/pentagon-invents-new-term-for-privatized-cyber-warfare-says-dont-worry-its-not-pirates-2000856657",
-      "desc": "A Pentagon official said “Cyber Effects as a Service” or CEaaS does not involve handing out \"letters...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Howard-Pyle-Pirates-1280x1074.jpg"
     }
   ]
 }
