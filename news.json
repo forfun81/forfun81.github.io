@@ -39,6 +39,12 @@
   ],
   "movies": [
     {
+      "title": "This Love Actually Parody Eviscerates Andrew Lincoln And Keira Knightley's Famous Scene In Less Than 4 Minutes",
+      "link": "https://www.cinemablend.com/movies/love-actually-parody-eviscerates-andrew-lincoln-keira-knightley-famous-scene",
+      "desc": "20+ years and we're still dissecting this romantic comedy.",
+      "img": "https://cdn.mos.cms.futurecdn.net/R9K9pSSv96ThFx5J5fp2Qi-1920-80.jpg"
+    },
+    {
       "title": "Jason Sudeikis Has A Thing Where He Can't Remember What Foods Taste Like",
       "link": "https://www.cinemablend.com/television/jason-sudeikis-cant-remember-what-foods-taste-like",
       "desc": "This year in weird celebrity stories.",
@@ -67,12 +73,6 @@
       "link": "https://www.cinemablend.com/movies/nsync-bye-bye-bye-coordinator-darrin-dewitt-henson-vmas-snub-why-suing-marvel-deadpool",
       "desc": "He's got stuff to talk about in the wake of Timberlake.",
       "img": "https://cdn.mos.cms.futurecdn.net/eQR3HKEv89S496MRxyifVg-1920-80.jpg"
-    },
-    {
-      "title": "Kathryn Newton Accidentally Started A Chris Pratt Doomsday Rumor While Talking About Golf",
-      "link": "https://www.cinemablend.com/movies/kathryn-newton-accidentally-dropped-chris-pratt-avengers-doomsday-rumor-talking-golf",
-      "desc": "Marvel fans are always looking for clues!",
-      "img": "https://cdn.mos.cms.futurecdn.net/CoGDwtxsAffGZyVFeAc46C-1920-80.png"
     }
   ],
   "tech": [
@@ -115,6 +115,18 @@
   ],
   "crypto": [
     {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "title": "6 of the biggest crypto security questions this year",
+      "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on ho...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W0QDTN1QHQPDM9HFNBKK8T/hi-quadrigacx-ceo-died-what-next.jpg"
+    },
+    {
       "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
       "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "AI advances are pushing banks to upgrade their security systems years earlier than expected, accordi...",
@@ -133,25 +145,19 @@
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAMDNQYCWT459JS6SWVFKV2A/hi-can-bitcoins-hard-cap-of-21-million-be-changed-1.jpg"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
-    },
-    {
       "title": "Russia’s largest bank Sberbank rolls out crypto trading",
       "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4AKW3XPT7HT038RPJCR9B5F/digital-bank-russia.jpg"
-    },
-    {
-      "title": "US Treasury finalizes rules for state oversight of stablecoins",
-      "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAKQXQGRZ857JDM6TK6AQRMJ/hi-us-stablecoin-bills-compared-genius-act.jpg"
     }
   ],
   "various": [
+    {
+      "title": "OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched",
+      "link": "https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680",
+      "desc": "The company also revealed that its Chief Scientist, Jakub Pachocki, attended the wedding as a guest.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/OpenAI-Agent-Wedding-1280x853.jpg"
+    },
     {
       "title": "Hochul Signs One of Nation’s Most Stringent Data Center Regulations Into Law",
       "link": "https://gizmodo.com/hochul-signs-one-of-nations-most-stringent-data-center-regulations-into-law-2000856660",
@@ -181,12 +187,6 @@
       "link": "https://gizmodo.com/too-many-kids-in-this-california-suburb-have-gotten-a-rare-bone-cancer-no-one-knows-why-2000856364",
       "desc": "The California Department of Public Health has concluded that a cluster of Ewing sarcoma is affectin...",
       "img": "https://gizmodo.com/app/uploads/2026/12/Ladera-Ranch-1280x853.jpg"
-    },
-    {
-      "title": "The Characters Who Helped Us Survive 2026",
-      "link": "https://gizmodo.com/the-characters-who-helped-us-survive-2026-2000855290",
-      "desc": "In a challenging year, here are the badass heroes, the reluctant heroes, the jerks, the rebels, and ...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Characters_YIR_2026-1280x853.jpg"
     }
   ]
 }
