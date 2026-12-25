@@ -39,6 +39,18 @@
   ],
   "movies": [
     {
+      "title": "Jason Sudeikis Has A Thing Where He Can't Remember What Foods Taste Like",
+      "link": "https://www.cinemablend.com/television/jason-sudeikis-cant-remember-what-foods-taste-like",
+      "desc": "This year in weird celebrity stories.",
+      "img": "https://cdn.mos.cms.futurecdn.net/ZmTPcZfHsuxhkUP6iBNdSL-1920-80.jpg"
+    },
+    {
+      "title": "Julianne Moore And The Debut Cast Are Amazing, Precisely Because They're Not Amazing",
+      "link": "https://www.cinemablend.com/movies/julianne-moore-the-debut-cast-are-amazing-precisely-because-theyre-not-amazing-paul-giamatti",
+      "desc": "Let's give everyone their flowers here!",
+      "img": "https://cdn.mos.cms.futurecdn.net/BNv7K5UskWeUMTGakyeWUL-1920-80.jpg"
+    },
+    {
       "title": "Reese Witherspoon Has One Piece Of Advice For (Stressed) Moms Over The Holidays",
       "link": "https://www.cinemablend.com/movies/reese-witherspoon-has-one-piece-of-advice-for-stressed-moms-over-the-holidays",
       "desc": "From one mom to all the others...",
@@ -61,21 +73,21 @@
       "link": "https://www.cinemablend.com/movies/kathryn-newton-accidentally-dropped-chris-pratt-avengers-doomsday-rumor-talking-golf",
       "desc": "Marvel fans are always looking for clues!",
       "img": "https://cdn.mos.cms.futurecdn.net/CoGDwtxsAffGZyVFeAc46C-1920-80.png"
-    },
-    {
-      "title": "Bruce Willis Can No Longer Say His Most Famous Die Hard Line",
-      "link": "https://www.cinemablend.com/movies/bruce-willis-yippee-ki-yay-famous-die-hard-line-ftp-issues-awareness-emma-heming",
-      "desc": "Emma Heming Willis wants you to think about Bruce this holiday season.",
-      "img": "https://cdn.mos.cms.futurecdn.net/Fbu25oC6gv2nX5FpRPuT7m-1920-80.jpg"
-    },
-    {
-      "title": "One Of My Favorite Clint Eastwood Movies Is One That Often Gets Overlooked",
-      "link": "https://www.cinemablend.com/movies/my-favorite-clint-eastwood-movies-in-the-line-of-fire-overlooked-watch",
-      "desc": "It was also the first I ever saw in theaters.",
-      "img": "https://cdn.mos.cms.futurecdn.net/8dRyzWun2DnPbgbXgJziRF-1920-80.jpg"
     }
   ],
   "tech": [
+    {
+      "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+      "link": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+      "desc": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia c...",
+      "img": "https://cdn.mos.cms.futurecdn.net/9s4UsdKsEMr8jgYi7ejnqS-1920-80.jpg"
+    },
+    {
+      "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
+      "desc": "AI tech companies want to ensure that they have a continuous supply of memory chips to avoid costly ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/7kzT6AooiLQM6sBGz8YDKg-1920-80.jpg"
+    },
     {
       "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material",
       "link": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
@@ -99,18 +111,6 @@
       "link": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
       "desc": "Investors are betting that printed paper could protect companies against cyberattack-driven data los...",
       "img": "https://cdn.mos.cms.futurecdn.net/VekNuWopCQRA2xQg6sTZAa-1920-80.png"
-    },
-    {
-      "title": "Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers",
-      "link": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver",
-      "desc": "The Pentagon just released a memo detailing how Section 849 of the 2026 NDAA, which bans certain 3D ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/SD4QE3FpnQwctLP45wf3y5-1920-80.jpg"
-    },
-    {
-      "title": "ASRock Z890M Riptide motherboard review: Budget Micro ATX board offers a lot for the money",
-      "link": "https://www.tomshardware.com/pc-components/motherboards/asrock-z890m-riptide-motherboard-review",
-      "desc": "ASRock’s Z890M Riptide WiFi has nearly everything you’d expect from a Z890 motherboard, but in a sma...",
-      "img": "https://cdn.mos.cms.futurecdn.net/9y4wfMLfqTf8yCyq2bKW3V-1920-80.jpg"
     }
   ],
   "crypto": [
@@ -153,6 +153,12 @@
   ],
   "various": [
     {
+      "title": "Hochul Signs One of Nation’s Most Stringent Data Center Regulations Into Law",
+      "link": "https://gizmodo.com/hochul-signs-one-of-nations-most-stringent-data-center-regulations-into-law-2000856660",
+      "desc": "The legislation extends and strengthens Hochul's own executive order.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/kathy-hochul-1280x854.jpg"
+    },
+    {
       "title": "Merry Christmas! Enjoy This Livestream of an AI-Proof Analog Code Broadcast",
       "link": "https://gizmodo.com/merry-christmas-enjoy-this-livestream-of-an-ai-proof-analog-code-broadcast-2000856633",
       "desc": "It makes a crackling sound, but it ain't a burning log.",
@@ -181,12 +187,6 @@
       "link": "https://gizmodo.com/the-characters-who-helped-us-survive-2026-2000855290",
       "desc": "In a challenging year, here are the badass heroes, the reluctant heroes, the jerks, the rebels, and ...",
       "img": "https://gizmodo.com/app/uploads/2026/12/Characters_YIR_2026-1280x853.jpg"
-    },
-    {
-      "title": "2026 Was the Year AI Stopped Making Sense",
-      "link": "https://gizmodo.com/2026-was-the-year-ai-stopped-making-sense-2000853651",
-      "desc": "The technology has always been a black box—but never more so than it is today.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/dario-altman-go-1280x853.jpg"
     }
   ]
 }
