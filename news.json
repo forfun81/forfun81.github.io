@@ -39,6 +39,18 @@
   ],
   "movies": [
     {
+      "title": "I Never Knew This 007 Story About The Moment Judi Dench Found Out M Would Get Killed Off",
+      "link": "https://www.cinemablend.com/movies/007-story-moment-judi-dench-found-out-m-would-get-killed-off-skyfall",
+      "desc": "Skyfall was SO good.",
+      "img": "https://cdn.mos.cms.futurecdn.net/UaJCuVdYVLhCZgzMmKZGkD-1920-80.jpg"
+    },
+    {
+      "title": "La Bola Negra's Queer Love Stories Hit Me In Ways I Didn't Expect",
+      "link": "https://www.cinemablend.com/movies/features/la-bola-negra-queer-love-stories-hit-me-ways-didnt-expect",
+      "desc": "There's so much to love here.",
+      "img": "https://cdn.mos.cms.futurecdn.net/9ZWPsxG9fBvJsEeP7ZtV4E-1920-80.jpg"
+    },
+    {
       "title": "Bucky's Metal Arm Has Had Unintended Consequences In Sebastian Stan's Personal Life",
       "link": "https://www.cinemablend.com/movies/bucky-barnes-metal-arm-unintended-consequences-sebastian-stans-airport-travel-tsa",
       "desc": "Not TSA agents getting cute!",
@@ -61,32 +73,14 @@
       "link": "https://www.cinemablend.com/movies/clint-eastwood-why-how-got-into-acting",
       "desc": "No one ever had to tell Clint twice.",
       "img": "https://cdn.mos.cms.futurecdn.net/zQqZenGg2sZ7qsHVLysMq7-1920-80.jpg"
-    },
-    {
-      "title": "I Watch Holidate Every Christmas, But I Think It Highlights A Struggle Rom-Coms Have Now",
-      "link": "https://www.cinemablend.com/streaming-news/i-watch-holidate-every-christmas-struggle-rom-coms-netflix-release-versus-big-screen",
-      "desc": "The movie brings me Christmas cheer, but it's not the success it would have been in years past.",
-      "img": "https://cdn.mos.cms.futurecdn.net/FsMDc2FnxRanH2entKciZU-1920-80.jpg"
-    },
-    {
-      "title": "There's One Lowkey Impressive Gag In Home Alone, And I Looked Up How They Did It",
-      "link": "https://www.cinemablend.com/movies/home-alone-gag-lowkey-impressive-how-they-did-it",
-      "desc": "A simple scene that works perfectly.",
-      "img": "https://cdn.mos.cms.futurecdn.net/hPHTZLRvRAVg6MT6srXxdY-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopters",
+      "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make",
       "link": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters",
       "desc": "Tech Ingredients democratizes drone defense with a homemade drone killer that costs around $270 in t...",
       "img": "https://cdn.mos.cms.futurecdn.net/ZAKr5P477BEHmzgL45dSdM-1920-80.jpg"
-    },
-    {
-      "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
-      "link": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
-      "desc": "The T-Force Delta RGB DDR5-6400 C32 is a new memory kit that hit the market. Can it outperform the e...",
-      "img": "https://cdn.mos.cms.futurecdn.net/JpBNWPDrJ4GTGtuGKs4cDh-1920-80.jpg"
     },
     {
       "title": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
@@ -95,7 +89,13 @@
       "img": "https://cdn.mos.cms.futurecdn.net/xN6vkZM4PytgpPm2MZVo65-1920-80.jpg"
     },
     {
-      "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others",
+      "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
+      "link": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
+      "desc": "The T-Force Delta RGB DDR5-6400 C32 is a new memory kit that hit the market. Can it outperform the e...",
+      "img": "https://cdn.mos.cms.futurecdn.net/JpBNWPDrJ4GTGtuGKs4cDh-1920-80.jpg"
+    },
+    {
+      "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory",
       "link": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
       "desc": "Inzai City residents are suing the private company that approved the project, arguing that these are...",
       "img": "https://cdn.mos.cms.futurecdn.net/SbNvBWUfbPVkt2pAPk8Ccm-1920-80.png"
@@ -114,6 +114,12 @@
     }
   ],
   "crypto": [
+    {
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg"
+    },
     {
       "title": "Bitcoin went mainstream, but can it stay revolutionary?",
       "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -143,12 +149,6 @@
       "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” i...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPAA979FFFW9B58N706H5HV/christmas-themed-bitcoin-50k.png"
-    },
-    {
-      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAP3Z9W7FS7T4A4FZFNJ764M/analysis-analytic-xmas-tree-present-happy-new-year.jpg"
     }
   ],
   "various": [
