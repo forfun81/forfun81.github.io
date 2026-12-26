@@ -39,6 +39,18 @@
   ],
   "movies": [
     {
+      "title": "Florence Pugh Is Winning Dunesday, But Shooting Dune 3 Sounds Brutal",
+      "link": "https://www.cinemablend.com/movies/florence-pugh-winning-dunesday-shooting-dune-3-sounds-brutal",
+      "desc": "Pugh stars in both of the blockbuster movies.",
+      "img": "https://cdn.mos.cms.futurecdn.net/kXg8BKafPKCU6MAgQphzAE-1920-80.jpg"
+    },
+    {
+      "title": "Andrew Garfield's Artificial Surprised Me, And I Need To Talk About It",
+      "link": "https://www.cinemablend.com/movies/andrew-garfield-artificial-surprised-me-need-talk-about-it",
+      "desc": "I saw it in December but it still haunts me.",
+      "img": "https://cdn.mos.cms.futurecdn.net/G93GuNS9aDe5mQQnHjegZa-1920-80.jpg"
+    },
+    {
       "title": "Twilight’s Final Battle Looks Cool, But I Never Knew The Fake Snow Was So ‘Awful’ To Work With",
       "link": "https://www.cinemablend.com/movies/twilight-breaking-dawn-part-2-final-battle-fake-snow-awful-jamie-campbell-bower-paper",
       "desc": "Yet another Breaking Dawn plot twist.",
@@ -61,59 +73,53 @@
       "link": "https://www.cinemablend.com/movies/features/la-bola-negra-queer-love-stories-hit-me-ways-didnt-expect",
       "desc": "There's so much to love here.",
       "img": "https://cdn.mos.cms.futurecdn.net/9ZWPsxG9fBvJsEeP7ZtV4E-1920-80.jpg"
-    },
-    {
-      "title": "Bucky's Metal Arm Has Had Unintended Consequences In Sebastian Stan's Personal Life",
-      "link": "https://www.cinemablend.com/movies/bucky-barnes-metal-arm-unintended-consequences-sebastian-stans-airport-travel-tsa",
-      "desc": "Not TSA agents getting cute!",
-      "img": "https://cdn.mos.cms.futurecdn.net/7WsSZiGzPuXvVThawyyUzF-1920-80.jpg"
-    },
-    {
-      "title": "Chris Hemsworth Relates To Fat Thor Around The Holidays, And I’m Right There With Him",
-      "link": "https://www.cinemablend.com/movies/chris-hemsworth-fat-thor-christmas-i-relate",
-      "desc": "The best part about the holidays is the food.",
-      "img": "https://cdn.mos.cms.futurecdn.net/WTPUErcDdy3CEgdhEEMbBn-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make",
-      "link": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters",
-      "desc": "Tech Ingredients democratizes drone defense with a homemade drone killer that costs around $270 in t...",
-      "img": "https://cdn.mos.cms.futurecdn.net/ZAKr5P477BEHmzgL45dSdM-1920-80.jpg"
+      "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs — MIIT standardizes penalties nationwide to curb off-channel supply",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
+      "desc": "Companies that exceed rare earth quotas by over 30% face shutdowns in China as CCP tightens regulati...",
+      "img": "https://cdn.mos.cms.futurecdn.net/4HJYkYFh8nWGoQyNT7DE2W-1920-80.jpg"
     },
     {
-      "title": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
-      "link": "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals",
-      "desc": "Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal...",
-      "img": "https://cdn.mos.cms.futurecdn.net/xN6vkZM4PytgpPm2MZVo65-1920-80.jpg"
+      "title": "Score a Bambu Lab 3D printer before the year is out with these holiday sale discounts, starting from $199",
+      "link": "https://www.tomshardware.com/3d-printing/score-a-bambu-lab-3d-printer-before-the-year-is-out-with-these-holiday-sale-discounts-starting-from-usd199-popular-models-like-the-p1s-and-a1-mini-on-sale-with-up-to-35-percent-off-consumables-while-stock-lasts",
+      "desc": "With 2026 nearly over, you've still got time to pick up a Bambu Lab 3D printer before the new year a...",
+      "img": "https://cdn.mos.cms.futurecdn.net/ZR6MWcy7pf5bYwrDTS5UiE-1920-80.png"
     },
     {
-      "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
-      "link": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
-      "desc": "The T-Force Delta RGB DDR5-6400 C32 is a new memory kit that hit the market. Can it outperform the e...",
-      "img": "https://cdn.mos.cms.futurecdn.net/JpBNWPDrJ4GTGtuGKs4cDh-1920-80.jpg"
+      "title": "New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter — $99 'anyway' packs a 3.5-mm jack, microSD slot, album art display, and beat-matching mini-game",
+      "link": "https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game",
+      "desc": "This cartridge lets you load up your music library into a microSD card to play your favorite tunes o...",
+      "img": "https://cdn.mos.cms.futurecdn.net/8XptPw9iVPNNu8JEWnLoC7-1920-80.png"
     },
     {
-      "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
-      "desc": "Inzai City residents are suing the private company that approved the project, arguing that these are...",
-      "img": "https://cdn.mos.cms.futurecdn.net/SbNvBWUfbPVkt2pAPk8Ccm-1920-80.png"
+      "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
+      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+      "desc": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards,...",
+      "img": "https://cdn.mos.cms.futurecdn.net/tGCdojtNuwPvq8mpFLx6rG-1920-80.jpg"
     },
     {
-      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-      "link": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-      "desc": "Iconic blank media mogul Maxell has taken to social media to cheer a reported boom in the sales of C...",
-      "img": "https://cdn.mos.cms.futurecdn.net/ham7YNNptEDdKwBvCDFpQ7-1920-80.jpg"
+      "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod — tool replaces startup logo with deeper real-time diagnostics than stock Windows",
+      "link": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
+      "desc": "New verbose Windows 11 tool shows 'everything happening behind it, from the power button to the desk...",
+      "img": "https://cdn.mos.cms.futurecdn.net/vGyjjvkU9BJ4SUZUzTmbVU-1920-80.jpg"
     },
     {
-      "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
-      "desc": "xQc rips off an upcoming Steam game using Claude and has the original game's indie developer \"disapp...",
-      "img": "https://cdn.mos.cms.futurecdn.net/cwHz8y8jDJUPaRwz7BnnaM-1920-80.jpg"
+      "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds — update works on Vodka and larp-more-better launchers, allows you to jump into game in under 13 seconds",
+      "link": "https://www.tomshardware.com/video-games/pc-gaming/gta-6-pc-mod-slashes-load-times-by-67-percent-from-38-3-to-12-5-seconds-update-works-on-vodka-and-larp-more-better-launchers-allows-you-to-jump-into-game-in-under-13-seconds",
+      "desc": "The Faster Startup Version mod cuts some of the game's unnecessary loading features to reduce loadin...",
+      "img": "https://cdn.mos.cms.futurecdn.net/JBoMqFsHXVdepshijzND6G-1920-80.jpg"
     }
   ],
   "crypto": [
+    {
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and mi...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png"
+    },
     {
       "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
       "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -143,15 +149,21 @@
       "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png"
-    },
-    {
-      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” i...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPAA979FFFW9B58N706H5HV/christmas-themed-bitcoin-50k.png"
     }
   ],
   "various": [
+    {
+      "title": "The People Building AI Fear It Could Kill Us All. Quitting Isn’t Their Only Option",
+      "link": "https://gizmodo.com/the-people-building-ai-fear-it-could-kill-us-all-quitting-isnt-their-only-option-2000844528",
+      "desc": "What's stopping individuals from taking collective action?",
+      "img": "https://gizmodo.com/app/uploads/2026/11/Unionize-AI-Safety-Workers-1280x853.jpg"
+    },
+    {
+      "title": "‘Serious Warning’: Stanford Researcher Claims Claude’s Misguided ‘Biosafety’ Concerns Undermined Legitimate Work",
+      "link": "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745",
+      "desc": "It's not the first time someone has complained about Claude being so cautious it interfered with the...",
+      "img": "https://gizmodo.com/app/uploads/2026/10/GettyImages-2297777280-1280x853.jpg"
+    },
     {
       "title": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?",
       "link": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
@@ -175,18 +187,6 @@
       "link": "https://gizmodo.com/archaeologists-may-have-found-the-tomb-of-ramses-iis-son-the-worlds-first-egyptologist-2000856458",
       "desc": "After all this time, ancient Egypt still has many more secrets to give up.",
       "img": "https://gizmodo.com/app/uploads/2026/12/egypt-prince-Khaemwaset-burial-shaft-artifacts-1280x853.jpg"
-    },
-    {
-      "title": "Our Favorite io9 Stories of 2026",
-      "link": "https://gizmodo.com/our-favorite-io9-stories-of-2026-2000856689",
-      "desc": "Not to brag, but we totally called the 'Obsession' obsession.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Staff-picks-1280x853.jpg"
-    },
-    {
-      "title": "2026 Was Crypto’s Worst Year Ever (and It Isn’t Even Close)",
-      "link": "https://gizmodo.com/2026-was-cryptos-worst-year-ever-and-it-isnt-even-close-2000854214",
-      "desc": "At this point, crypto prices are the least of the industry’s worries.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/crypo-year-in-review-1280x853.jpg"
     }
   ]
 }
