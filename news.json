@@ -39,6 +39,24 @@
   ],
   "movies": [
     {
+      "title": "I Just Found Out Avengers: Doomsday Has A Spider-Man Detail That’s A Deep Cut For Sam Raimi Fans",
+      "link": "https://www.cinemablend.com/movies/avengers-doomsday-spider-man-costume-detail-deep-cut-sam-raimi",
+      "desc": "How am I just finding out about this?",
+      "img": "https://cdn.mos.cms.futurecdn.net/Kdum3RY5eH3LRg2JfSvN8o-1920-80.jpg"
+    },
+    {
+      "title": "The 'Gut Feeling’ Glen Powell Had When He Met Tom Cruise Intending To Turn Down Top Gun: Maverick",
+      "link": "https://www.cinemablend.com/movies/gut-feeling-glen-powell-met-tom-cruise-turn-down-top-gun-maverick-jerry-bruckheimer",
+      "desc": "This didn't go how Glen Powell expected.",
+      "img": "https://cdn.mos.cms.futurecdn.net/JyGS8M3EhCFRnbU7QrRGAQ-1920-80.jpg"
+    },
+    {
+      "title": "I Love Karen Gillan’s Funny Take On ‘Fake Boobs’ Amid Her Jumanji Farewell",
+      "link": "https://www.cinemablend.com/movies/karen-gillan-funny-take-fake-boobs-jumanji-farewell",
+      "desc": "She's saying goodbye to Jumanji and “fake boobs.”",
+      "img": "https://cdn.mos.cms.futurecdn.net/tjJKjif4QCajVte26YGcyS-1920-80.jpg"
+    },
+    {
       "title": "Florence Pugh Is Winning Dunesday, But Shooting Dune 3 Sounds Brutal",
       "link": "https://www.cinemablend.com/movies/florence-pugh-winning-dunesday-shooting-dune-3-sounds-brutal",
       "desc": "Pugh stars in both of the blockbuster movies.",
@@ -55,65 +73,53 @@
       "link": "https://www.cinemablend.com/movies/twilight-breaking-dawn-part-2-final-battle-fake-snow-awful-jamie-campbell-bower-paper",
       "desc": "Yet another Breaking Dawn plot twist.",
       "img": "https://cdn.mos.cms.futurecdn.net/AFnG8fs8Q9Kn8hDM62V3Wn-1920-80.png"
-    },
-    {
-      "title": "Mr. Irrelevant Is About Real-Life NFL Star John Tuggle. How His Family And Friends Got Involved",
-      "link": "https://www.cinemablend.com/movies/mr-irrelevant-real-life-nfl-star-john-tuggle-how-family-friends-involved-interview",
-      "desc": "\"I felt more connected to him...\"",
-      "img": "https://cdn.mos.cms.futurecdn.net/5PQPuBdQWY3xqjigHRGAvL-1920-80.jpg"
-    },
-    {
-      "title": "I Never Knew This 007 Story About The Moment Judi Dench Found Out M Would Get Killed Off",
-      "link": "https://www.cinemablend.com/movies/007-story-moment-judi-dench-found-out-m-would-get-killed-off-skyfall",
-      "desc": "Skyfall was SO good.",
-      "img": "https://cdn.mos.cms.futurecdn.net/UaJCuVdYVLhCZgzMmKZGkD-1920-80.jpg"
-    },
-    {
-      "title": "La Bola Negra's Queer Love Stories Hit Me In Ways I Didn't Expect",
-      "link": "https://www.cinemablend.com/movies/features/la-bola-negra-queer-love-stories-hit-me-ways-didnt-expect",
-      "desc": "There's so much to love here.",
-      "img": "https://cdn.mos.cms.futurecdn.net/9ZWPsxG9fBvJsEeP7ZtV4E-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs — MIIT standardizes penalties nationwide to curb off-channel supply",
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
-      "desc": "Companies that exceed rare earth quotas by over 30% face shutdowns in China as CCP tightens regulati...",
-      "img": "https://cdn.mos.cms.futurecdn.net/4HJYkYFh8nWGoQyNT7DE2W-1920-80.jpg"
+      "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
+      "link": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+      "desc": "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable displ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/kSrrdGUddrvzzD6d7HCSL6-1920-80.jpg"
     },
     {
-      "title": "Score a Bambu Lab 3D printer before the year is out with these holiday sale discounts, starting from $199",
-      "link": "https://www.tomshardware.com/3d-printing/score-a-bambu-lab-3d-printer-before-the-year-is-out-with-these-holiday-sale-discounts-starting-from-usd199-popular-models-like-the-p1s-and-a1-mini-on-sale-with-up-to-35-percent-off-consumables-while-stock-lasts",
-      "desc": "With 2026 nearly over, you've still got time to pick up a Bambu Lab 3D printer before the new year a...",
-      "img": "https://cdn.mos.cms.futurecdn.net/ZR6MWcy7pf5bYwrDTS5UiE-1920-80.png"
+      "title": "Logitech G Pro X2 Rapid review: Surprisingly refined but still mainstream",
+      "link": "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review",
+      "desc": "Logitech's G Pro X2 Rapid keyboard features a solid build and a refined typing experience, as well a...",
+      "img": "https://cdn.mos.cms.futurecdn.net/zNBYMpdD5NpKHJgcsHrebf-1920-80.jpg"
     },
     {
-      "title": "New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter — $99 'anyway' packs a 3.5-mm jack, microSD slot, album art display, and beat-matching mini-game",
-      "link": "https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game",
-      "desc": "This cartridge lets you load up your music library into a microSD card to play your favorite tunes o...",
-      "img": "https://cdn.mos.cms.futurecdn.net/8XptPw9iVPNNu8JEWnLoC7-1920-80.png"
+      "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle – speedy Ryzen 7 7800X3D CPU, 32GB V-Color DDR5-6000, and quality Asus TUF X870E motherboard at a discount",
+      "link": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
+      "desc": "Missed the Black Friday/Cyber Monday deals? Save $184 and get a 3-item combo for only $1,004, includ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/VKjcHnm4z45vXxawghVFQ6-1920-80.png"
     },
     {
-      "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
-      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
-      "desc": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards,...",
-      "img": "https://cdn.mos.cms.futurecdn.net/tGCdojtNuwPvq8mpFLx6rG-1920-80.jpg"
+      "title": "Morpho UV desktop 3D printer review: Bigger, vibrant prints with less odor",
+      "link": "https://www.tomshardware.com/3d-printing/morpho-uv-desktop-3d-printer-review-bigger-vibrant-prints-with-less-odor",
+      "desc": "Morpho enters the UV texture printing arena with a champion.",
+      "img": "https://cdn.mos.cms.futurecdn.net/9WeeofiUmkquXeSAe3aiog-1920-80.jpg"
     },
     {
-      "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod — tool replaces startup logo with deeper real-time diagnostics than stock Windows",
-      "link": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
-      "desc": "New verbose Windows 11 tool shows 'everything happening behind it, from the power button to the desk...",
-      "img": "https://cdn.mos.cms.futurecdn.net/vGyjjvkU9BJ4SUZUzTmbVU-1920-80.jpg"
+      "title": "Samsung’s 32-inch Odyssey G8 240Hz 4K QD-OLED gaming monitor is a ridiculous 38% ($420) off– upgrade your monitor to the premium G80SH OLED for only $679, an all-time low price",
+      "link": "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price",
+      "desc": "Samsung's 32-inch Odyssey OLED G8 4K 240Hz gaming monitor is $420 off at W00t! The all-time low pric...",
+      "img": "https://cdn.mos.cms.futurecdn.net/rzA93UVxBxRcTuRfm5KnRc-1920-80.png"
     },
     {
-      "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds — update works on Vodka and larp-more-better launchers, allows you to jump into game in under 13 seconds",
-      "link": "https://www.tomshardware.com/video-games/pc-gaming/gta-6-pc-mod-slashes-load-times-by-67-percent-from-38-3-to-12-5-seconds-update-works-on-vodka-and-larp-more-better-launchers-allows-you-to-jump-into-game-in-under-13-seconds",
-      "desc": "The Faster Startup Version mod cuts some of the game's unnecessary loading features to reduce loadin...",
-      "img": "https://cdn.mos.cms.futurecdn.net/JBoMqFsHXVdepshijzND6G-1920-80.jpg"
+      "title": "9-in-1 Blu-ray hub hits Kickstarter for $59, has a built-in phone charger — burns 100GB BDXL and 100-year M-Discs",
+      "link": "https://www.tomshardware.com/peripherals/docking-stations-hubs/9-in-1-blu-ray-hub-hits-kickstarter-for-usd59-has-a-built-in-phone-charger-burns-100gb-bdxl-and-100-year-m-discs",
+      "desc": "This 9-in-1 hub will let you burn CDs, DVDs, and Blu-ray discs while charging your phone and transfe...",
+      "img": "https://cdn.mos.cms.futurecdn.net/ZR9skDjqbAw2RiKfJiSnYZ-1920-80.png"
     }
   ],
   "crypto": [
+    {
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in con...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg"
+    },
     {
       "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
       "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -143,15 +149,27 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
-    },
-    {
-      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png"
     }
   ],
   "various": [
+    {
+      "title": "2026 Is the Year Video Games Were the World",
+      "link": "https://gizmodo.com/2026-is-the-year-video-games-were-the-world-2000853469",
+      "desc": "From 'Grand Theft Auto VI' to the RAM shortage and everything in between, 2026 couldn't stop being a...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/video-games-yir26-hed-1280x853.jpg"
+    },
+    {
+      "title": "‘Avengers: Secret Wars’ Has a Little Holiday Tease For You",
+      "link": "https://gizmodo.com/avengers-secret-wars-has-a-little-holiday-tease-for-you-2000856721",
+      "desc": "Doom's making a list and checking it twice, but how many of these folks will make the cut for 'Aveng...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-Doctor-Doom-1-1280x853.jpg"
+    },
+    {
+      "title": "Meet the Cast and Mechs of ‘Gundam Xarx-Zero’",
+      "link": "https://gizmodo.com/meet-the-cast-and-mechs-of-gundam-xarx-zero-2000856751",
+      "desc": "'Xarx-Zero' is hitting the world this spring, and Sunrise has a new trailer to show you who it's all...",
+      "img": "https://gizmodo.com/app/uploads/2026/08/mobile-suit-gundam-RG-XARX-ZERO-1-1280x853.jpg"
+    },
     {
       "title": "The People Building AI Fear It Could Kill Us All. Quitting Isn’t Their Only Option",
       "link": "https://gizmodo.com/the-people-building-ai-fear-it-could-kill-us-all-quitting-isnt-their-only-option-2000844528",
@@ -168,25 +186,7 @@
       "title": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?",
       "link": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
       "desc": "An Anthropic researcher says Opus 5.6 helped him locate what appear to be images of a Chinese nuclea...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Anthropic-China-Nuclear-Test-1968-Photo-1280x853.jpg"
-    },
-    {
-      "title": "Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’",
-      "link": "https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708",
-      "desc": "Are we in for more trade war in 2027?",
-      "img": "https://gizmodo.com/app/uploads/2026/09/trump-talking-to-xi-jinping-1280x853.jpg"
-    },
-    {
-      "title": "‘Wake Up, O Man’: Pope and King’s Christmas Messages Both Fret About AI",
-      "link": "https://gizmodo.com/pope-christmas-ai-2000856705",
-      "desc": "How can one not?",
-      "img": "https://gizmodo.com/app/uploads/2026/12/pope-christmas-ai-1280x854.jpg"
-    },
-    {
-      "title": "Archaeologists May Have Found the Tomb of Ramses II’s Son—the World’s ‘First Egyptologist’",
-      "link": "https://gizmodo.com/archaeologists-may-have-found-the-tomb-of-ramses-iis-son-the-worlds-first-egyptologist-2000856458",
-      "desc": "After all this time, ancient Egypt still has many more secrets to give up.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/egypt-prince-Khaemwaset-burial-shaft-artifacts-1280x853.jpg"
+      "img": "https://gizmodo.com/app/uploads/2026/12/Original-Apollo-8-Photos-Full-Resolution-Zoom-1280x853.jpg"
     }
   ]
 }
