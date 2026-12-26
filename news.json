@@ -39,6 +39,18 @@
   ],
   "movies": [
     {
+      "title": "Twilight’s Final Battle Looks Cool, But I Never Knew The Fake Snow Was So ‘Awful’ To Work With",
+      "link": "https://www.cinemablend.com/movies/twilight-breaking-dawn-part-2-final-battle-fake-snow-awful-jamie-campbell-bower-paper",
+      "desc": "Yet another Breaking Dawn plot twist.",
+      "img": "https://cdn.mos.cms.futurecdn.net/AFnG8fs8Q9Kn8hDM62V3Wn-1920-80.png"
+    },
+    {
+      "title": "Mr. Irrelevant Is About Real-Life NFL Star John Tuggle. How His Family And Friends Got Involved",
+      "link": "https://www.cinemablend.com/movies/mr-irrelevant-real-life-nfl-star-john-tuggle-how-family-friends-involved-interview",
+      "desc": "\"I felt more connected to him...\"",
+      "img": "https://cdn.mos.cms.futurecdn.net/5PQPuBdQWY3xqjigHRGAvL-1920-80.jpg"
+    },
+    {
       "title": "I Never Knew This 007 Story About The Moment Judi Dench Found Out M Would Get Killed Off",
       "link": "https://www.cinemablend.com/movies/007-story-moment-judi-dench-found-out-m-would-get-killed-off-skyfall",
       "desc": "Skyfall was SO good.",
@@ -61,18 +73,6 @@
       "link": "https://www.cinemablend.com/movies/chris-hemsworth-fat-thor-christmas-i-relate",
       "desc": "The best part about the holidays is the food.",
       "img": "https://cdn.mos.cms.futurecdn.net/WTPUErcDdy3CEgdhEEMbBn-1920-80.jpg"
-    },
-    {
-      "title": "I Bet You Can Guess Which Home Alone Movie President Trump Likes The Best",
-      "link": "https://www.cinemablend.com/movies/home-alone-president-trump-cameo-sequel",
-      "desc": "I bet you can guess his reason too.",
-      "img": "https://cdn.mos.cms.futurecdn.net/VLz4HafoKFnwU4J2mcfbmH-1920-80.jpg"
-    },
-    {
-      "title": "Clint Eastwood Had The Most Clint Eastwood Reason For Getting Into Acting",
-      "link": "https://www.cinemablend.com/movies/clint-eastwood-why-how-got-into-acting",
-      "desc": "No one ever had to tell Clint twice.",
-      "img": "https://cdn.mos.cms.futurecdn.net/zQqZenGg2sZ7qsHVLysMq7-1920-80.jpg"
     }
   ],
   "tech": [
@@ -153,6 +153,18 @@
   ],
   "various": [
     {
+      "title": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?",
+      "link": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
+      "desc": "An Anthropic researcher says Opus 5.6 helped him locate what appear to be images of a Chinese nuclea...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Anthropic-China-Nuclear-Test-1968-Photo-1280x853.jpg"
+    },
+    {
+      "title": "Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’",
+      "link": "https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708",
+      "desc": "Are we in for more trade war in 2027?",
+      "img": "https://gizmodo.com/app/uploads/2026/09/trump-talking-to-xi-jinping-1280x853.jpg"
+    },
+    {
       "title": "‘Wake Up, O Man’: Pope and King’s Christmas Messages Both Fret About AI",
       "link": "https://gizmodo.com/pope-christmas-ai-2000856705",
       "desc": "How can one not?",
@@ -175,18 +187,6 @@
       "link": "https://gizmodo.com/2026-was-cryptos-worst-year-ever-and-it-isnt-even-close-2000854214",
       "desc": "At this point, crypto prices are the least of the industry’s worries.",
       "img": "https://gizmodo.com/app/uploads/2026/12/crypo-year-in-review-1280x853.jpg"
-    },
-    {
-      "title": "This Year’s Horror Success Means So Much More",
-      "link": "https://gizmodo.com/this-years-horror-success-means-so-much-more-2000856430",
-      "desc": "Yes, it's great for horror that 'Obsession' and 'Backrooms' crushed, but there's another larger win ...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Backrooms-year-in-review-1280x853.jpg"
-    },
-    {
-      "title": "Meta’s Muse Charm Makes Me Feel Like an Absolute Chump",
-      "link": "https://gizmodo.com/meta-muse-charm-ai-review-2000855534",
-      "desc": "Nobody needs this silly AI keychain.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Meta-Muse-Charm-review-03-1280x853.jpg"
     }
   ]
 }
