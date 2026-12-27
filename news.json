@@ -39,6 +39,18 @@
   ],
   "movies": [
     {
+      "title": "How Brad Pitt Apparently Feels About Being Estranged From His Kids Amid The Holiday Season",
+      "link": "https://www.cinemablend.com/movies/how-brad-pitt-feels-being-estranged-from-kids-holiday-season",
+      "desc": "The Pitt family is reportedly still divided.",
+      "img": "https://cdn.mos.cms.futurecdn.net/QHqeTVSYsov5oVu7JtCuS5-1920-80.jpg"
+    },
+    {
+      "title": "I'd Long Wondered What Shang-Chi Had Been Up To Ahead Of Doomsday. Simu Liu Has Thoughts",
+      "link": "https://www.cinemablend.com/movies/id-long-wondered-what-shang-chi-was-up-to-ahead-doomsday-simu-liu-thoughts",
+      "desc": "It's been too long since we've seen this hero.",
+      "img": "https://cdn.mos.cms.futurecdn.net/k4mdCpJD8XaJqrtSbacvFf-1920-80.jpg"
+    },
+    {
       "title": "Tyler Perry Revealed ‘The Most’ Money He’s Made In A Year (And It’s A Doozy)",
       "link": "https://www.cinemablend.com/streaming-news/tyler-perry-revealed-the-most-money-hes-made-in-a-year-and-its-a-doozy",
       "desc": "Yeah, that’s a lot of dough right there.",
@@ -61,59 +73,59 @@
       "link": "https://www.cinemablend.com/movies/christopher-nolan-weighed-in-die-hard-christmas-movie-debate",
       "desc": "Will we ever stop debating whether Die Hard is a Christmas movie?",
       "img": "https://cdn.mos.cms.futurecdn.net/5AL2GZMDnh5UAo2NBMjeFN-1920-80.jpg"
-    },
-    {
-      "title": "Even With Avengers: Doomsday’s Big Cast, I Was Still Surprised One Hero Got Left Out",
-      "link": "https://www.cinemablend.com/movies/surprised-avengers-doomsday-left-out-hero-america-chavez",
-      "desc": "Seriously, how did this character not make the cut?",
-      "img": "https://cdn.mos.cms.futurecdn.net/jNmNfFEkjqoD3vcdx3NkR6-1920-80.png"
-    },
-    {
-      "title": "I Didn’t Expect Kevin Bacon’s Story About Clint Eastwood Telling Him To Flub A Line To Have Such A Sweet Ending",
-      "link": "https://www.cinemablend.com/movies/kevin-bacon-story-clint-eastwood-saying-flub-line-mystic-river",
-      "desc": "This is the mark of a smart director.",
-      "img": "https://cdn.mos.cms.futurecdn.net/TQcjTKEMQRTurEZTEfSdsV-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC – complete liquid-cooled Micro-ATX rig with 32GB DDR5, 1TB SSD and 20-Core Intel Core Ultra 7 260K",
-      "link": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
-      "desc": "Save $400 and skip the hassle of building your own PC with the prebuilt ABS Kaze II Mini Aqua gaming...",
-      "img": "https://cdn.mos.cms.futurecdn.net/GYAcPWhzEjfRLnYhm63MFT-1920-80.png"
+      "title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell — at least two coders have already shared OS build and booting guides",
+      "link": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
+      "desc": "The leaked Windows 3.1 source code includes jokes and gossip about Donald Turmp, BillG, Gaben and El...",
+      "img": "https://cdn.mos.cms.futurecdn.net/yi3scqPi9VogDLEj3iQiVN-1920-80.jpg"
     },
     {
-      "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
-      "link": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
-      "desc": "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable displ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/kSrrdGUddrvzzD6d7HCSL6-1920-80.jpg"
+      "title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7 — Vulkan score of 101,048 rivals desktop RTX 4060",
+      "link": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
+      "desc": "A Geekbench 7 submission shows Sony's console running Windows 11, with its AMD GPU delivering a Vulk...",
+      "img": "https://cdn.mos.cms.futurecdn.net/QJ7BGnw9aPPtrYmWgRFpK7-1920-80.jpg"
     },
     {
-      "title": "Logitech G Pro X2 Rapid review: Surprisingly refined but still mainstream",
-      "link": "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review",
-      "desc": "Logitech's G Pro X2 Rapid keyboard features a solid build and a refined typing experience, as well a...",
-      "img": "https://cdn.mos.cms.futurecdn.net/zNBYMpdD5NpKHJgcsHrebf-1920-80.jpg"
+      "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+      "desc": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/nQbdiAHvToNbJNYqXzUbqa-1920-80.jpg"
     },
     {
-      "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle – speedy Ryzen 7 7800X3D CPU, 32GB V-Color DDR5-6000, and quality Asus TUF X870E motherboard at a discount",
-      "link": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
-      "desc": "Missed the Black Friday/Cyber Monday deals? Save $184 and get a 3-item combo for only $1,004, includ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/VKjcHnm4z45vXxawghVFQ6-1920-80.png"
+      "title": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve",
+      "link": "https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety",
+      "desc": "On Christmas Eve, Ukraine sent two ground drones to rescue four civilians from the dangerous ‘kill z...",
+      "img": "https://cdn.mos.cms.futurecdn.net/4NcewzVir85xh6bCimkNAj-1920-80.jpg"
     },
     {
-      "title": "Morpho UV desktop 3D printer review: Bigger, vibrant prints with less odor",
-      "link": "https://www.tomshardware.com/3d-printing/morpho-uv-desktop-3d-printer-review-bigger-vibrant-prints-with-less-odor",
-      "desc": "Morpho enters the UV texture printing arena with a champion.",
-      "img": "https://cdn.mos.cms.futurecdn.net/9WeeofiUmkquXeSAe3aiog-1920-80.jpg"
+      "title": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays",
+      "link": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
+      "desc": "The best gaming laptop deals available over the holiday season. Nvidia graphics solutions and a choi...",
+      "img": "https://cdn.mos.cms.futurecdn.net/TtMy3E9C5H6hX8urKt32qh-1920-80.jpg"
     },
     {
-      "title": "Samsung’s 32-inch Odyssey G8 240Hz 4K QD-OLED gaming monitor is a ridiculous 38% ($420) off– upgrade your monitor to the premium G80SH OLED for only $679, an all-time low price",
-      "link": "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price",
-      "desc": "Samsung's 32-inch Odyssey OLED G8 4K 240Hz gaming monitor is $420 off at W00t! The all-time low pric...",
-      "img": "https://cdn.mos.cms.futurecdn.net/rzA93UVxBxRcTuRfm5KnRc-1920-80.png"
+      "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+      "desc": "MiniMax says its M4 model used seven Chinese EDA tools to lay out a 55nm AI accelerator that has bee...",
+      "img": "https://cdn.mos.cms.futurecdn.net/tLLtFtV8FofFBLJdH48T7g-1920-80.jpg"
     }
   ],
   "crypto": [
+    {
+      "title": "The West is building walls. Build your plan B first",
+      "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF4J1GG44126ZY74QA6SK8H/hi-global-standards-intergovernmental-groups-overview-of-different-bodies-bitcoin.jpg"
+    },
+    {
+      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety a...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z9RBKX779M9EB4DXS5R6Y6/christmas-winter-capitol.png"
+    },
     {
       "title": "US crypto regulation: The year in review and what’s at stake in 2027",
       "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -137,18 +149,6 @@
       "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its origi...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACY27H3SVWGH3JYRKSZPH8H/hi-true-or-false-91-of-surveys-about-bitcoin-and-crypto-are-totally-wrong.jpg"
-    },
-    {
-      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months foll...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     }
   ],
   "various": [
