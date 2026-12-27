@@ -39,81 +39,87 @@
   ],
   "movies": [
     {
+      "title": "Jumanji: Open World Shook Up Avengers: Doomsday and Dune 3's Box Office, But How Much?",
+      "link": "https://www.cinemablend.com/movies/jumanji-open-world-shook-avengers-doomsday-dune-part-three-box-office",
+      "desc": "Christmas weekend was packed with big movies.",
+      "img": "https://cdn.mos.cms.futurecdn.net/Xd4KrYNJ2PrmJT4Mvz8aBD-1920-80.png"
+    },
+    {
+      "title": "Daniel Radcliffe On Why It's ‘Hilarious’ Robert Pattinson Is James Bond Now",
+      "link": "https://www.cinemablend.com/movies/daniel-radcliffe-thinks-robert-pattinson-james-bond-casting-hilarious",
+      "desc": "He went from Cedric Diggory to 007.",
+      "img": "https://cdn.mos.cms.futurecdn.net/YE5dN6vYrcDU9fLX3CkAZQ-1920-80.jpg"
+    },
+    {
+      "title": "Scarlett Johansson ‘Can’t Watch’ Horror Movies. Why She Joined The New Exorcist Film Anyway",
+      "link": "https://www.cinemablend.com/movies/why-scarlett-johansson-joined-the-exorcist-martyrs-amid-horror-movie-fear",
+      "desc": "I can't say I blame her for skipping one particular movie night, though I would have been front row.",
+      "img": "https://cdn.mos.cms.futurecdn.net/ZuofhXvVyzpEWJmxtjQTwC-1920-80.jpg"
+    },
+    {
+      "title": "I Didn’t Think I’d Wake Up To An ‘Is Batman Or Superman Sexier’ Debate, But Thanks David Corenswet",
+      "link": "https://www.cinemablend.com/movies/david-corenswet-fuels-debate-batman-or-superman-sexier-dc",
+      "desc": "Can we get Lois and Selina on the phone?",
+      "img": "https://cdn.mos.cms.futurecdn.net/2zU79GzS3jm6wrkqGtVifK-1920-80.jpg"
+    },
+    {
+      "title": "I Can’t Believe How Much Gwyneth Paltrow’s Daughter Apple Looks Like Her In These Holiday Pics",
+      "link": "https://www.cinemablend.com/movies/gwyneth-paltrow-daughter-apple-lookalike-moses-christmas-pics-2026",
+      "desc": "The resemblance is unmistakable!",
+      "img": "https://cdn.mos.cms.futurecdn.net/najMujtRGdyQ5wfQyZBjBa-1920-80.png"
+    },
+    {
       "title": "How Brad Pitt Apparently Feels About Being Estranged From His Kids Amid The Holiday Season",
       "link": "https://www.cinemablend.com/movies/how-brad-pitt-feels-being-estranged-from-kids-holiday-season",
       "desc": "The Pitt family is reportedly still divided.",
       "img": "https://cdn.mos.cms.futurecdn.net/QHqeTVSYsov5oVu7JtCuS5-1920-80.jpg"
-    },
-    {
-      "title": "I'd Long Wondered What Shang-Chi Had Been Up To Ahead Of Doomsday. Simu Liu Has Thoughts",
-      "link": "https://www.cinemablend.com/movies/id-long-wondered-what-shang-chi-was-up-to-ahead-doomsday-simu-liu-thoughts",
-      "desc": "It's been too long since we've seen this hero.",
-      "img": "https://cdn.mos.cms.futurecdn.net/k4mdCpJD8XaJqrtSbacvFf-1920-80.jpg"
-    },
-    {
-      "title": "Tyler Perry Revealed ‘The Most’ Money He’s Made In A Year (And It’s A Doozy)",
-      "link": "https://www.cinemablend.com/streaming-news/tyler-perry-revealed-the-most-money-hes-made-in-a-year-and-its-a-doozy",
-      "desc": "Yeah, that’s a lot of dough right there.",
-      "img": "https://cdn.mos.cms.futurecdn.net/Gg8VeTW5kwLxQiCWvM4s5Z-1920-80.jpg"
-    },
-    {
-      "title": "I Just Found Out Inde Navarrette Thought Her Obsession Audition Went 'Awful'",
-      "link": "https://www.cinemablend.com/movies/inde-navarrette-thought-obsession-audition-awful-curry-barker-horror",
-      "desc": "No, no, no, no! I'd thought she had a nice audition!",
-      "img": "https://cdn.mos.cms.futurecdn.net/QVdV2eLaG9JLCBarHn4G29-1920-80.png"
-    },
-    {
-      "title": "Fans Think Robert Downey Jr. Is Teasing Secret Wars Cameos, And I Love The Names That Keep Coming Up",
-      "link": "https://www.cinemablend.com/movies/fans-think-robert-downey-jr-teasing-secret-wars-cameos-names-coming-up-most",
-      "desc": "I wouldn't mind if these characters showed up.",
-      "img": "https://cdn.mos.cms.futurecdn.net/dqTx98D3qHZnMhe5dzKWJR-1920-80.jpg"
-    },
-    {
-      "title": "Christopher Nolan Weighed In On The Die Hard Christmas Movie Debate, And His Take Aligns With Mine",
-      "link": "https://www.cinemablend.com/movies/christopher-nolan-weighed-in-die-hard-christmas-movie-debate",
-      "desc": "Will we ever stop debating whether Die Hard is a Christmas movie?",
-      "img": "https://cdn.mos.cms.futurecdn.net/5AL2GZMDnh5UAo2NBMjeFN-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell — at least two coders have already shared OS build and booting guides",
-      "link": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
-      "desc": "The leaked Windows 3.1 source code includes jokes and gossip about Donald Turmp, BillG, Gaben and El...",
-      "img": "https://cdn.mos.cms.futurecdn.net/yi3scqPi9VogDLEj3iQiVN-1920-80.jpg"
+      "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
+      "link": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+      "desc": "MSI's budget-friendly gaming laptop combines a 144 Hz Full HD display, Ryzen 7 processor, and Nvidia...",
+      "img": "https://cdn.mos.cms.futurecdn.net/kmAr7fk8rstnEidvU5eGF4-1920-80.jpg"
     },
     {
-      "title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7 — Vulkan score of 101,048 rivals desktop RTX 4060",
-      "link": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
-      "desc": "A Geekbench 7 submission shows Sony's console running Windows 11, with its AMD GPU delivering a Vulk...",
-      "img": "https://cdn.mos.cms.futurecdn.net/QJ7BGnw9aPPtrYmWgRFpK7-1920-80.jpg"
+      "title": "Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser",
+      "link": "https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync",
+      "desc": "Bookworm, an open-source browser-based app, turns PDFs, EPUBs, and more into 3D books with rich ligh...",
+      "img": "https://cdn.mos.cms.futurecdn.net/rqjdbgGdtNQHYuJAWmefWS-1920-80.jpg"
     },
     {
-      "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
-      "desc": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/nQbdiAHvToNbJNYqXzUbqa-1920-80.jpg"
+      "title": "'Roughly Here' website estimates your location using network latency and the speed of light in fiber-optic cables",
+      "link": "https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing",
+      "desc": "Roughly Here is a website that uses the latency between your browser and the 50+ public servers it s...",
+      "img": "https://cdn.mos.cms.futurecdn.net/MeFmiq44a7fmBb2yAo6WiA-1920-80.jpg"
     },
     {
-      "title": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve",
-      "link": "https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety",
-      "desc": "On Christmas Eve, Ukraine sent two ground drones to rescue four civilians from the dangerous ‘kill z...",
-      "img": "https://cdn.mos.cms.futurecdn.net/4NcewzVir85xh6bCimkNAj-1920-80.jpg"
+      "title": "Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail",
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous",
+      "desc": "Luxury yachts are increasingly targeted by cyber attackers, say reports.",
+      "img": "https://cdn.mos.cms.futurecdn.net/yzKzoW77b55SYRuRm76NEB-1920-80.jpg"
     },
     {
-      "title": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays",
-      "link": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
-      "desc": "The best gaming laptop deals available over the holiday season. Nvidia graphics solutions and a choi...",
-      "img": "https://cdn.mos.cms.futurecdn.net/TtMy3E9C5H6hX8urKt32qh-1920-80.jpg"
+      "title": "Popular torrent site EZTV hijacked with Windows malware",
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
+      "desc": "Torrent site EZTV has been compromised, with magnet and .torrent links swapped for malicious .zip fi...",
+      "img": "https://cdn.mos.cms.futurecdn.net/e3faGJG6wCb2Kaeofk6ydH-1920-80.jpg"
     },
     {
-      "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
-      "desc": "MiniMax says its M4 model used seven Chinese EDA tools to lay out a 55nm AI accelerator that has bee...",
-      "img": "https://cdn.mos.cms.futurecdn.net/tLLtFtV8FofFBLJdH48T7g-1920-80.jpg"
+      "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
+      "desc": "Japan’s word of the year 2026 is 'gyurareru,' internet slang that describes a person who has been ma...",
+      "img": "https://cdn.mos.cms.futurecdn.net/BYYuYX8FEmhmgPjB48MMSZ-1920-80.jpg"
     }
   ],
   "crypto": [
+    {
+      "title": "The $10B question: Where is crypto safe after 2026?",
+      "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while adva...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png"
+    },
     {
       "title": "The West is building walls. Build your plan B first",
       "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -143,15 +149,27 @@
       "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg"
-    },
-    {
-      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its origi...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACY27H3SVWGH3JYRKSZPH8H/hi-true-or-false-91-of-surveys-about-bitcoin-and-crypto-are-totally-wrong.jpg"
     }
   ],
   "various": [
+    {
+      "title": "Sam Altman Further Bolsters the Doomsday Prepper Part of His Personal Brand",
+      "link": "https://gizmodo.com/sam-altman-further-bolsters-the-doomsday-prepper-part-of-his-personal-brand-2000856810",
+      "desc": "The OpenAI CEO's Napa Valley home is reportedly getting more bunker-y.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/prepper-cans-bunker-1280x854.jpg"
+    },
+    {
+      "title": "Terry Matalas Hopes ‘Star Trek’ Stays True In Its HBO Era",
+      "link": "https://gizmodo.com/terry-matalas-hopes-star-trek-stays-true-in-its-hbo-era-2000856787",
+      "desc": "Whatever HBO does with 'Star Trek,' the 'Picard' showrunner hopes the new show(s) play to the franch...",
+      "img": "https://gizmodo.com/app/uploads/2026/03/star-trek-strange-new-worlds-kirk-spock-chess-1280x853.jpg"
+    },
+    {
+      "title": "‘Dark Matter,’ ‘Sugar,’ and Other Shows Caught in Quiet Cancellation Wave",
+      "link": "https://gizmodo.com/dark-matter-sugar-and-other-shows-caught-in-quiet-cancellation-wave-2000856724",
+      "desc": "The internet wasn't really blowing up with attention for 'Dark Matter' or other shows, hence them si...",
+      "img": "https://gizmodo.com/app/uploads/2026/08/Dark_Matter_Jason_Ryan-1280x853.jpg"
+    },
     {
       "title": "Dystopian Report Says Multitasking Has Made Our Days 32 Hours-Long",
       "link": "https://gizmodo.com/dystopian-report-says-multitasking-has-made-our-days-32-hours-long-2000856790",
@@ -169,24 +187,6 @@
       "link": "https://gizmodo.com/the-oswald-the-lucky-rabbit-special-hops-to-disney-in-february-2000856734",
       "desc": "Jon Favreau is bringing Oswald the Lucky Rabbit back to screens with a three-part special for famili...",
       "img": "https://gizmodo.com/app/uploads/2026/12/oswald-disney-hed-1280x853.jpg"
-    },
-    {
-      "title": "2026 Is the Year Video Games Were the World",
-      "link": "https://gizmodo.com/2026-is-the-year-video-games-were-the-world-2000853469",
-      "desc": "From 'Grand Theft Auto VI' to the RAM shortage and everything in between, 2026 couldn't stop being a...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/video-games-yir26-hed-1280x853.jpg"
-    },
-    {
-      "title": "‘Avengers: Secret Wars’ Has a Little Holiday Tease For You",
-      "link": "https://gizmodo.com/avengers-secret-wars-has-a-little-holiday-tease-for-you-2000856721",
-      "desc": "Doom's making a list and checking it twice, but how many of these folks will make the cut for 'Aveng...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-Doctor-Doom-1-1280x853.jpg"
-    },
-    {
-      "title": "Meet the Cast and Mechs of ‘Gundam Xarx-Zero’",
-      "link": "https://gizmodo.com/meet-the-cast-and-mechs-of-gundam-xarx-zero-2000856751",
-      "desc": "'Xarx-Zero' is hitting the world this spring, and Sunrise has a new trailer to show you who it's all...",
-      "img": "https://gizmodo.com/app/uploads/2026/08/mobile-suit-gundam-RG-XARX-ZERO-1-1280x853.jpg"
     }
   ]
 }
