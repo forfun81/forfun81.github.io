@@ -39,6 +39,24 @@
   ],
   "movies": [
     {
+      "title": "Tyler Perry Revealed ‘The Most’ Money He’s Made In A Year (And It’s A Doozy)",
+      "link": "https://www.cinemablend.com/streaming-news/tyler-perry-revealed-the-most-money-hes-made-in-a-year-and-its-a-doozy",
+      "desc": "Yeah, that’s a lot of dough right there.",
+      "img": "https://cdn.mos.cms.futurecdn.net/Gg8VeTW5kwLxQiCWvM4s5Z-1920-80.jpg"
+    },
+    {
+      "title": "I Just Found Out Inde Navarrette Thought Her Obsession Audition Went 'Awful'",
+      "link": "https://www.cinemablend.com/movies/inde-navarrette-thought-obsession-audition-awful-curry-barker-horror",
+      "desc": "No, no, no, no! I'd thought she had a nice audition!",
+      "img": "https://cdn.mos.cms.futurecdn.net/QVdV2eLaG9JLCBarHn4G29-1920-80.png"
+    },
+    {
+      "title": "Fans Think Robert Downey Jr. Is Teasing Secret Wars Cameos, And I Love The Names That Keep Coming Up",
+      "link": "https://www.cinemablend.com/movies/fans-think-robert-downey-jr-teasing-secret-wars-cameos-names-coming-up-most",
+      "desc": "I wouldn't mind if these characters showed up.",
+      "img": "https://cdn.mos.cms.futurecdn.net/dqTx98D3qHZnMhe5dzKWJR-1920-80.jpg"
+    },
+    {
       "title": "Christopher Nolan Weighed In On The Die Hard Christmas Movie Debate, And His Take Aligns With Mine",
       "link": "https://www.cinemablend.com/movies/christopher-nolan-weighed-in-die-hard-christmas-movie-debate",
       "desc": "Will we ever stop debating whether Die Hard is a Christmas movie?",
@@ -55,24 +73,6 @@
       "link": "https://www.cinemablend.com/movies/kevin-bacon-story-clint-eastwood-saying-flub-line-mystic-river",
       "desc": "This is the mark of a smart director.",
       "img": "https://cdn.mos.cms.futurecdn.net/TQcjTKEMQRTurEZTEfSdsV-1920-80.jpg"
-    },
-    {
-      "title": "A TV Network Is Under Fire For Allegedly Inserting AI Ad Into Jim Carrey’s Grinch Movie",
-      "link": "https://www.cinemablend.com/movies/tv-network-backlash-ai-ad-jim-carrey-grinch-movie",
-      "desc": "This is a wild situation.",
-      "img": "https://cdn.mos.cms.futurecdn.net/Jbuqs7qRmxvd3LGQpBCzUB-1920-80.jpg"
-    },
-    {
-      "title": "I Thought John Malkovich Was A Made Up Person Until I Watched Con Air",
-      "link": "https://www.cinemablend.com/movies/thought-john-malkovich-was-made-up-person-until-watched-con-air",
-      "desc": "Hey, did you guys know that John Malkovich is actually a real actor?",
-      "img": "https://cdn.mos.cms.futurecdn.net/Ko5eFRd3BtNTvoy767gSYb-1920-80.jpg"
-    },
-    {
-      "title": "Why Does Cameron Diaz Wear Heels In The Holiday? Nancy Meyers Finally Gave Us An Answer",
-      "link": "https://www.cinemablend.com/movies/why-cameron-diaz-wears-heels-the-holiday-nancy-meyers-explains",
-      "desc": "What was with the heels?",
-      "img": "https://cdn.mos.cms.futurecdn.net/BTUCwt2AngXQVSEXPZ8vcU-1920-80.jpg"
     }
   ],
   "tech": [
@@ -153,6 +153,12 @@
   ],
   "various": [
     {
+      "title": "Dystopian Report Says Multitasking Has Made Our Days 32 Hours-Long",
+      "link": "https://gizmodo.com/dystopian-report-says-multitasking-has-made-our-days-32-hours-long-2000856790",
+      "desc": "A report from Activate Consulting makes the case that digital tools and media engagement have effect...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/multitasking-phone-and-tv-1280x853.jpg"
+    },
+    {
       "title": "This North Korean Face-Stealing Hack Was a Masterpiece of Evil",
       "link": "https://gizmodo.com/this-north-korean-face-stealing-hack-was-a-masterpiece-of-evil-2000856779",
       "desc": "If you can separate the art from the artist, FaceStealer will inspire you with its genius.",
@@ -181,12 +187,6 @@
       "link": "https://gizmodo.com/meet-the-cast-and-mechs-of-gundam-xarx-zero-2000856751",
       "desc": "'Xarx-Zero' is hitting the world this spring, and Sunrise has a new trailer to show you who it's all...",
       "img": "https://gizmodo.com/app/uploads/2026/08/mobile-suit-gundam-RG-XARX-ZERO-1-1280x853.jpg"
-    },
-    {
-      "title": "The People Building AI Fear It Could Kill Us All. Quitting Isn’t Their Only Option",
-      "link": "https://gizmodo.com/the-people-building-ai-fear-it-could-kill-us-all-quitting-isnt-their-only-option-2000844528",
-      "desc": "What's stopping individuals from taking collective action?",
-      "img": "https://gizmodo.com/app/uploads/2026/11/Unionize-AI-Safety-Workers-1280x853.jpg"
     }
   ]
 }
