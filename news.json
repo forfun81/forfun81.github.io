@@ -39,40 +39,40 @@
   ],
   "movies": [
     {
-      "title": "Jumanji: Open World Shook Up Avengers: Doomsday and Dune 3's Box Office, But How Much?",
+      "title": "David Corenswet Teased A Superman Shirt Rip (But I Saw Brandon Routh Actually Do It Once)",
+      "link": "https://www.cinemablend.com/movies/david-corenswet-teased-superman-shirt-rip-i-saw-brandon-routh-comic-con-video",
+      "desc": "Gotta love these classic Superman moments.",
+      "img": "https://cdn.mos.cms.futurecdn.net/R3fHQLnPaHLstMzXD2dE6a-1920-80.jpg"
+    },
+    {
+      "title": "Werwulf’s Ending Is Heartbreaking. Lily-Rose Depp And Aaron Taylor-Johnson Break Down Their Feelings About It",
+      "link": "https://www.cinemablend.com/movies/werwulfs-ending-is-heartbreaking-lily-rose-depp-and-aaron-taylor-johnson-break-down-their-feelings-about-it",
+      "desc": "\"I feel sick to my stomach.\"",
+      "img": "https://cdn.mos.cms.futurecdn.net/FN4WvPYN5JLwUzFc7NHRuD-1920-80.jpg"
+    },
+    {
+      "title": "I’m More Confident In Noah Centineo’s Rambo After Hearing The First Blood Scene That Influenced Him",
+      "link": "https://www.cinemablend.com/movies/more-confident-noah-centineo-rambo-after-hearing-first-blood-scene-influenced-him",
+      "desc": "I really want this to be more than just an action movie.",
+      "img": "https://cdn.mos.cms.futurecdn.net/hdZZayRkYHgEzqLNZEVYkK-1920-80.jpg"
+    },
+    {
+      "title": "I Showed My Kids Napoleon Dynamite. The Response Was Mixed",
+      "link": "https://www.cinemablend.com/movies/showed-my-kids-napoleon-dynamite-response-was-mixed",
+      "desc": "It's definitely not for everyone.",
+      "img": "https://cdn.mos.cms.futurecdn.net/BwtyEXTpuLtVznqdXWbpAg-1920-80.jpg"
+    },
+    {
+      "title": "Billie Lourd Marks The 10th Anniversary Of Carrie Fisher’s Death With A Candid Post: ‘Some Days I Feel Angry’",
+      "link": "https://www.cinemablend.com/movies/billie-lourd-10th-anniversary-carrie-fisher-death-post",
+      "desc": "We all feel grief in different ways.",
+      "img": "https://cdn.mos.cms.futurecdn.net/NE4vXjYfADdmRA2cHRBgZ4-1920-80.jpg"
+    },
+    {
+      "title": "Jumanji: Open World Shook Up Avengers: Doomsday And Dune 3's Box Office, But How Much?",
       "link": "https://www.cinemablend.com/movies/jumanji-open-world-shook-avengers-doomsday-dune-part-three-box-office",
       "desc": "Christmas weekend was packed with big movies.",
       "img": "https://cdn.mos.cms.futurecdn.net/Xd4KrYNJ2PrmJT4Mvz8aBD-1920-80.png"
-    },
-    {
-      "title": "Daniel Radcliffe On Why It's ‘Hilarious’ Robert Pattinson Is James Bond Now",
-      "link": "https://www.cinemablend.com/movies/daniel-radcliffe-thinks-robert-pattinson-james-bond-casting-hilarious",
-      "desc": "He went from Cedric Diggory to 007.",
-      "img": "https://cdn.mos.cms.futurecdn.net/YE5dN6vYrcDU9fLX3CkAZQ-1920-80.jpg"
-    },
-    {
-      "title": "Scarlett Johansson ‘Can’t Watch’ Horror Movies. Why She Joined The New Exorcist Film Anyway",
-      "link": "https://www.cinemablend.com/movies/why-scarlett-johansson-joined-the-exorcist-martyrs-amid-horror-movie-fear",
-      "desc": "I can't say I blame her for skipping one particular movie night, though I would have been front row.",
-      "img": "https://cdn.mos.cms.futurecdn.net/ZuofhXvVyzpEWJmxtjQTwC-1920-80.jpg"
-    },
-    {
-      "title": "I Didn’t Think I’d Wake Up To An ‘Is Batman Or Superman Sexier’ Debate, But Thanks David Corenswet",
-      "link": "https://www.cinemablend.com/movies/david-corenswet-fuels-debate-batman-or-superman-sexier-dc",
-      "desc": "Can we get Lois and Selina on the phone?",
-      "img": "https://cdn.mos.cms.futurecdn.net/2zU79GzS3jm6wrkqGtVifK-1920-80.jpg"
-    },
-    {
-      "title": "I Can’t Believe How Much Gwyneth Paltrow’s Daughter Apple Looks Like Her In These Holiday Pics",
-      "link": "https://www.cinemablend.com/movies/gwyneth-paltrow-daughter-apple-lookalike-moses-christmas-pics-2026",
-      "desc": "The resemblance is unmistakable!",
-      "img": "https://cdn.mos.cms.futurecdn.net/najMujtRGdyQ5wfQyZBjBa-1920-80.png"
-    },
-    {
-      "title": "How Brad Pitt Apparently Feels About Being Estranged From His Kids Amid The Holiday Season",
-      "link": "https://www.cinemablend.com/movies/how-brad-pitt-feels-being-estranged-from-kids-holiday-season",
-      "desc": "The Pitt family is reportedly still divided.",
-      "img": "https://cdn.mos.cms.futurecdn.net/QHqeTVSYsov5oVu7JtCuS5-1920-80.jpg"
     }
   ],
   "tech": [
@@ -153,6 +153,24 @@
   ],
   "various": [
     {
+      "title": "‘Doomsday’ Rules the Holidays as ‘Jumanji’ and ‘Werwulf’ Enter the Ring",
+      "link": "https://gizmodo.com/doomsday-rules-the-holidays-as-jumanji-and-werwulf-enter-the-ring-2000856807",
+      "desc": "A steep dropoff and some new challengers couldn't stop 'Avengers: Doomsday' from being the world's b...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-Doctor-Doom-2-1280x853.jpg"
+    },
+    {
+      "title": "Google Says It’s Adding Safeguards to Gemini Aimed at Preventing a Cryptography Apocalypse",
+      "link": "https://gizmodo.com/google-says-its-adding-safeguards-to-gemini-aimed-at-preventing-a-cryptography-apocalypse-2000856815",
+      "desc": "Neon and Carbon are no longer supposed to be able to \"weaken hardness assumptions underlying cryptog...",
+      "img": "https://gizmodo.com/app/uploads/2026/11/gemini-logo-1280x853.jpg"
+    },
+    {
+      "title": "‘Avatar’ Knew What It Wanted to Be About This Time",
+      "link": "https://gizmodo.com/avatar-came-back-and-it-got-political-again-howd-it-do-2000843954",
+      "desc": "Both 'Aang' and 'Seven Havens' revisit past themes and ideas 'Avatar' has played with, to varying le...",
+      "img": "https://gizmodo.com/app/uploads/2026/10/avatar-seven-havens-hed-1280x853.jpg"
+    },
+    {
       "title": "Sam Altman Further Bolsters the Doomsday Prepper Part of His Personal Brand",
       "link": "https://gizmodo.com/sam-altman-further-bolsters-the-doomsday-prepper-part-of-his-personal-brand-2000856810",
       "desc": "The OpenAI CEO's Napa Valley home is reportedly getting more bunker-y.",
@@ -169,24 +187,6 @@
       "link": "https://gizmodo.com/dark-matter-sugar-and-other-shows-caught-in-quiet-cancellation-wave-2000856724",
       "desc": "The internet wasn't really blowing up with attention for 'Dark Matter' or other shows, hence them si...",
       "img": "https://gizmodo.com/app/uploads/2026/08/Dark_Matter_Jason_Ryan-1280x853.jpg"
-    },
-    {
-      "title": "Dystopian Report Says Multitasking Has Made Our Days 32 Hours-Long",
-      "link": "https://gizmodo.com/dystopian-report-says-multitasking-has-made-our-days-32-hours-long-2000856790",
-      "desc": "A report from Activate Consulting makes the case that digital tools and media engagement have effect...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/multitasking-phone-and-tv-1280x853.jpg"
-    },
-    {
-      "title": "This North Korean Face-Stealing Hack Was a Masterpiece of Evil",
-      "link": "https://gizmodo.com/this-north-korean-face-stealing-hack-was-a-masterpiece-of-evil-2000856779",
-      "desc": "If you can separate the art from the artist, FaceStealer will inspire you with its genius.",
-      "img": "https://gizmodo.com/app/uploads/2026/11/crypto-hack-1280x853.jpg"
-    },
-    {
-      "title": "The ‘Oswald the Lucky Rabbit’ Special Hops to Disney+ in February",
-      "link": "https://gizmodo.com/the-oswald-the-lucky-rabbit-special-hops-to-disney-in-february-2000856734",
-      "desc": "Jon Favreau is bringing Oswald the Lucky Rabbit back to screens with a three-part special for famili...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/oswald-disney-hed-1280x853.jpg"
     }
   ]
 }
