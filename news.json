@@ -39,6 +39,24 @@
   ],
   "movies": [
     {
+      "title": "I Love How To Lose A Guy In 10 Days, But I Get Why Matthew McConaughey’s Daughter Won’t Watch It",
+      "link": "https://www.cinemablend.com/movies/how-to-lose-a-guy-in-10-days-why-matthew-mcconaughey-daughter-vida-levi-wont-watch-kate-hudson",
+      "desc": "Alright, alright, alright... I can see her point.",
+      "img": "https://cdn.mos.cms.futurecdn.net/FAmuttMGqMazr8yZwKmmr7-1920-80.png"
+    },
+    {
+      "title": "After Watching Avengers: Doomsday, There’s One MCU Project I Really Wish We Would’ve Gotten First",
+      "link": "https://www.cinemablend.com/streaming-news/after-avengers-doomsday-wish-young-avengeres-champions-came-first",
+      "desc": "I'm still waiting for this one.",
+      "img": "https://cdn.mos.cms.futurecdn.net/fhMqEoxm9TnShR3vDF6WQD-1920-80.jpg"
+    },
+    {
+      "title": "Someone Asked Fans To Name Movies That Are ‘30% Plot 70% Knitwear,’ And I Can't Stop Laughing",
+      "link": "https://www.cinemablend.com/movies/someone-asked-fans-to-name-movies-knitwear-sweaters-knives-out-more",
+      "desc": "Now, I feel like cozying up somewhere.",
+      "img": "https://cdn.mos.cms.futurecdn.net/wufSywGDst35h9f8hb7fBS-1920-80.jpg"
+    },
+    {
       "title": "David Corenswet Teased A Superman Shirt Rip (But I Saw Brandon Routh Actually Do It Once)",
       "link": "https://www.cinemablend.com/movies/david-corenswet-teased-superman-shirt-rip-i-saw-brandon-routh-comic-con-video",
       "desc": "Gotta love these classic Superman moments.",
@@ -55,27 +73,15 @@
       "link": "https://www.cinemablend.com/movies/more-confident-noah-centineo-rambo-after-hearing-first-blood-scene-influenced-him",
       "desc": "I really want this to be more than just an action movie.",
       "img": "https://cdn.mos.cms.futurecdn.net/hdZZayRkYHgEzqLNZEVYkK-1920-80.jpg"
-    },
-    {
-      "title": "I Showed My Kids Napoleon Dynamite. The Response Was Mixed",
-      "link": "https://www.cinemablend.com/movies/showed-my-kids-napoleon-dynamite-response-was-mixed",
-      "desc": "It's definitely not for everyone.",
-      "img": "https://cdn.mos.cms.futurecdn.net/BwtyEXTpuLtVznqdXWbpAg-1920-80.jpg"
-    },
-    {
-      "title": "Billie Lourd Marks The 10th Anniversary Of Carrie Fisher’s Death With A Candid Post: ‘Some Days I Feel Angry’",
-      "link": "https://www.cinemablend.com/movies/billie-lourd-10th-anniversary-carrie-fisher-death-post",
-      "desc": "We all feel grief in different ways.",
-      "img": "https://cdn.mos.cms.futurecdn.net/NE4vXjYfADdmRA2cHRBgZ4-1920-80.jpg"
-    },
-    {
-      "title": "Jumanji: Open World Shook Up Avengers: Doomsday And Dune 3's Box Office, But How Much?",
-      "link": "https://www.cinemablend.com/movies/jumanji-open-world-shook-avengers-doomsday-dune-part-three-box-office",
-      "desc": "Christmas weekend was packed with big movies.",
-      "img": "https://cdn.mos.cms.futurecdn.net/Xd4KrYNJ2PrmJT4Mvz8aBD-1920-80.png"
     }
   ],
   "tech": [
+    {
+      "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+      "desc": "Trump believes that export restrictions on advanced processors not only stimulates China to gain sem...",
+      "img": "https://cdn.mos.cms.futurecdn.net/aoT7haYsHdeZtxcyikgCWY-1920-80.jpg"
+    },
     {
       "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
       "link": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
@@ -105,15 +111,15 @@
       "link": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
       "desc": "Torrent site EZTV has been compromised, with magnet and .torrent links swapped for malicious .zip fi...",
       "img": "https://cdn.mos.cms.futurecdn.net/e3faGJG6wCb2Kaeofk6ydH-1920-80.jpg"
-    },
-    {
-      "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
-      "desc": "Japan’s word of the year 2026 is 'gyurareru,' internet slang that describes a person who has been ma...",
-      "img": "https://cdn.mos.cms.futurecdn.net/BYYuYX8FEmhmgPjB48MMSZ-1920-80.jpg"
     }
   ],
   "crypto": [
+    {
+      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwh...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png"
+    },
     {
       "title": "The $10B question: Where is crypto safe after 2026?",
       "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -143,12 +149,6 @@
       "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and mi...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png"
-    },
-    {
-      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg"
     }
   ],
   "various": [
