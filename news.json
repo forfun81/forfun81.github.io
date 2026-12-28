@@ -77,6 +77,12 @@
   ],
   "tech": [
     {
+      "title": "Portable Commodore 64 \"laptop\" returns with genuine 40-year-old hardware — new Portable 64 video series shows the process of gutting and modifying C64 around a USB power bank",
+      "link": "https://www.tomshardware.com/video-games/retro-gaming/portable-commodore-64-laptop-returns-with-genuine-40-year-old-hardware-new-portable-64-video-series-shows-the-process-of-gutting-and-modifying-c64-around-a-usb-power-bank",
+      "desc": "Industrial designer Kevin Noki is rebuilding his custom Portable 64 laptop around original Commodore...",
+      "img": "https://cdn.mos.cms.futurecdn.net/r3oVHHJYHxMtQRZ5NiCe6a-1920-80.jpg"
+    },
+    {
       "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
       "link": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
       "desc": "Trump believes that export restrictions on advanced processors not only stimulates China to gain sem...",
@@ -105,53 +111,65 @@
       "link": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous",
       "desc": "Luxury yachts are increasingly targeted by cyber attackers, say reports.",
       "img": "https://cdn.mos.cms.futurecdn.net/yzKzoW77b55SYRuRm76NEB-1920-80.jpg"
-    },
-    {
-      "title": "Popular torrent site EZTV hijacked with Windows malware",
-      "link": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
-      "desc": "Torrent site EZTV has been compromised, with magnet and .torrent links swapped for malicious .zip fi...",
-      "img": "https://cdn.mos.cms.futurecdn.net/e3faGJG6wCb2Kaeofk6ydH-1920-80.jpg"
     }
   ],
   "crypto": [
     {
-      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-      "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwh...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png"
+      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+      "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfe...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY1GBTG57Q5PJ0PV79Q7XZ8/coin-bitcoin-scream-price-960x640.webp"
     },
     {
-      "title": "The $10B question: Where is crypto safe after 2026?",
-      "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while adva...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png"
+      "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+      "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg"
     },
     {
-      "title": "The West is building walls. Build your plan B first",
-      "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF4J1GG44126ZY74QA6SK8H/hi-global-standards-intergovernmental-groups-overview-of-different-bodies-bitcoin.jpg"
+      "title": "China warns of crypto mining malware targeting AI developers",
+      "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXSA20Z7EBYVCZHVSQMKE0D/hi-mining-malware.jpg"
     },
     {
-      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-      "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety a...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z9RBKX779M9EB4DXS5R6Y6/christmas-winter-capitol.png"
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     },
     {
-      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in con...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg"
+      "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+      "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia sus...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg"
     },
     {
-      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-      "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and mi...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png"
+      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+      "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX951NJTWFQSMXVEZHCRM9A/bitcoin-santa-clause-rally-drop.jpg"
     }
   ],
   "various": [
+    {
+      "title": "The U.S. Air Force Reportedly Kicked Off the Iran War With One Tech Whoopsie After Another",
+      "link": "https://gizmodo.com/the-u-s-air-force-reportedly-kicked-off-the-iran-war-with-one-tech-whoopsie-after-another-2000856818",
+      "desc": "This apparently comes from a secret report from the Rand Corporation that hasn't leaked.",
+      "img": "https://gizmodo.com/app/uploads/2026/09/Pete-Hegseth-1280x853.jpg"
+    },
+    {
+      "title": "Is It OK to Laugh at This Viral AI Glitch-Out Once You Know the Human Behind the Face and Voice?",
+      "link": "https://gizmodo.com/is-it-ok-to-laugh-at-this-viral-ai-glitch-out-once-you-know-the-human-behind-the-face-and-voice-2000856785",
+      "desc": "Courtney Gaffney is a real human, and you're laughing at a version of her actual face and voice.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/nuance-labs-emma-1280x781.jpg"
+    },
+    {
+      "title": "In U-Turn, Trump Says He Will Not Sign Chip Export Control Bill",
+      "link": "https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846",
+      "desc": "He also called Taiwan China.",
+      "img": "https://gizmodo.com/app/uploads/2026/11/trump-in-philippines-1280x853.jpg"
+    },
     {
       "title": "‘Doomsday’ Rules the Holidays as ‘Jumanji’ and ‘Werwulf’ Enter the Ring",
       "link": "https://gizmodo.com/doomsday-rules-the-holidays-as-jumanji-and-werwulf-enter-the-ring-2000856807",
@@ -169,24 +187,6 @@
       "link": "https://gizmodo.com/avatar-came-back-and-it-got-political-again-howd-it-do-2000843954",
       "desc": "Both 'Aang' and 'Seven Havens' revisit past themes and ideas 'Avatar' has played with, to varying le...",
       "img": "https://gizmodo.com/app/uploads/2026/10/avatar-seven-havens-hed-1280x853.jpg"
-    },
-    {
-      "title": "Sam Altman Further Bolsters the Doomsday Prepper Part of His Personal Brand",
-      "link": "https://gizmodo.com/sam-altman-further-bolsters-the-doomsday-prepper-part-of-his-personal-brand-2000856810",
-      "desc": "The OpenAI CEO's Napa Valley home is reportedly getting more bunker-y.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/prepper-cans-bunker-1280x854.jpg"
-    },
-    {
-      "title": "Terry Matalas Hopes ‘Star Trek’ Stays True In Its HBO Era",
-      "link": "https://gizmodo.com/terry-matalas-hopes-star-trek-stays-true-in-its-hbo-era-2000856787",
-      "desc": "Whatever HBO does with 'Star Trek,' the 'Picard' showrunner hopes the new show(s) play to the franch...",
-      "img": "https://gizmodo.com/app/uploads/2026/03/star-trek-strange-new-worlds-kirk-spock-chess-1280x853.jpg"
-    },
-    {
-      "title": "‘Dark Matter,’ ‘Sugar,’ and Other Shows Caught in Quiet Cancellation Wave",
-      "link": "https://gizmodo.com/dark-matter-sugar-and-other-shows-caught-in-quiet-cancellation-wave-2000856724",
-      "desc": "The internet wasn't really blowing up with attention for 'Dark Matter' or other shows, hence them si...",
-      "img": "https://gizmodo.com/app/uploads/2026/08/Dark_Matter_Jason_Ryan-1280x853.jpg"
     }
   ]
 }
