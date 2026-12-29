@@ -39,6 +39,30 @@
   ],
   "movies": [
     {
+      "title": "Gal Gadot’s DC Return Condition Hits A Lot Harder Now James Gunn Is Out",
+      "link": "https://www.cinemablend.com/movies/gal-gadots-dc-return-condition-hits-a-lot-harder-now-james-gunn-is-out",
+      "desc": "What's happening next for the DCU?",
+      "img": "https://cdn.mos.cms.futurecdn.net/JeYXN3SbiBpcWK4dY3VrEB-1920-80.jpg"
+    },
+    {
+      "title": "Emma Stone Recalled A Tender Moment With Bill Murray On Zombieland’s Set (And Pass Me A Tissue)",
+      "link": "https://www.cinemablend.com/movies/emma-stone-tender-moment-bill-murray-gilda-radner-snl-zombieland-set",
+      "desc": "Here's what happened between that awesome cameo moment.",
+      "img": "https://cdn.mos.cms.futurecdn.net/xVxwCUZyrjXQN5C8cHQxaP-1920-80.png"
+    },
+    {
+      "title": "Doomsday’s Directors Respond To Claim The MCU Can’t Work Without Robert Downey Jr.",
+      "link": "https://www.cinemablend.com/movies/doomsdays-directors-respond-to-claim-mcu-cant-work-without-robert-downey-jr",
+      "desc": "The reason behind RDJ's return as has been debated online.",
+      "img": "https://cdn.mos.cms.futurecdn.net/H5Ku6TYP2yHTsgvnRyD5WZ-1920-80.png"
+    },
+    {
+      "title": "I’ve Watched The Elizabeth Holmes Doc Three Times Now, And I Still Don’t Understand One Thing",
+      "link": "https://www.cinemablend.com/movies/watched-elizabeth-holmes-doc-three-times-now-still-dont-understand-one-thing",
+      "desc": "Like, does her partner love it or hate it",
+      "img": "https://cdn.mos.cms.futurecdn.net/Mo7MBZHsQoubVEU2MndVDT-1920-80.jpg"
+    },
+    {
       "title": "Ranking 2026's Epic Gay Films By How Much They Made Me Cry",
       "link": "https://www.cinemablend.com/movies/ranking-2026-epic-gay-films-by-how-much-they-made-me-cry-la-bola-negra-club-kid-elsinore",
       "desc": "I really used my tissues this year.",
@@ -49,30 +73,6 @@
       "link": "https://www.cinemablend.com/movies/he-treats-his-actors-like-horses-tom-hanks-working-clint-eastwood",
       "desc": "What an absolute legend.",
       "img": "https://cdn.mos.cms.futurecdn.net/ojp8DaSeKbus6J88cewdrK-1920-80.jpg"
-    },
-    {
-      "title": "I Want Jordan Peele And Keegan-Michael Key To Reunite For A Horror Film. What The Latter Thinks",
-      "link": "https://www.cinemablend.com/movies/i-want-jordan-peele-keegan-michael-key-reunion-horror-film-interview-2026",
-      "desc": "Could Key and Peele finally reunite?",
-      "img": "https://cdn.mos.cms.futurecdn.net/p6HqzbC8usyRKYGpcaH7K3-1920-80.jpg"
-    },
-    {
-      "title": "I’m Pumped For The Thomas Crown Affair, But There Are SO Many Great Heist Movies Coming In 2027",
-      "link": "https://www.cinemablend.com/movies/pumped-for-the-thomas-crown-affair-there-many-great-heist-movies-coming-2027-michael-b-jordan-denzel-washington",
-      "desc": "Let’s steal some stuff!",
-      "img": "https://cdn.mos.cms.futurecdn.net/MKSRWBdpYhCqzHoDeuSoXK-1920-80.jpg"
-    },
-    {
-      "title": "Emma Watson Has Just Graduated With Her Master’s. So What’s Her Latest Take On Acting Again?",
-      "link": "https://www.cinemablend.com/movies/emma-watson-graduated-masters-latest-take-acting-again",
-      "desc": "Could the Harry Potter actress return to Hollywood?",
-      "img": "https://cdn.mos.cms.futurecdn.net/R8sHoLzJeUcWBLzMrnFkKD-1920-80.png"
-    },
-    {
-      "title": "The 48 Hrs. Scene Eddie Murphy Performed That Convinced The Director He Was A Superstar: ‘We’re Rich’",
-      "link": "https://www.cinemablend.com/movies/eddie-murphy-48-hrs-scene-convinced-director-he-was-superstar",
-      "desc": "This makes so much sense.",
-      "img": "https://cdn.mos.cms.futurecdn.net/YE2jqWquLptJuSX3fa5Ag4-1920-80.jpg"
     }
   ],
   "tech": [
@@ -115,6 +115,18 @@
   ],
   "crypto": [
     {
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $2...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZG9ZX4ABK8MG5KYEXJBMH6/hi-japan-what-is-aave.jpg"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
       "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
       "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ ...",
@@ -137,56 +149,44 @@
       "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face t...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg"
-    },
-    {
-      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-      "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations ar...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYP02YYJ879HB1XBBEJZSK5/article-covers-101739-bitcoin-price-pares-weekend-gains-as-another-cme-gap-lurks-below-20k-960x640.webp"
-    },
-    {
-      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-      "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M20FPT8H132TZGKAJWQX1YBC/hi-michael-saylors-bitcoin-obsession-how-it-all-started-1.jpg"
     }
   ],
   "various": [
     {
-      "title": "Scientists Created Noodle-Shaped Batteries. Yes, You Can Eat Them",
-      "link": "https://gizmodo.com/scientists-created-noodle-shaped-batteries-yes-you-can-eat-them-2000857330",
-      "desc": "While the invention has yet to be tested on humans, it could revolutionize how sensitive in-body med...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Spaghetti_di_Gragnano_e_colatura_di_alici-1280x853.jpg"
+      "title": "The Drone Rationale for Trump’s Cuba Strike Makes Less and Less Sense the More You Look Into It",
+      "link": "https://gizmodo.com/the-drone-rationale-for-trumps-cuba-strike-makes-less-and-less-sense-the-more-you-look-into-it-2000857528",
+      "desc": "Meanwhile Cuba's story—that it has no plans to drone strike the U.S.—mostly checks out.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/two-hundred-dollar-cuban-drone.avif"
     },
     {
-      "title": "Trump Warns That AI Chip Export Bill Could Spark World War III",
-      "link": "https://gizmodo.com/trump-warns-that-ai-chip-export-bill-could-spark-world-war-iii-2000857227",
-      "desc": "The president refused to sign the legislation—but he has not yet vetoed it, either.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Trump-1280x853.jpeg"
+      "title": "Underground Filmmaking Pioneer Craig Baldwin Has Died",
+      "link": "https://gizmodo.com/underground-filmmaking-pioneer-craig-baldwin-has-died-2000857481",
+      "desc": "The avant-garde filmmaker, curator, and longtime fixture of the Bay Area cinema scene was 74.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Craig_Baldwin-1280x853.jpg"
     },
     {
-      "title": "Sony Found Another Way to Really Piss Off PlayStation Users—Yes, It Involves AI",
-      "link": "https://gizmodo.com/sony-playstation-ai-training-personal-information-2000857342",
-      "desc": "PS5 gamers may have already been opted in for AI training, and there’s no clear way to opt out.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/PlayStation-Pulse-Elite-Wireless-Headset-review-09-1280x853.jpg"
+      "title": "YouTuber Designs CPU for the Sole Purpose of Running ‘Doom’ Really Well",
+      "link": "https://gizmodo.com/youtuber-designs-cpu-for-the-sole-purpose-of-running-doom-really-well-2000857305",
+      "desc": "This is a post about a superhero named Tony.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/doom-1280x720.jpg"
     },
     {
-      "title": "Ultra-Realistic LED ‘Skylight’ Might Get the Smart Features It Should’ve Had All Along",
-      "link": "https://gizmodo.com/philips-skylight-new-version-2000857289",
-      "desc": "A Philips Hue version of the three-foot-wide fake skylight may be on its way.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Philips-Skylight-1280x853.jpg"
+      "title": "Aaron Taylor-Johnson Spent 6 Months Learning to Run on All Fours for ‘Werwulf’",
+      "link": "https://gizmodo.com/aaron-taylor-johnson-spent-6-months-learning-to-run-on-all-fours-for-werwulf-2000857350",
+      "desc": "In a new interview, Aaron Taylor-Johnson talks about the physical toll 'Werwulf' took on his body.",
+      "img": "https://gizmodo.com/app/uploads/2026/09/Werwulf-poster-crop-1280x853.jpg"
     },
     {
-      "title": "Dave Filoni Wants More ‘Star Wars’ Stories Set Before ‘The Force Awakens’",
-      "link": "https://gizmodo.com/dave-filoni-wants-more-star-wars-stories-set-before-the-force-awakens-2000857233",
-      "desc": "'Ahsoka' season two, out January 20, will continue the stories of the era, not put an end to them, t...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Dave-Filoni-Ahsoka-S2-Set-1280x853.jpg"
+      "title": "Investors Finally Start to Question if OpenAI Is Worth Its Trillion Dollar Valuation",
+      "link": "https://gizmodo.com/investors-finally-start-to-question-if-openai-is-worth-its-trillion-dollar-valuation-2000857231",
+      "desc": "What if... no?",
+      "img": "https://gizmodo.com/app/uploads/2026/12/OpenAI-1280x853.jpeg"
     },
     {
-      "title": "Dual Storms Threaten Both US Coasts This Week—With Some Towns Facing ‘Impossible Travel’",
-      "link": "https://gizmodo.com/dual-storms-threaten-both-us-coasts-this-week-with-some-towns-facing-impossible-travel-2000857218",
-      "desc": "Mountain communities in California could be trapped for “up to a week” by blizzard conditions, as Ne...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Southern-California-December-2026-Floods-1280x853.jpeg"
+      "title": "Even David Sacks Is Now Calling for Some Federal Guardrails Around AI",
+      "link": "https://gizmodo.com/even-david-sacks-is-now-calling-for-some-federal-guardrails-around-ai-2000857387",
+      "desc": "Trump’s former AI czar said that lawmakers “should be checking the power” being accumulated by Anthr...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Sacks-1280x853.jpeg"
     }
   ]
 }
