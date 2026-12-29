@@ -77,6 +77,24 @@
   ],
   "tech": [
     {
+      "title": "South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000 — GPUs reportedly surface with Korean-market warranty stickers",
+      "link": "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers",
+      "desc": "RTX 5090 graphics cards bearing Korean warranty stickers have reportedly surfaced in Shenzhen, raisi...",
+      "img": "https://cdn.mos.cms.futurecdn.net/pGi3sQCwMEmSdVtHhicVDV-1920-80.jpg"
+    },
+    {
+      "title": "Open-source Linux project nearly triples battery life on M4 Max MacBook Pro — Aurora Silicon hits 32.7 hours of desktop use and doubles macOS screen-idle time",
+      "link": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent",
+      "desc": "Linux-on-Mac project Aurora Silicon says it has achieved significant battery life improvements with ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/HjhMwnj3Fwy3sJNnJvkDRX-1920-80.jpg"
+    },
+    {
+      "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU — experimental gpucc hits 61x in SQLite, with major performance catches",
+      "link": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries",
+      "desc": "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Ep...",
+      "img": "https://cdn.mos.cms.futurecdn.net/bAAtL2X2d7JgUYb84AsgQM-1920-80.jpg"
+    },
+    {
       "title": "US Navy highlights benefits of shipboard 3D printing for mission readiness — onboard workshops can make critical parts in hours, avoiding weeks-long waits for traditional logistics supply chains",
       "link": "https://www.tomshardware.com/3d-printing/us-navy-highlights-benefits-of-shipboard-3d-printing-for-mission-readiness-onboard-workshops-can-make-critical-parts-in-hours-avoiding-weeks-long-waits-for-traditional-logistics-supply-chains",
       "desc": "The high seas aren't the first place you might expect to find a 3D printer, but the US Navy is highl...",
@@ -93,65 +111,65 @@
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
       "desc": "AI Overwatch Act, the Chip Security Act, and the MATCH Act set to become laws even without Trump's a...",
       "img": "https://cdn.mos.cms.futurecdn.net/GgLF8Tc9dBFc7GsHRzRKTH-1920-80.jpg"
-    },
-    {
-      "title": "China calls for ‘international cooperation’ in new all-encompassing 81-article law",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
-      "desc": "China's top legislators set to review a sweeping AI law draft that hopes to unify existing rules, cr...",
-      "img": "https://cdn.mos.cms.futurecdn.net/ScWkdXEcbCzcmrjizukTn7-1920-80.jpg"
-    },
-    {
-      "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain",
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
-      "desc": "Nvidia's Middle Eastern supply chain may have been infiltrated by the Kinahan cartel amid claims tha...",
-      "img": "https://cdn.mos.cms.futurecdn.net/HouKAb8QnhuQBkZkvQ3NyS-1920-80.jpg"
-    },
-    {
-      "title": "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors",
-      "link": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
-      "desc": "The U.S. Department of Defense issued a notice removing Chinese memory maker ChangXin Memory Technol...",
-      "img": "https://cdn.mos.cms.futurecdn.net/mCdXyTsm8Cz4dqh4Ay597L-1920-80.jpg"
     }
   ],
   "crypto": [
     {
-      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-      "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $2...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZG9ZX4ABK8MG5KYEXJBMH6/hi-japan-what-is-aave.jpg"
+      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve,...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0QD8Y76ZGEHG2B3JMF8A4M/coins-damba-waterfall-kazakhstan-1.jpg"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+      "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+      "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0NHRRS8H1C1MQMN372S87A/article-covers-245599-bitcoin-bear-market-almost-over-btc-price-metric-outpaces-2022-bottom-960x640.webp"
     },
     {
-      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-      "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZ5JS0HKNFAFYF7ZADZPX2N/hi-can-ai-bots-verify-you.png"
+      "title": "Crypto’s biggest market winners and losers of 2026",
+      "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin,...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JF8CDKRW7NHR08C7HVYBBC/hi-5-market-patterns-that-repeat-every-december.jpg"
     },
     {
-      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-      "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions a...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png"
+      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+      "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislati...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0GWVB92B03YMAK699BZYW6/putin2-1.jpg"
     },
     {
-      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-      "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The project will retire its blockchain in February, joining a growing number of crypto projects shif...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYT8C4ASC5KQ3KTSCXH0D6K/hi-grayscale-has-shut-down-reaction.png"
+      "title": "Lido plans January governance vote for post-quantum staking transition",
+      "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk lo...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0E6Y5N8PN4VBTQF2CDPZ8C/hi-without-quantum-security-our-blockchain-future-is-uncertain2.jpg"
     },
     {
-      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-      "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face t...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg"
+      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US sp...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0AQE1Q3M3CHEP2VRQQW2RC/canada-skating-hokey-ice-winter-playing-bitcoin.jpg"
     }
   ],
   "various": [
+    {
+      "title": "Lando Calrissian ‘Star Wars’ Movie May Be Back On at Lucasfilm",
+      "link": "https://gizmodo.com/lando-calrissian-star-wars-movie-may-be-back-on-at-lucasfilm-2000857470",
+      "desc": "Plus, 'The Revenge of La Llorona' gets a new release date.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Lando-Solo-poster-ms-1280x853.jpg"
+    },
+    {
+      "title": "Decentralized Web Alternative Freenet Launches Version 1.0 After 27 Years of Development",
+      "link": "https://gizmodo.com/decentralized-web-alternative-freenet-launches-version-1-0-after-27-years-of-development-2000857339",
+      "desc": "Some responded to the announcement by claiming Nostr has already implemented the Freenet vision.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Freenet-Decentralized-Web-Launch-1280x853.jpg"
+    },
+    {
+      "title": "Bill Gates Quietly Created a New Nonprofit With Lobbying Intentions",
+      "link": "https://gizmodo.com/bill-gates-quietly-created-a-new-nonprofit-with-lobbying-intentions-2000857539",
+      "desc": "A $10 billion donation made Gates Global Philanthropy one of America’s largest 501(c)4 nonprofits.",
+      "img": "https://gizmodo.com/app/uploads/2026/08/BillGates-1280x853.jpg"
+    },
     {
       "title": "The Drone Rationale for Trump’s Cuba Strike Makes Less and Less Sense the More You Look Into It",
       "link": "https://gizmodo.com/the-drone-rationale-for-trumps-cuba-strike-makes-less-and-less-sense-the-more-you-look-into-it-2000857528",
@@ -169,24 +187,6 @@
       "link": "https://gizmodo.com/youtuber-designs-cpu-for-the-sole-purpose-of-running-doom-really-well-2000857305",
       "desc": "This is a post about a superhero named Tony.",
       "img": "https://gizmodo.com/app/uploads/2026/12/doom-1280x720.jpg"
-    },
-    {
-      "title": "Aaron Taylor-Johnson Spent 6 Months Learning to Run on All Fours for ‘Werwulf’",
-      "link": "https://gizmodo.com/aaron-taylor-johnson-spent-6-months-learning-to-run-on-all-fours-for-werwulf-2000857350",
-      "desc": "In a new interview, Aaron Taylor-Johnson talks about the physical toll 'Werwulf' took on his body.",
-      "img": "https://gizmodo.com/app/uploads/2026/09/Werwulf-poster-crop-1280x853.jpg"
-    },
-    {
-      "title": "Investors Finally Start to Question if OpenAI Is Worth Its Trillion Dollar Valuation",
-      "link": "https://gizmodo.com/investors-finally-start-to-question-if-openai-is-worth-its-trillion-dollar-valuation-2000857231",
-      "desc": "What if... no?",
-      "img": "https://gizmodo.com/app/uploads/2026/12/OpenAI-1280x853.jpeg"
-    },
-    {
-      "title": "Even David Sacks Is Now Calling for Some Federal Guardrails Around AI",
-      "link": "https://gizmodo.com/even-david-sacks-is-now-calling-for-some-federal-guardrails-around-ai-2000857387",
-      "desc": "Trump’s former AI czar said that lawmakers “should be checking the power” being accumulated by Anthr...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Sacks-1280x853.jpeg"
     }
   ]
 }
