@@ -39,43 +39,49 @@
   ],
   "movies": [
     {
+      "title": "The Average Movie Script Is A Little Over 100 Pages. The Original Cliff Booth Movie Was Way Longer",
+      "link": "https://www.cinemablend.com/movies/average-movie-script-little-over-100-pages-original-cliff-booth-movie-way-longer-carla-gugino-interview",
+      "desc": "Way, way longer!",
+      "img": "https://cdn.mos.cms.futurecdn.net/m7qS5zkf9NGncHV3Zpzcrd-1920-80.png"
+    },
+    {
+      "title": "Julianne Moore Told Us The Most Miserable Thing She's Ever Done For A Role",
+      "link": "https://www.cinemablend.com/movies/julianne-moore-most-miserable-thing-role-the-debut-interview-jesse-eisenberg",
+      "desc": "\"the first and only time...\"",
+      "img": "https://cdn.mos.cms.futurecdn.net/gq2q2bGJjE7yXiHuSG67p-1920-80.png"
+    },
+    {
+      "title": "Why Judi Dench Nearly Hung Up On Clint Eastwood When He Called To Offer Her A Role",
+      "link": "https://www.cinemablend.com/movies/why-judi-dench-nearly-hung-up-on-clint-eastwood-offer-her-role",
+      "desc": "I'm going to need to hear this Clint Eastwood impression.",
+      "img": "https://cdn.mos.cms.futurecdn.net/yycDQrU8UU29FmfE7WzJE3-1920-80.jpg"
+    },
+    {
+      "title": "Netflix's Cliff Booth Movie Was Good...But I Miss Leonardo DiCaprio",
+      "link": "https://www.cinemablend.com/movies/netflix-cliff-booth-movie-was-good-miss-leonardo-dicaprio-brad-pitt",
+      "desc": "I love Cliff Booth...but I love Rick Dalton more.",
+      "img": "https://cdn.mos.cms.futurecdn.net/vswCEQ5KjKjyU6fDwy8m9e-1920-80.png"
+    },
+    {
+      "title": "I Just Found Out Why Pierce Brosnan’s Bond Era Was So Crucial For The 007 Franchise",
+      "link": "https://www.cinemablend.com/movies/why-pierce-brosnans-bond-era-was-so-crucial-for-007-franchise",
+      "desc": "I had NO clue.",
+      "img": "https://cdn.mos.cms.futurecdn.net/5K6JSMugqVcy6iYTcJkPv-1920-80.jpg"
+    },
+    {
       "title": "I Just Found Out Nicolas Cage Had A Weird Idea When He Was Offered A Role In Sam Raimi’s Spider-Man",
       "link": "https://www.cinemablend.com/movies/nicolas-cage-pitched-weird-idea-amid-sam-raimi-spider-man-offer",
       "desc": "It's weird, but this also tracks for Mr. Cage.",
       "img": "https://cdn.mos.cms.futurecdn.net/o4GJgk7TzcJLc9QSiW5sKo-1920-80.jpg"
-    },
-    {
-      "title": "Carrie Fisher’s Sister Posts Touching Tribute On Anniversary Of Her Death",
-      "link": "https://www.cinemablend.com/movies/carrie-fishers-sister-posts-touching-tribute-anniversary-death-joely",
-      "desc": "It's hard to believe it's already been ten years.",
-      "img": "https://cdn.mos.cms.futurecdn.net/2pDtdjsfTH9EQMWEhVKQsc-1920-80.jpg"
-    },
-    {
-      "title": "One Major Regret Christopher Lloyd Has From His Time Filming The Back To The Future Trilogy: ‘It Was Right There’",
-      "link": "https://www.cinemablend.com/movies/one-major-regret-christopher-lloyd-from-time-filming-the-back-to-the-future-trilogy-it-was-right-there",
-      "desc": "So close, and yet so far!",
-      "img": "https://cdn.mos.cms.futurecdn.net/BLEpw2Aiq5L87me7TgH2jh-1920-80.jpg"
-    },
-    {
-      "title": "Jason Momoa Is Convinced His 'Sex Appeal' Is In His Beard. This Was A Problem For Dune 3",
-      "link": "https://www.cinemablend.com/movies/jason-momoa-convinced-his-sex-appeal-in-his-beard-problem-dune-3",
-      "desc": "I mean, the man might have a pretty good point.",
-      "img": "https://cdn.mos.cms.futurecdn.net/nX2sWHfFg7nvKWJqRDMcXT-1920-80.jpg"
-    },
-    {
-      "title": "Alan Ritchson Is Straight Trolling MCU Fans After Showing Off What He’d Look Like As Thor Variant",
-      "link": "https://www.cinemablend.com/movies/alan-ritchson-straight-trolling-mcu-fans-what-hed-look-like-thor-variant",
-      "desc": "The Reacher star is hardcore comic book fan.",
-      "img": "https://cdn.mos.cms.futurecdn.net/4hXmF26F2U2o5q7vSu6amE-1920-80.jpg"
-    },
-    {
-      "title": "What’s New In The Spider-Man: Brand New Day Extended Cut That’s Now Streaming?",
-      "link": "https://www.cinemablend.com/movies/whats-new-spider-man-brand-new-day-extended-cut-streaming-netflix-timestamps",
-      "desc": "Brand New Day is now on Netflix (not Disney+).",
-      "img": "https://cdn.mos.cms.futurecdn.net/Vwx69AHf3HQwnuLLNDMgV-1920-80.jpg"
     }
   ],
   "tech": [
+    {
+      "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
+      "desc": "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's A...",
+      "img": "https://cdn.mos.cms.futurecdn.net/idjzJCpZGC9DqNo6gFBqtN-1920-80.png"
+    },
     {
       "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
       "link": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
@@ -105,88 +111,82 @@
       "link": "https://www.tomshardware.com/peripherals/gaming-headsets/razer-barracuda-v2-pro-review",
       "desc": "Razer's Barracuda V2 Pro is a wireless headset with simultaneous audio, built-in and detachable mics...",
       "img": "https://cdn.mos.cms.futurecdn.net/ozpTgVC8YHGUNUBvhUB5Kh-1920-80.jpg"
-    },
-    {
-      "title": "Premium Build: Atlas’ Eyrie – building a boutique home server with consumer components",
-      "link": "https://www.tomshardware.com/desktops/pc-building/premium-build-atlas-eyrie-building-a-boutique-home-server-with-consumer-components",
-      "desc": "Somebody once gave me free will, and it was universally agreed that this was a bad idea.",
-      "img": "https://cdn.mos.cms.futurecdn.net/Av7TyE2mQPWskKS6FTs9FY-1920-80.jpg"
     }
   ],
   "crypto": [
     {
-      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-      "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19NMKVV8CQKZEB8N2YAJBV/bitcoin-face-plant.png"
-    },
-    {
-      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-      "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-r...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1918QN9JCZBJSME8TZ13T1/hi-ransomware-money-being-cashed-out-through-centralized-exchanges-how-to-stop-this-2.png"
-    },
-    {
-      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-      "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive lon...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB17CER5E9MQT8AA7WP5M3B6/hi-what-are-bonds-and-how-do-they-work-for-crypto-red-960x640.webp"
-    },
-    {
-      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-      "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYHEZWZC7PRSES9MKZJN404/cointelegraph-trade-secrets-dave-ripley-kraken.png"
-    },
-    {
-      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-      "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay thei...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22VM784R14VGQAGK2E33BPY/hi-metaplanet-vs-strategy-key-differences-in-their-approach-to-bitcoin-holdings-2.jpg"
+      "title": "21Shares to shutter 9 US crypto ETFs in January",
+      "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routin...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1ZSYTCRRXENE1JPJ1HF48W/japan-crypto-etf-stablecoin-sakura-spring-business-1.jpg"
     },
     {
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its inve...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5W4P12K292NZBRSP8W9DG6M/michael-saylors-big-bet-institutional-investments-role-in-bitcoins-price3-1.jpg"
+    },
+    {
+      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+      "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1WQ172V19CVE7MP2GGEG5E/hi-polygon-blockchain-explaine-1.jpg"
+    },
+    {
+      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+      "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1R2X6QDTJWYBD6TDST56T4/hi-bancor-excludes-japan-users.png"
+    },
+    {
+      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+      "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is gro...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZCBBSA9RQA9D0AX91W5WN9/transactions-stopped.jpg"
     }
   ],
   "various": [
     {
-      "title": "News of the Pope’s Chow Chow Puppy Prompts Papal Pup-Date",
-      "link": "https://gizmodo.com/news-of-the-popes-chow-chow-puppy-prompts-papal-pup-date-2000857980",
-      "desc": "“Photographs of a dog in a papal vehicle have prompted considerable interest in recent days.”",
-      "img": "https://gizmodo.com/app/uploads/2026/12/cq5dam.thumbnail.cropped.1500.844.jpeg"
+      "title": "Kazakhstan Is Stockpiling Crypto Through Its Coal-Powered Bitcoin Miners",
+      "link": "https://gizmodo.com/kazakhstan-is-stockpiling-crypto-through-its-coal-powered-bitcoin-miners-2000858390",
+      "desc": "The future of finance is still sometimes powered by a coal-fired power plant.",
+      "img": "https://gizmodo.com/app/uploads/2022/08/5439e4cb5671acd9aa4aaf91eb4b84a9-1024x575.jpg"
     },
     {
-      "title": "An Oura Smart Ring Rival Just Killed Its Blood Oxygen Tracking",
-      "link": "https://gizmodo.com/superhuman-smart-ring-blood-oxygen-feature-2000858364",
-      "desc": "Ultrahuman says its SpO2 tracking feature for the Ring Pro and Ring Air isn't up to its accuracy sta...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Ultrahuman-Ring-Air-1280x833.jpg"
+      "title": "Dave Filoni Doesn’t Feel Like He’s Repeating Himself With ‘Ahsoka’",
+      "link": "https://gizmodo.com/dave-filoni-doesnt-feel-like-hes-repeating-himself-with-ahsoka-2000858466",
+      "desc": "The Lucasfilm president discussed how some fans feel as if he's using the same characters over and o...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Ahsoka-S2-sabine-saber-1280x853.jpg"
     },
     {
-      "title": "Watch Hawaii’s Kīlauea Volcano Blast Lava Into the Sky at a Record Rate",
-      "link": "https://gizmodo.com/watch-hawaiis-kilauea-volcano-blast-lava-into-the-sky-at-a-record-rate-2000858146",
-      "desc": "This latest episode of eruptive activity beat the record for peak effusion rate by a long shot.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/kilauea-eruption-1280x853.jpg"
+      "title": "‘The Hunger Games: Sunrise on the Reaping’ Is Now on Digital and a Lavish Physical Release Is Coming",
+      "link": "https://gizmodo.com/the-hunger-games-sunrise-on-the-reaping-is-now-on-digital-and-a-lavish-physical-release-is-coming-2000858451",
+      "desc": "The odds are ever in your favor if you're longing for a return to Panem filled with bonus features.",
+      "img": "https://gizmodo.com/app/uploads/2026/11/the-hunger-games-sunrise-on-the-reaping-1-1280x853.jpg"
     },
     {
-      "title": "Anthropic Closes Out the Year In a PR Hellscape",
-      "link": "https://gizmodo.com/anthropic-closes-out-the-year-in-a-pr-hellscape-2000858161",
-      "desc": "An employee wrote in a (now deleted) social media post that \"Claude should be allowed to kill in som...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Anthropic-1-1280x853.jpeg"
+      "title": "Two of Google’s Most Powerful AI Models Were Hacked Over Christmas",
+      "link": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
+      "desc": "Copies of code from Gemini 4 Hydrogen and Carbon were stolen via “a vulnerability involving an emplo...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Gemini-1280x853.jpeg"
     },
     {
-      "title": "A Vacuum Company Made These Popular LED Face Masks. Now the FDA Is Looking Into Burns and Eye Damage",
-      "link": "https://gizmodo.com/a-vacuum-company-made-a-popular-led-face-mask-now-the-fda-is-looking-into-burns-and-eye-damage-2000858249",
-      "desc": "The FDA wants the public to report any evidence of “skin burns and blisters, scarring and skin disco...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/man-armchair-red-light-therapy-mask-1280x853.jpg"
+      "title": "One of the Best Moments in ‘Avengers: Doomsday’ Just Got Better",
+      "link": "https://gizmodo.com/one-of-the-best-moments-in-avengers-doomsday-just-got-better-2000858380",
+      "desc": "Marvel just added some context to a scene between Florence Pugh and Chris Evans, making it much more...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-Florence-Pugh-1280x853.jpg"
     },
     {
-      "title": "A Hilarious Typo Is Wreaking Havoc on iPhones Through AirPods Pro 3",
-      "link": "https://gizmodo.com/iphone-airpods-3-pro-storage-bug-2000858164",
-      "desc": "Don't worry—there's a fix (but it's not great).",
-      "img": "https://gizmodo.com/app/uploads/2026/10/iPhone-Duo-Review-12-1280x855.jpg"
+      "title": "The AI Execs are Getting Called to Congress to Testify on AI Safety",
+      "link": "https://gizmodo.com/the-ai-execs-are-getting-called-to-congress-to-testify-on-ai-safety-2000858246",
+      "desc": "Must-see TV.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/GettyImages-2261851111-1280x853.jpg"
     }
   ]
 }
