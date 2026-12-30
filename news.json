@@ -39,6 +39,24 @@
   ],
   "movies": [
     {
+      "title": "Joyce Carol Oates Called Seth Rogen ‘Thoroughly Unattractive,’ Then Got Into Debate With His Mom",
+      "link": "https://www.cinemablend.com/movies/joyce-carol-oates-called-seth-rogen-unattractive-got-into-debate-his-mom",
+      "desc": "Somehow, even an 18th-century English novel got dragged into this mess.",
+      "img": "https://cdn.mos.cms.futurecdn.net/8ykvwJJJVpDzcebt23PuLM-1920-80.jpg"
+    },
+    {
+      "title": "For Years, I Thought John Cusack Hated Better Off Dead, But That’s Not 100% True",
+      "link": "https://www.cinemablend.com/movies/for-years-thought-john-cusack-hated-better-off-dead-not-100-percent-true-savage-steve-holland",
+      "desc": "Come on, Lane. Mellow off.",
+      "img": "https://cdn.mos.cms.futurecdn.net/dqxruXErbTUHeqBWzvcVDe-1920-80.jpg"
+    },
+    {
+      "title": "2026 Was Both A Great And A Terrible Year For Video Game Movies. I'll Explain",
+      "link": "https://www.cinemablend.com/movies/2026-was-both-great-terrible-year-video-game-movies-explain",
+      "desc": "What a year for video game movies!...in both good ways and bad.",
+      "img": "https://cdn.mos.cms.futurecdn.net/Kc2ESAGdzwQmsR6r7JXLwC-1920-80.jpg"
+    },
+    {
       "title": "Alexandra Daddario Said Percy Jackson Spoiled Her On Movie Sets Forever (And Lady Gaga Is Involved)",
       "link": "https://www.cinemablend.com/movies/alexandra-daddario-said-percy-jackson-spoiled-movie-sets-forever-lady-gaga",
       "desc": "Not all sets are the same.",
@@ -55,76 +73,58 @@
       "link": "https://www.cinemablend.com/movies/average-movie-script-little-over-100-pages-original-cliff-booth-movie-way-longer-carla-gugino-interview",
       "desc": "Way, way longer!",
       "img": "https://cdn.mos.cms.futurecdn.net/m7qS5zkf9NGncHV3Zpzcrd-1920-80.png"
-    },
-    {
-      "title": "Julianne Moore Told Us The Most Miserable Thing She's Ever Done For A Role",
-      "link": "https://www.cinemablend.com/movies/julianne-moore-most-miserable-thing-role-the-debut-interview-jesse-eisenberg",
-      "desc": "\"the first and only time...\"",
-      "img": "https://cdn.mos.cms.futurecdn.net/gq2q2bGJjE7yXiHuSG67p-1920-80.png"
-    },
-    {
-      "title": "Why Judi Dench Nearly Hung Up On Clint Eastwood When He Called To Offer Her A Role",
-      "link": "https://www.cinemablend.com/movies/why-judi-dench-nearly-hung-up-on-clint-eastwood-offer-her-role",
-      "desc": "I'm going to need to hear this Clint Eastwood impression.",
-      "img": "https://cdn.mos.cms.futurecdn.net/yycDQrU8UU29FmfE7WzJE3-1920-80.jpg"
-    },
-    {
-      "title": "Netflix's Cliff Booth Movie Was Good...But I Miss Leonardo DiCaprio",
-      "link": "https://www.cinemablend.com/movies/netflix-cliff-booth-movie-was-good-miss-leonardo-dicaprio-brad-pitt",
-      "desc": "I love Cliff Booth...but I love Rick Dalton more.",
-      "img": "https://cdn.mos.cms.futurecdn.net/vswCEQ5KjKjyU6fDwy8m9e-1920-80.png"
     }
   ],
   "tech": [
     {
-      "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
-      "desc": "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's A...",
-      "img": "https://cdn.mos.cms.futurecdn.net/idjzJCpZGC9DqNo6gFBqtN-1920-80.png"
+      "title": "Wavlink WL-UTD62M 15-port Thunderbolt 5 dock review: Delivering an internal M.2 SSD slot and support for up to four 4K monitors",
+      "link": "https://www.tomshardware.com/peripherals/docking-stations-hubs/wavlink-wl-utd62m-15-port-thunderbolt-5-dock-review",
+      "desc": "The WL-UTD62M is a solid Thunderbolt 5 dock from Wavlink, offering port variety and consistent perfo...",
+      "img": "https://cdn.mos.cms.futurecdn.net/nezxPx9ZTVKBQ4UfDd4s9a-1920-80.jpg"
     },
     {
-      "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
-      "link": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
-      "desc": "Chinese GPU and AI accelerator company Moore Threads has unveiled its S180 GPU, a new high-end graph...",
-      "img": "https://cdn.mos.cms.futurecdn.net/8SCUbCfxhZjEsAooCBW2SV-1920-80.jpg"
+      "title": "Handheld enthusiast taps the NPU for frame generation on the ROG Xbox Ally X — Ally FrameGen reduces FPS losses and input lag compared to GPU-based frame generation on Ryzen AI Z2 Extreme",
+      "link": "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme",
+      "desc": "An enthusiast wanted more FPS without cranking up the power on their ROG Xbox Ally X, so they let th...",
+      "img": "https://cdn.mos.cms.futurecdn.net/F2eBRdr2oBGZeuWJZ9qPYQ-1920-80.jpg"
     },
     {
-      "title": "Samsung’s speedy 32-inch Odyssey G7 gaming monitor is an incredible $400 off, an all-time low",
-      "link": "https://www.tomshardware.com/pc-components/samsungs-speedy-32-inch-odyssey-g7-gaming-monitor-is-an-incredible-usd400-off-an-all-time-low-upgrade-to-a-dual-mode-165-330hz-oled-display-only-usd599",
-      "desc": "Upgrade your display with Samsung’s 32-inch Odyssey OLED G7 that's over $400 (45%)  off. Snag a dual...",
-      "img": "https://cdn.mos.cms.futurecdn.net/3fG6Ro3hscfwHtJFwTuvdM-1920-80.png"
+      "title": "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype",
+      "desc": "LastKV cuts a test model’s KV cache from 36 GiB to 3.75 GiB at 128K tokens by having its layers shar...",
+      "img": "https://cdn.mos.cms.futurecdn.net/TF4DPpDVX5bns4iujj6mtS-1920-80.jpg"
     },
     {
-      "title": "Mysterious PS3 disc error prevents pre-2010 games from running on original consoles",
-      "link": "https://www.tomshardware.com/video-games/retro-gaming/mysterious-ps3-disc-error-prevents-pre-2010-games-from-running-on-original-consoles-collectors-blame-a-latent-flaw-in-black-label-pressings-that-damages-discs-encryption-keys",
-      "desc": "Widespread reports of PS3 error 80010514 may be related to a latent manufacturing flaw in early game...",
-      "img": "https://cdn.mos.cms.futurecdn.net/MKJyPDu9es4p7x78umHm6A-1920-80.jpg"
+      "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
+      "link": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
+      "desc": "Innosilicon put DRAM on top of a logic processor, claims 32 TB/s of memory bandwidth, but does not d...",
+      "img": "https://cdn.mos.cms.futurecdn.net/LLrbtJ3HRqtj2TP9eHXs3o-1920-80.jpg"
     },
     {
-      "title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea",
-      "link": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed",
-      "desc": "Thieves in South Korea are increasingly targeting used PC components, and even stealing SSDs, GPUs, ...",
-      "img": "https://cdn.mos.cms.futurecdn.net/dAQ6ieKbFEfyJGBynUphkb-1920-80.jpg"
+      "title": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
+      "link": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks",
+      "desc": "Scorpion’s Rebar enables Resizable BAR on Nvidia GeForce RTX 20- and GTX 16-series graphics cards fr...",
+      "img": "https://cdn.mos.cms.futurecdn.net/zm66r2J6cQ7AFz72kNXjwA-1920-80.jpg"
     },
     {
-      "title": "Razer Barracuda V2 Pro review: Even more portable",
-      "link": "https://www.tomshardware.com/peripherals/gaming-headsets/razer-barracuda-v2-pro-review",
-      "desc": "Razer's Barracuda V2 Pro is a wireless headset with simultaneous audio, built-in and detachable mics...",
-      "img": "https://cdn.mos.cms.futurecdn.net/ozpTgVC8YHGUNUBvhUB5Kh-1920-80.jpg"
+      "title": "Broadcom's upcoming AI chip packages to consume 3,000W",
+      "link": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
+      "desc": "Frore Systems develops custom LiquidJet coldplate for Broadcom's upcoming 3,000W XPU.",
+      "img": "https://cdn.mos.cms.futurecdn.net/m9raAhaFmnWrVLQd52pQLa-1920-80.jpg"
     }
   ],
   "crypto": [
     {
-      "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
-      "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, wit...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0XRG3KEWKM0VR10ZGAHT4H/hi-how-the-eus-crypto-tax-rules-are-expected-to-work-for-users-and-platforms.jpeg"
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp"
     },
     {
-      "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
-      "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB2XCPCS0JR0WSYTRG1AGMF8/hi-what-crypto-industry-should-expect-from-regulators-in-2022-experts-answer-part-3.jpg"
+      "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+      "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shi...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6ZCTV693BR2130FJ37YTBT0/hi-bounties-and-do-they-work-zcash-2.jpg"
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -133,60 +133,60 @@
       "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     },
     {
-      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-      "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an a...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg"
+      "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+      "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on C...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3A6HDFW6T23KDZCZCZ0S11/hi-court-law-judge.jpg"
     },
     {
-      "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-      "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own kee...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M368H3Z8D0XWGWSGQZKMAXQJ/ai-crypto.jpg"
+      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+      "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M73P3XATSA3MW47PYMQXA83F/magazinewould-bitcoin-survive-a-zombie-apocalypse.jpg"
     },
     {
-      "title": "21Shares to shutter 9 US crypto ETFs in January",
-      "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routin...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1ZSYTCRRXENE1JPJ1HF48W/japan-crypto-etf-stablecoin-sakura-spring-business-1.jpg"
+      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3461CMEVSTBMGN1E972Z4G/who-is-satoshi-again-1.jpg"
     }
   ],
   "various": [
+    {
+      "title": "San Francisco Records 1-in-500-Year Downpour as Atmospheric River Slams California",
+      "link": "https://gizmodo.com/san-francisco-records-1-in-500-year-downpour-as-atmospheric-river-slams-california-2000858765",
+      "desc": "This El Niño-fueled storm is hammering California with deluging rain and copious mountain snow.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/car-submerged-in-floodwater-1280x853.jpg"
+    },
+    {
+      "title": "Someone Built a Massive Dog Park on a Site That Could Rewrite Japanese Prehistory",
+      "link": "https://gizmodo.com/someone-built-a-massive-dog-park-on-a-site-that-could-rewrite-japanese-prehistory-2000858481",
+      "desc": "Priceless artifacts might have been damaged within the Kanmuri ruins, after a Tokyo company built a ...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/BioGaia-WanPark-dog-park-1280x853.jpg"
+    },
+    {
+      "title": "Get Tangled in the ‘Spider-Man: Brand New Day’ Script Right Now",
+      "link": "https://gizmodo.com/get-tangled-in-the-spider-man-brand-new-day-script-right-now-2000858496",
+      "desc": "The official screenplay for Tom Holland's latest Spidey smash is now online ahead of awards season.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Spider-Man-Brand-New-Day-rooftop-1280x853.jpg"
+    },
+    {
+      "title": "Govee Permanent Outdoor Lights 2 Pro Review: A Colorful Way to Flex on Your Neighbors",
+      "link": "https://gizmodo.com/govee-permanent-outdoor-lights-2-pro-2000857159",
+      "desc": "Govee maintains its lead in an increasingly crowded race.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Lights2Pro-soffit-gradient-1280x853.jpg"
+    },
+    {
+      "title": "Ryan Coogler’s ‘X-Files’ Production Moves From Vancouver to Chicago",
+      "link": "https://gizmodo.com/ryan-cooglers-x-files-production-moves-from-vancouver-to-chicago-2000858452",
+      "desc": "Plus, Cailee Spaeny promises Alex Garland's 'Elden Ring' will be 'Lynchian.'",
+      "img": "https://gizmodo.com/app/uploads/2025/12/MS-1230-x-files-mulder-scully-1280x853.jpg"
+    },
     {
       "title": "Federal Court Finds Yes, It Is Likely Illegal for Trump to Charge $100K a Month to Read His Posts Early",
       "link": "https://gizmodo.com/federal-court-finds-yes-it-is-likely-illegal-for-trump-to-charge-100k-a-month-to-read-his-posts-early-2000858557",
       "desc": "Truth Social's paid early access program for Donald Trump's posts likely violates the First and Fift...",
       "img": "https://gizmodo.com/app/uploads/2026/12/trump-red-hat-1280x853.jpg"
-    },
-    {
-      "title": "Meta AI Chief Told Tech Moguls That AI Will Out-Compete Human ‘R*tards’, Maybe Hollow Out ‘the Entirety of Human Society’",
-      "link": "https://gizmodo.com/meta-ai-chief-told-tech-moguls-that-ai-will-out-compete-human-rtards-maybe-hollow-out-the-entirety-of-human-society-2000858538",
-      "desc": "Meta insists AI isn't coming for jobs, but its chief AI officer said the opposite in private.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/GettyImages-1540566330-1280x853.jpg"
-    },
-    {
-      "title": "SpaceX Wants To Build A Satellite Network Around the Moon",
-      "link": "https://gizmodo.com/spacex-wants-to-build-a-satellite-network-around-the-moon-2000858318",
-      "desc": "\"Humanity is ready to establish a permanent presence on the Moon,\" the Elon Musk-led company said.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Musk-at-maralago-1280x853.jpg"
-    },
-    {
-      "title": "Kazakhstan Is Stockpiling Crypto Through Its Coal-Powered Bitcoin Miners",
-      "link": "https://gizmodo.com/kazakhstan-is-stockpiling-crypto-through-its-coal-powered-bitcoin-miners-2000858390",
-      "desc": "The future of finance is still sometimes powered by a coal-fired power plant.",
-      "img": "https://gizmodo.com/app/uploads/2022/08/5439e4cb5671acd9aa4aaf91eb4b84a9-1024x575.jpg"
-    },
-    {
-      "title": "Dave Filoni Doesn’t Feel Like He’s Repeating Himself With ‘Ahsoka’",
-      "link": "https://gizmodo.com/dave-filoni-doesnt-feel-like-hes-repeating-himself-with-ahsoka-2000858466",
-      "desc": "The Lucasfilm president discussed how some fans feel as if he's using the same characters over and o...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Ahsoka-S2-sabine-saber-1280x853.jpg"
-    },
-    {
-      "title": "‘The Hunger Games: Sunrise on the Reaping’ Is Now on Digital and a Lavish Physical Release Is Coming",
-      "link": "https://gizmodo.com/the-hunger-games-sunrise-on-the-reaping-is-now-on-digital-and-a-lavish-physical-release-is-coming-2000858451",
-      "desc": "The odds are ever in your favor if you're longing for a return to Panem filled with bonus features.",
-      "img": "https://gizmodo.com/app/uploads/2026/11/the-hunger-games-sunrise-on-the-reaping-1-1280x853.jpg"
     }
   ]
 }
