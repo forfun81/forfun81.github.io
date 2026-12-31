@@ -39,43 +39,61 @@
   ],
   "movies": [
     {
-      "title": "Looks Like Johnny Depp’s Pirates Of The Caribbean Return Might Look Different Than We Thought",
-      "link": "https://www.cinemablend.com/movies/johnny-depp-pirates-of-the-caribbean-return-different-we-thought-margot-robbie",
-      "desc": "Will Jack Sparrow be caught on camera again?",
-      "img": "https://cdn.mos.cms.futurecdn.net/uZDkwdynBA9UH5WpuzCom3-1920-80.png"
+      "title": "I’ve Seen Doomsday, And It Continues A Time-Honored Thor & Spider-Man Tradition",
+      "link": "https://www.cinemablend.com/movies/avengers-doomsday-continues-time-honored-thor-spider-man-tradition-chris-hemsworth-tom-holland",
+      "desc": "Did you notice this?",
+      "img": "https://cdn.mos.cms.futurecdn.net/QccWX9NuS8HSaYApADbV73-1920-80.png"
     },
     {
-      "title": "After Finding Out Connor Storrie Is In Ryan Gosling’s Ghost Rider, Fans Had A+ (And Funny) Reactions",
-      "link": "https://www.cinemablend.com/movies/connor-storrie-ryan-gosling-ghost-rider-fans-funny-reactions",
-      "desc": "Talk about a dynamic duo!",
-      "img": "https://cdn.mos.cms.futurecdn.net/c5GVbBvsX4yCy99K7uLtB5-1920-80.jpg"
+      "title": "I Didn’t See Baywatch Having A Connection To Titanic Coming",
+      "link": "https://www.cinemablend.com/television/baywatch-connection-titanic-tank",
+      "desc": "(But it makes a lot of sense.)",
+      "img": "https://cdn.mos.cms.futurecdn.net/BNBbK3pwupnDCCdErvsUhG-1920-80.jpg"
     },
     {
-      "title": "The Sweet Reason RDJ Had ‘Uncle’ Energy On The Avengers: Doomsday Set",
-      "link": "https://www.cinemablend.com/movies/sweet-reason-robert-downey-jr-uncle-energy-avengers-doomsday-set",
-      "desc": "What's it like to work with RDJ?",
-      "img": "https://cdn.mos.cms.futurecdn.net/JGbLDVTM6mJ7EE3YWsLTuC-1920-80.jpg"
+      "title": "Matt Damon Isn’t Salty About No Oscar Nod For The Departed (But Does Have One Awards Season Regret)",
+      "link": "https://www.cinemablend.com/movies/matt-damon-isnt-salty-about-no-oscar-nod-for-the-departed-does-have-one-regret",
+      "desc": "He does put everything in perspective, though.",
+      "img": "https://cdn.mos.cms.futurecdn.net/soNuhDnLv2ZzFF5FtrwKUc-1920-80.jpg"
     },
     {
-      "title": "I Had To Ask Star Wars Megafan David Corenswet If He Added THAT Obi-Wan Quote To Mr. Irrelevant",
-      "link": "https://www.cinemablend.com/movies/star-wars-megafan-david-corenswet-added-that-han-solo-quote-to-mr-irrelevant",
-      "desc": "The force is strong with this one.",
-      "img": "https://cdn.mos.cms.futurecdn.net/tXtL7obrUwL5Px4Hq7jtWW-1920-80.png"
+      "title": "Joseph Gordon-Levitt Is Giving Me Bruce Campbell Vibes While Talking About Pendulum’s Fake Blood",
+      "link": "https://www.cinemablend.com/movies/joseph-gordon-levitt-bruce-campbell-pendulum-fake-blood",
+      "desc": "Joseph Gordon-Levitt discovered a sticky horror filmmaking problem that Bruce Campbell has complaine...",
+      "img": "https://cdn.mos.cms.futurecdn.net/Yq7wS73ZU5HRZSFCkwSafM-1920-80.jpg"
     },
     {
-      "title": "Well, Well, Well, Turns Out Robert Pattinson Was Asked About Bond 16 Years Ago",
-      "link": "https://www.cinemablend.com/movies/turns-out-robert-pattinson-asked-about-bond-16-years-ago",
-      "desc": "You move, Mr. Bond.",
-      "img": "https://cdn.mos.cms.futurecdn.net/8hDRDhKZHfHHcnETJ7U7DG-1920-80.jpg"
+      "title": "I Wanted To Walk Out Of Werwulf (Like Many Are Reportedly Doing), But Thank Goodness I Stayed",
+      "link": "https://www.cinemablend.com/movies/i-wanted-walk-out-werwulf-many-reportedly-doing-thank-goodness-stayed",
+      "desc": "I had a feeling I wasn't the only one.",
+      "img": "https://cdn.mos.cms.futurecdn.net/fHWURZj4yfak5tsm64BooQ-1920-80.jpg"
     },
     {
-      "title": "The 15 Best Movies Of 2026, According To CinemaBlend",
-      "link": "https://www.cinemablend.com/movies/best-movies-2026-according-to-cinemablend",
-      "desc": "Once again, we're ranking our favorites of the year!",
-      "img": "https://cdn.mos.cms.futurecdn.net/f4qtDWspfmCznYzWs3L5W-1920-80.jpg"
+      "title": "I Can't Get Over What Zendaya Said About Her 'Future' Plans When She Was Still On Shake It Up",
+      "link": "https://www.cinemablend.com/movies/what-zendaya-said-future-plans-fifteen-interview-child-psychologist-shake-it-up-disney",
+      "desc": "This is so sweet!",
+      "img": "https://cdn.mos.cms.futurecdn.net/RfPnrDZJK487Gu4yT7HjT-1920-80.jpg"
     }
   ],
   "tech": [
+    {
+      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+      "desc": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discover...",
+      "img": "https://cdn.mos.cms.futurecdn.net/aQBvudA5G9cbEMbhQSGxE6-1920-80.jpg"
+    },
+    {
+      "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
+      "desc": "Alexandr Wang's controversial takes appeared in a leaked recording from an event held in the summer.",
+      "img": "https://cdn.mos.cms.futurecdn.net/E839RUJ5DNvmszthN99j2m-1920-80.jpg"
+    },
+    {
+      "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
+      "desc": "Oracle's $43 billion Saline Township data center has seen its 12-year tax-exempt status challenged, ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/GRTANiH2epSoZHxhLoPaC5-1920-80.jpg"
+    },
     {
       "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
@@ -83,37 +101,25 @@
       "img": "https://cdn.mos.cms.futurecdn.net/uspghMRRak5KCns9UMYngD-1920-80.jpg"
     },
     {
-      "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies — early imec design study demonstrates 2.5% frequency gain on 1nm-class process",
+      "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
       "link": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
       "desc": "Samsung, imec, and ASML demonstrate curvilinear interconnects at 18 nm metal pitch with High-NA EUV,...",
       "img": "https://cdn.mos.cms.futurecdn.net/pSy7xJedzqveFGvQJgoiTj-1920-80.jpg"
     },
     {
-      "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware — shareware titles like 'DOOM' work after rebuilding their source code for MIPS EmotionEngine CPU",
+      "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware",
       "link": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu",
       "desc": "A developer released open-source firmware that boots stock Windows NT 4.0 Workstation on a PlayStati...",
       "img": "https://cdn.mos.cms.futurecdn.net/aQEJAyVdTaJvDAD6pQKVo3-1920-80.jpg"
-    },
-    {
-      "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme — Nvidia inspector allegedly paid off while middlemen offered colleagues up to $100,000 to look the other way as illicit sales continued ‘for years’",
-      "link": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
-      "desc": "These accusations put Supermicro and its CEO in the midst of the AI chip smuggling scandal.",
-      "img": "https://cdn.mos.cms.futurecdn.net/tcfTihpKR3gtRJ6DCLVGBj-1920-80.png"
-    },
-    {
-      "title": "Lexar NQ780 2TB SSD review: Fast enough, but steep pricing",
-      "link": "https://www.tomshardware.com/pc-components/ssds/lexar-nq780-2tb-ssd-review",
-      "desc": "The Lexar NQ780 pairs a DRAM-less InnoGrit IG5236 with older Intel 144-layer QLC for merely passable...",
-      "img": "https://cdn.mos.cms.futurecdn.net/RMTzmarre6VwtTtx6xUQuG-1920-80.jpg"
-    },
-    {
-      "title": "Get 44% off an Anycubic Kobra 4 3D printer with a four-color filament unit, now $279",
-      "link": "https://www.tomshardware.com/3d-printing/get-44-percent-off-an-anycubic-kobra-4-3d-printer-with-a-four-color-filament-unit-now-usd279-snap-up-this-entry-level-printer-deal-in-a-limited-time-new-year-sale",
-      "desc": "Get yourself a 44% saving on an entry-level Anycubic Kobra 4 Combo, making it a fantastic entry-leve...",
-      "img": "https://cdn.mos.cms.futurecdn.net/gSgXhuVV8jtqaKCQxv9SaW-1920-80.jpg"
     }
   ],
   "crypto": [
+    {
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2SP0FZHMAZC8J9H1XWRB6T/ethereum-10-year-anniversary-of-whitepaper-2.png"
+    },
     {
       "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
       "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -143,15 +149,27 @@
       "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhe...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3HKT9R7TBFZATB2WWRT2AW/license-approved.jpg"
-    },
-    {
-      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-      "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB5QQMTYRZ7NQM7GDZZ9G7KQ/article-covers-246823-bitcoin-difficulty-drops-11-worst-2021-china-ban-960x640.webp"
     }
   ],
   "various": [
+    {
+      "title": "Basecamp Owner Reports Breach of 76,000 Accounts, Says It Accidentally Left Key in Public for a Year",
+      "link": "https://gizmodo.com/basecamp-owner-reports-breach-of-76000-accounts-says-it-accidentally-left-key-in-public-for-a-year-2000859288",
+      "desc": "37signals says no full card numbers or passwords were affected.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Basecamp-Data-Breach-1280x853.jpg"
+    },
+    {
+      "title": "Bitcoin Takes Major Step Toward Securing Itself Against Quantum, AI Attacks",
+      "link": "https://gizmodo.com/bitcoin-takes-major-step-toward-securing-itself-against-quantum-ai-attacks-2000859286",
+      "desc": "A revised plan indicates many Bitcoin developers aren’t ready to fully trust vague NSA warnings.",
+      "img": "https://gizmodo.com/app/uploads/2026/05/Crypto-Wallet-Bitcoin-1280x853.jpg"
+    },
+    {
+      "title": "Deflating New Tesla Cybercab Details Emerge, Clarifying What ‘Owners’ Actually Own",
+      "link": "https://gizmodo.com/deflating-new-tesla-cybercab-details-emerge-clarifying-what-owners-actually-own-2000859284",
+      "desc": "They own a lot of hassles, that's for sure.",
+      "img": "https://gizmodo.com/app/uploads/2025/12/cybercab-1280x960.jpg"
+    },
     {
       "title": "Everything to Remember About ‘3 Body Problem’ Ahead of Season 2",
       "link": "https://gizmodo.com/everything-to-remember-about-3-body-problem-ahead-of-season-2-2000857380",
@@ -169,24 +187,6 @@
       "link": "https://gizmodo.com/a-mysterious-germ-may-have-killed-a-dog-in-illinois-scientists-want-to-know-if-its-spreading-2000858322",
       "desc": "The dog was infected by bacteria related to those that can cause scrub typhus in humans.",
       "img": "https://gizmodo.com/app/uploads/2026/12/labrador-retriever2-1280x853.jpg"
-    },
-    {
-      "title": "Marvel, Ninjago, and ‘Star Wars’ Lead a Massive Lego January",
-      "link": "https://gizmodo.com/marvel-ninjago-and-star-wars-lead-a-massive-lego-january-2000857458",
-      "desc": "Over 150 sets are up for release to kick of 2027, and here are just a few of the many highlights.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Lego-January-2027-1280x853.jpg"
-    },
-    {
-      "title": "In 2026, the AI Industry Bet Its Future on Data Centers. Now It’s Getting Nervous",
-      "link": "https://gizmodo.com/in-2026-the-ai-industry-bet-its-future-on-data-centers-now-its-getting-nervous-2000855153",
-      "desc": "The AI industry is hoping to change your mind on data centers this year.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/AI-Data-Centers-2027-Politics-1280x853.jpg"
-    },
-    {
-      "title": "Google, Meta, and TikTok Fail to Block California Law Banning Addictive Social Media Features for Kids Under 16",
-      "link": "https://gizmodo.com/google-meta-and-tiktok-fail-to-block-california-law-banning-addictive-social-media-features-for-kids-under-16-2000859195",
-      "desc": "California's Assembly Bill 1709 will presumably go into effect on Jan. 1.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/GettyImages-2307167924-1280x853.jpg"
     }
   ]
 }
