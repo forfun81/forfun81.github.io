@@ -39,6 +39,30 @@
   ],
   "movies": [
     {
+      "title": "James Marsden Has Some Very Unique X-Men Advice For Kit Connor (But It Makes Perfect Sense)",
+      "link": "https://www.cinemablend.com/superheroes/marvel-cinematic-universe/james-marsden-unique-x-men-advice-kit-connor-cyclops",
+      "desc": "Hopefully, Marvel can help with this.",
+      "img": "https://cdn.mos.cms.futurecdn.net/dVTAx5bpjcithcRofgNSaU-1920-80.jpg"
+    },
+    {
+      "title": "I Watched Over 100 Movies In 2026, And 3 Things About My Top 26 Surprised Me",
+      "link": "https://www.cinemablend.com/movies/i-watched-over-100-movies-2026-things-top-26-surprised-the-end-of-oak-street-you-can-see-everything-rom-coms",
+      "desc": "Well, I didn't see these movies coming!",
+      "img": "https://cdn.mos.cms.futurecdn.net/xHbvgDntUCDG9wCv8kEok8-1920-80.jpg"
+    },
+    {
+      "title": "I’m Thrilled The Latest Update About The Star Trek Movie’s Characters Aligns With My Theory",
+      "link": "https://www.cinemablend.com/movies/thrilled-update-star-trek-movies-characters-aligns-popular-fan-theory",
+      "desc": "I have a feeling this is what the movie will be about.",
+      "img": "https://cdn.mos.cms.futurecdn.net/RE3ZqzpEqNSS5dXvm4ib2K-1920-80.jpg"
+    },
+    {
+      "title": "The (Macaulay Culkin) Reason Scarlett Johansson Was Disappointed To Be In Home Alone 3",
+      "link": "https://www.cinemablend.com/movies/macaulay-culkin-reason-scarlett-johansson-disappointed-home-alone-3",
+      "desc": "Perhaps she'll get another chance to meet Kevin.",
+      "img": "https://cdn.mos.cms.futurecdn.net/SAVbk2tywFvQWQ34nBCwB8-1920-80.jpg"
+    },
+    {
       "title": "I Think Jacob Elordi’s Worst Film Of 2026 Could’ve Been Better As A TV Series",
       "link": "https://www.cinemablend.com/movies/opinion-jacob-elordi-worst-film-dog-stars-2026-better-tv-show-ridley-scott",
       "desc": "After watching, I kind of wish it had another chance.",
@@ -49,30 +73,6 @@
       "link": "https://www.cinemablend.com/movies/why-ben-affleck-not-traveling-globe-filming-pal-matt-damon-the-odyssey",
       "desc": "Affleck has a surprisingly personal reason for staying closer to home.",
       "img": "https://cdn.mos.cms.futurecdn.net/f8jdTWmbAL7rdyWFC4ZQYE-1920-80.jpg"
-    },
-    {
-      "title": "My Jaw Dropped When Frankie Grande Shared His Big Brother-Related Take About Sunrise On The Reaping",
-      "link": "https://www.cinemablend.com/television/frankie-grande-big-brother-take-sunrise-on-the-reaping",
-      "desc": "I'm sure a lot of Hunger Games fans will have something to say about this.",
-      "img": "https://cdn.mos.cms.futurecdn.net/uuWzAYkobkPXDuFxptYqkJ-1920-80.jpg"
-    },
-    {
-      "title": "Karen Gillan’s Jumanji Press Looks Had Old Hollywood Inspiration, And I Am In Awe",
-      "link": "https://www.cinemablend.com/movies/karen-gillan-jumanji-press-looks-old-hollywood-inspiration-lauren-bacall",
-      "desc": "This is so iconic of her.",
-      "img": "https://cdn.mos.cms.futurecdn.net/fqLNFt3BWS6Q7yM2SKf5XL-1920-80.jpg"
-    },
-    {
-      "title": "I Just Learned Mickey Rourke Tried Out For Con Air’s Villain, And The Audition Sounds Completely Insane",
-      "link": "https://www.cinemablend.com/movies/just-learned-mickey-rourke-tried-out-con-airs-villain-audition-sounds-completely-insane",
-      "desc": "He’s legendary for a reason!",
-      "img": "https://cdn.mos.cms.futurecdn.net/DGmHvTTQ7fEasrZEoDkR6V-1920-80.jpg"
-    },
-    {
-      "title": "Joyce Carol Oates Called Seth Rogen ‘Thoroughly Unattractive,’ Then Got Into Debate With His Mom",
-      "link": "https://www.cinemablend.com/movies/joyce-carol-oates-called-seth-rogen-unattractive-got-into-debate-his-mom",
-      "desc": "Somehow, even an 18th-century English novel got dragged into this mess.",
-      "img": "https://cdn.mos.cms.futurecdn.net/8ykvwJJJVpDzcebt23PuLM-1920-80.jpg"
     }
   ],
   "tech": [
@@ -115,6 +115,24 @@
   ],
   "crypto": [
     {
+      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3.jpg"
+    },
+    {
+      "title": "US agencies name cryptographic algorithms at risk from AI advances",
+      "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned m...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1K0R10249Q6B17ZZ511GTM6/hi-ethereum-etfs-navigating-tracking-difference-vs-tracking-error.jpg"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impac...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
       "title": "Trump signs law banning war, death bets on US prediction markets: Report",
       "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading con...",
@@ -131,62 +149,44 @@
       "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and develo...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M668WKWWM9YJGJA1PV483QEA/zcash-proposal-grant-allocation.jpg"
-    },
-    {
-      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-      "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The state updated its regulatory framework as it seeks federal certification to continue supervising...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB42T3PJ9BH36EEQKZFSBAQ5/hi-how-to-buy-usd-coin-usdc-in-united-states-2.png"
-    },
-    {
-      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
-      "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventi...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3VAPX3HA5BQFN72SC8YN9E/hi-what-is-brain-chip.png"
-    },
-    {
-      "title": "Bittensor co-founder pledges to repay users after $39M hack",
-      "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming ...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3W0MM2ZD86BSRWAWC45320/red-version.jpeg"
     }
   ],
   "various": [
+    {
+      "title": "NSA Discloses AI-Fueled Encryption Discoveries Affect Widely Used P-256 Algorithm, Others",
+      "link": "https://gizmodo.com/nsa-discloses-ai-fueled-encryption-discoveries-affect-widely-used-p-256-algorithm-others-2000859164",
+      "desc": "Officials hadn't named the encryption algorithms in question in a warning earlier this month, raisin...",
+      "img": "https://gizmodo.com/app/uploads/2026/11/nsa-headquarters-fort-meade-1280x853.jpg"
+    },
+    {
+      "title": "Satoshi Nakamoto May Have Mined Early Bitcoin With a PS3",
+      "link": "https://gizmodo.com/satoshi-nakamoto-may-have-mined-early-bitcoin-with-a-ps3-2000859093",
+      "desc": "Researchers also claim Satoshi may have more bitcoin than previously assumed.",
+      "img": "https://gizmodo.com/app/uploads/2024/10/A-Statue-of-the-Mysterious-Bitcoin-Inventor-Satoshi-Nakamoto-in-Budapest-Park-1024x683.jpg"
+    },
+    {
+      "title": "Release Roger Corman’s ‘Fantastic Four,’ You Cowards",
+      "link": "https://gizmodo.com/release-roger-cormans-fantastic-four-you-cowards-2000859018",
+      "desc": "Joseph Culp, who starred in the shelved 1994 'Fantastic Four' film as Doctor Doom, is asking fans to...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Joseph-Culp-Avengers-Doomsday-premiere-main-1280x853.jpg"
+    },
+    {
+      "title": "Elon Musk’s SpaceX Secretly Used Claude to Train Grok: Report",
+      "link": "https://gizmodo.com/elon-musks-spacex-secretly-used-claude-to-train-grok-report-2000859014",
+      "desc": "Musk quickly fired back, calling the New York Times \"truly the worst piece of shit rag that has ever...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Musk-1280x853.jpeg"
+    },
+    {
+      "title": "Australian Writer Goes to Ground After Prize-Winning Stories Turn Out to Be (Allegedly) AI-Generated",
+      "link": "https://gizmodo.com/australian-writer-goes-to-ground-after-prize-winning-stories-turn-out-to-be-allegedly-ai-generated-2000858906",
+      "desc": "Kailum Graves collected almost $10,000 in prizes before alarm bells started ringing",
+      "img": "https://gizmodo.com/app/uploads/2026/12/GettyImages-2264559974-1280x851.jpg"
+    },
     {
       "title": "Snapchat Owner to Pay $337 Million and Apply Daily Limits for Minors in Social Media Addiction Case",
       "link": "https://gizmodo.com/snapchat-owner-to-pay-337-million-and-apply-daily-limits-for-minors-in-social-media-addiction-case-2000858933",
       "desc": "Snap is joining Meta in coughing up a pretty penny and instituting time limits.",
       "img": "https://gizmodo.com/app/uploads/2026/12/Snapchat-Social-Media-Settlement-1280x853.jpg"
-    },
-    {
-      "title": "‘Avengers: Doomsday’ 4DX ‘Doom Mode’ Sounds Like Sensory Overload",
-      "link": "https://gizmodo.com/avengers-doomsday-4dx-doom-mode-sounds-like-sensory-overload-2000859058",
-      "desc": "Marvel's smash hit will be even more in-your-face when this special presentation opens in theaters s...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-Doctor-Doom-1-1280x853.jpg"
-    },
-    {
-      "title": "Samsung’s Galaxy Buds Pro Can Now Moonlight as Hearing Aids",
-      "link": "https://gizmodo.com/samsung-galaxy-buds-pro-hearing-aids-2000858919",
-      "desc": "The FDA-cleared hearing assistance features are available in the U.S. on the Galaxy Buds 3 Pro and B...",
-      "img": "https://gizmodo.com/app/uploads/2026/02/Samsung-Galaxy-Buds-4-Pro-review-6-1280x853.jpg"
-    },
-    {
-      "title": "Scientists Found a Rare Muscle Disease in Some GLP-1 Users. Zoloft May Be Part of the Reason",
-      "link": "https://gizmodo.com/scientists-found-a-rare-muscle-disease-in-some-glp-1-users-zoloft-may-be-part-of-the-reason-2000858863",
-      "desc": "Any added risk of myopathy among GLP-1 users appears to be very small and may only affect people als...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Woman-using-GLP-1-1280x853.jpg"
-    },
-    {
-      "title": "Trump Signs Law Banning Prediction Market Bets on Warfare and Death",
-      "link": "https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945",
-      "desc": "Congratulations to those who cashed out just under the wire.",
-      "img": "https://gizmodo.com/app/uploads/2026/01/shutterstock_2649710799-1280x853.jpg"
-    },
-    {
-      "title": "Trump’s Methane Plan May Cost the US $159 Billion and 8,350 Lives, Former EPA Staffers Warn",
-      "link": "https://gizmodo.com/trumps-methane-plan-may-cost-the-us-159-billion-and-8350-lives-former-epa-staffers-warn-2000858849",
-      "desc": "A coalition of 800 former EPA staffers and appointees calculated the dangers of the Trump Administra...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/methane-emissions-1280x853.jpg"
     }
   ]
 }
