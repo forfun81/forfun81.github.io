@@ -115,16 +115,10 @@
   ],
   "crypto": [
     {
-      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-      "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3.jpg"
-    },
-    {
-      "title": "US agencies name cryptographic algorithms at risk from AI advances",
-      "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned m...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1K0R10249Q6B17ZZ511GTM6/hi-ethereum-etfs-navigating-tracking-difference-vs-tracking-error.jpg"
+      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4824V2PK2P4PSFCXS89MPH7/hi-time-is-our-best-friend-bitcoins-12-month-trajectory-to-etf.jpg"
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -133,22 +127,28 @@
       "img": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     },
     {
+      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB57QW1ECTR8D4DR70DA48GQ/stone-volatility-instability-balance-crypto-market-unstable-bitcoin-coin.jpg"
+    },
+    {
+      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3.jpg"
+    },
+    {
+      "title": "NSA names cryptographic algorithms at risk from AI advances",
+      "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned m...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1K0R10249Q6B17ZZ511GTM6/hi-ethereum-etfs-navigating-tracking-difference-vs-tracking-error.jpg"
+    },
+    {
       "title": "Trump signs law banning war, death bets on US prediction markets: Report",
       "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading con...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4DPAJVYCVY0BVKETX92X9X/trump-signing-papers-1.jpg"
-    },
-    {
-      "title": "Fed officials float larger rate hikes as inflation progress stalls",
-      "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB46S4B20W46GAH1G5VG2TCR/us-federal-reserve-rate-1.jpg"
-    },
-    {
-      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-      "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and develo...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M668WKWWM9YJGJA1PV483QEA/zcash-proposal-grant-allocation.jpg"
     }
   ],
   "various": [
