@@ -39,6 +39,24 @@
   ],
   "movies": [
     {
+      "title": "One Of My All-Time Favorite Matt Damon Movies Is Streaming For Free Right Now",
+      "link": "https://www.cinemablend.com/streaming-news/favorite-matt-damon-the-martian-streaming-free",
+      "desc": "One of Matt Damon's best films and it's so rewatchable!",
+      "img": "https://cdn.mos.cms.futurecdn.net/eTeyRR7fSbFXGYEK8vry7o-1920-80.jpg"
+    },
+    {
+      "title": "Legally Blonde Had To Use CGI To Undo An Elle Woods Prank",
+      "link": "https://www.cinemablend.com/movies/legally-blonde-reese-witherspoon-cgi-elle-woods-prank",
+      "desc": "Due to a cut scene where Elle got some revenge.",
+      "img": "https://cdn.mos.cms.futurecdn.net/EMiRzLWghWoBaRQovJ6Ab7-1920-80.jpg"
+    },
+    {
+      "title": "Amanda Seyfried Revealed Gross Way She Pulled Off Her Viral Chapped Lips In You Can See Everything",
+      "link": "https://www.cinemablend.com/movies/amanda-seyfried-gross-viral-chapped-lips-you-can-see-everything",
+      "desc": "Who knew chapped lips could make such an impression?",
+      "img": "https://cdn.mos.cms.futurecdn.net/S663PBRaqV2wiHJ5eVgw96-1920-80.jpg"
+    },
+    {
       "title": "I’ve Seen Doomsday, And It Continues A Time-Honored Thor & Spider-Man Tradition",
       "link": "https://www.cinemablend.com/movies/avengers-doomsday-continues-time-honored-thor-spider-man-tradition-chris-hemsworth-tom-holland",
       "desc": "Did you notice this?",
@@ -55,47 +73,29 @@
       "link": "https://www.cinemablend.com/movies/matt-damon-isnt-salty-about-no-oscar-nod-for-the-departed-does-have-one-regret",
       "desc": "He does put everything in perspective, though.",
       "img": "https://cdn.mos.cms.futurecdn.net/soNuhDnLv2ZzFF5FtrwKUc-1920-80.jpg"
-    },
-    {
-      "title": "Joseph Gordon-Levitt Is Giving Me Bruce Campbell Vibes While Talking About Pendulum’s Fake Blood",
-      "link": "https://www.cinemablend.com/movies/joseph-gordon-levitt-bruce-campbell-pendulum-fake-blood",
-      "desc": "Joseph Gordon-Levitt discovered a sticky horror filmmaking problem that Bruce Campbell has complaine...",
-      "img": "https://cdn.mos.cms.futurecdn.net/Yq7wS73ZU5HRZSFCkwSafM-1920-80.jpg"
-    },
-    {
-      "title": "I Wanted To Walk Out Of Werwulf (Like Many Are Reportedly Doing), But Thank Goodness I Stayed",
-      "link": "https://www.cinemablend.com/movies/i-wanted-walk-out-werwulf-many-reportedly-doing-thank-goodness-stayed",
-      "desc": "I had a feeling I wasn't the only one.",
-      "img": "https://cdn.mos.cms.futurecdn.net/fHWURZj4yfak5tsm64BooQ-1920-80.jpg"
-    },
-    {
-      "title": "I Can't Get Over What Zendaya Said About Her 'Future' Plans When She Was Still On Shake It Up",
-      "link": "https://www.cinemablend.com/movies/what-zendaya-said-future-plans-fifteen-interview-child-psychologist-shake-it-up-disney",
-      "desc": "This is so sweet!",
-      "img": "https://cdn.mos.cms.futurecdn.net/RfPnrDZJK487Gu4yT7HjT-1920-80.jpg"
     }
   ],
   "tech": [
     {
-      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography",
       "link": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
       "desc": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discover...",
       "img": "https://cdn.mos.cms.futurecdn.net/aQBvudA5G9cbEMbhQSGxE6-1920-80.jpg"
     },
     {
-      "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
+      "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy",
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
       "desc": "Alexandr Wang's controversial takes appeared in a leaked recording from an event held in the summer.",
       "img": "https://cdn.mos.cms.futurecdn.net/E839RUJ5DNvmszthN99j2m-1920-80.jpg"
     },
     {
-      "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
+      "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted",
       "link": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
       "desc": "Oracle's $43 billion Saline Township data center has seen its 12-year tax-exempt status challenged, ...",
       "img": "https://cdn.mos.cms.futurecdn.net/GRTANiH2epSoZHxhLoPaC5-1920-80.jpg"
     },
     {
-      "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+      "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware",
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
       "desc": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Norther...",
       "img": "https://cdn.mos.cms.futurecdn.net/uspghMRRak5KCns9UMYngD-1920-80.jpg"
@@ -153,6 +153,18 @@
   ],
   "various": [
     {
+      "title": "‘Ahsoka’ Season 2 Trailer Shows Off Lightsaber Action",
+      "link": "https://gizmodo.com/ahsoka-season-2-trailer-shows-off-lightsaber-action-2000859299",
+      "desc": "Will Ahsoka and Sabine be able to get back home in time to help Ezra and Hera thwart Grand Admiral T...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Ahsoka-Season-2-1280x853.jpg"
+    },
+    {
+      "title": "Tesla’s Robot Soccer Promo Addresses Criticism, Raises More Questions",
+      "link": "https://gizmodo.com/teslas-robot-soccer-promo-addresses-criticism-raises-more-questions-2000859302",
+      "desc": "Tesla really wants you to know these robots aren't teleoperated.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/tesla-optimus-gen-3-soccer-1280x711.jpg"
+    },
+    {
       "title": "Basecamp Owner Reports Breach of 76,000 Accounts, Says It Accidentally Left Key in Public for a Year",
       "link": "https://gizmodo.com/basecamp-owner-reports-breach-of-76000-accounts-says-it-accidentally-left-key-in-public-for-a-year-2000859288",
       "desc": "37signals says no full card numbers or passwords were affected.",
@@ -175,18 +187,6 @@
       "link": "https://gizmodo.com/everything-to-remember-about-3-body-problem-ahead-of-season-2-2000857380",
       "desc": "Season one of the Netflix series revealed aliens will invade Earth in 400 years unless humanity can ...",
       "img": "https://gizmodo.com/app/uploads/2026/12/3_Body_Problem_s2-2-1280x853.jpg"
-    },
-    {
-      "title": "YouTuber Plays GTA VI on Pregnancy Test",
-      "link": "https://gizmodo.com/youtuber-plays-gta-vi-on-pregnancy-test-2000857082",
-      "desc": "Actually, on a little screen shoved into what used to be a pregnancy test, but close enough.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/GettyImages-2216571035-1280x855.jpg"
-    },
-    {
-      "title": "A Mysterious Germ May Have Killed a Dog in Illinois. Scientists Want to Know If It’s Spreading",
-      "link": "https://gizmodo.com/a-mysterious-germ-may-have-killed-a-dog-in-illinois-scientists-want-to-know-if-its-spreading-2000858322",
-      "desc": "The dog was infected by bacteria related to those that can cause scrub typhus in humans.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/labrador-retriever2-1280x853.jpg"
     }
   ]
 }
