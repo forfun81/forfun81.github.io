@@ -1,6 +1,12 @@
 {
   "games": [
     {
+      "title": "The Biggest New Game Releases Of January 2027",
+      "link": "https://www.gamespot.com/articles/the-biggest-new-game-releases-of-january-2027/",
+      "desc": "It's the start of a new year, and typically, January is a sparse month when it comes to new releases...",
+      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/January-2027-games.jpg?w=300"
+    },
+    {
       "title": "Epic Is Giving Away Payday 3 For Free This Week",
       "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
       "desc": "The Epic Games Store continues to give away a free game each week, and this week's offering is anoth...",
@@ -29,15 +35,15 @@
       "link": "https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good/",
       "desc": "Onimusha: Way of the Sword is a fantastic game, capturing a spot on GameSpot's top 10 list for 2026 ...",
       "img": "https://www.gamespot.com/wp-content/uploads/2026/08/onimusha.webp?w=300"
-    },
-    {
-      "title": "Microsoft Getting Rid Of Dishonored Studio Didn’t Surprise BioShock Creator",
-      "link": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
-      "desc": "One of the biggest stories in gaming this year was the Xbox \"reset,\" which included mass layoffs, ga...",
-      "img": "https://www.gamespot.com/wp-content/uploads/2026/12/dishonored.png?w=300"
     }
   ],
   "movies": [
+    {
+      "title": "I Understand Why Digger Divides Critics, But Here's Why You Need To Watch It",
+      "link": "https://www.cinemablend.com/movies/understand-why-digger-divides-critics-heres-you-need-to-watch-it-tom-cruise",
+      "desc": "It's a masterpiece, but I understand why some don't like it.",
+      "img": "https://cdn.mos.cms.futurecdn.net/5eooTEJbv5pbWwaKEa3TKB-1920-80.jpg"
+    },
     {
       "title": "One Of My All-Time Favorite Matt Damon Movies Is Streaming For Free Right Now",
       "link": "https://www.cinemablend.com/streaming-news/favorite-matt-damon-the-martian-streaming-free",
@@ -67,15 +73,21 @@
       "link": "https://www.cinemablend.com/television/baywatch-connection-titanic-tank",
       "desc": "(But it makes a lot of sense.)",
       "img": "https://cdn.mos.cms.futurecdn.net/BNBbK3pwupnDCCdErvsUhG-1920-80.jpg"
-    },
-    {
-      "title": "Matt Damon Isn’t Salty About No Oscar Nod For The Departed (But Does Have One Awards Season Regret)",
-      "link": "https://www.cinemablend.com/movies/matt-damon-isnt-salty-about-no-oscar-nod-for-the-departed-does-have-one-regret",
-      "desc": "He does put everything in perspective, though.",
-      "img": "https://cdn.mos.cms.futurecdn.net/soNuhDnLv2ZzFF5FtrwKUc-1920-80.jpg"
     }
   ],
   "tech": [
+    {
+      "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans — $420 aluminum version is superior once a fan is added",
+      "link": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added",
+      "desc": "The copper VC2300 DT-S PC case cools an Intel Core Ultra 7 265K CPU and Nvidia GeForce RTX 5060 GPU ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/fGAUFmh2c69KfXeYBqRJPM-1920-80.png"
+    },
+    {
+      "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline — 48 MHz CPU, 150KB RAM, and 3.74 million weights packed under 1MB",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
+      "desc": "CalcLM, a language model under 1MB, runs on a TI-84 Plus CE calculator and writes TI-BASIC programs ...",
+      "img": "https://cdn.mos.cms.futurecdn.net/zzDnCfCN7ArrCjerB4YQ4D-1920-80.jpg"
+    },
     {
       "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography",
       "link": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
@@ -99,21 +111,15 @@
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
       "desc": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Norther...",
       "img": "https://cdn.mos.cms.futurecdn.net/uspghMRRak5KCns9UMYngD-1920-80.jpg"
-    },
-    {
-      "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
-      "desc": "Samsung, imec, and ASML demonstrate curvilinear interconnects at 18 nm metal pitch with High-NA EUV,...",
-      "img": "https://cdn.mos.cms.futurecdn.net/pSy7xJedzqveFGvQJgoiTj-1920-80.jpg"
-    },
-    {
-      "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware",
-      "link": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu",
-      "desc": "A developer released open-source firmware that boots stock Windows NT 4.0 Workstation on a PlayStati...",
-      "img": "https://cdn.mos.cms.futurecdn.net/aQEJAyVdTaJvDAD6pQKVo3-1920-80.jpg"
     }
   ],
   "crypto": [
+    {
+      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Relay said no user funds were at risk and that it was working on a fix after identifying the source ...",
+      "img": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8F4E6JSY0RAKQDZFMTGARY/hi-hackers-keeping-stolen-crypto-what-is-the-long-term-solution-1.jpg"
+    },
     {
       "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
       "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -143,15 +149,21 @@
       "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exp...",
       "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6R6HFGR0ZQXJ31EX11P2NV5/hi-how-zachxbt-traced-a-31m-bitcoin-donation-to-a-flagged-wallet.jpg"
-    },
-    {
-      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-      "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhe...",
-      "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3HKT9R7TBFZATB2WWRT2AW/license-approved.jpg"
     }
   ],
   "various": [
+    {
+      "title": "Live Updates From CES 2027 in Las Vegas 🔴",
+      "link": "https://gizmodo.com/live-updates-ces-2027-2000841018",
+      "desc": "Follow along with Gizmodo as we check out all the latest gadget announcements from the year's bigges...",
+      "img": "https://gizmodo.com/app/uploads/2027/01/CES-LIVE-1280x853.jpg"
+    },
+    {
+      "title": "4chan Bans Huge Swath of NSFW Material",
+      "link": "https://gizmodo.com/4chan-bans-huge-swath-of-nsfw-material-2000859318",
+      "desc": "Hentai fans, take a victory lap.",
+      "img": "https://gizmodo.com/app/uploads/2026/12/4chan-rules-page-1280x611.jpg"
+    },
     {
       "title": "‘Ahsoka’ Season 2 Trailer Shows Off Lightsaber Action",
       "link": "https://gizmodo.com/ahsoka-season-2-trailer-shows-off-lightsaber-action-2000859299",
@@ -175,18 +187,6 @@
       "link": "https://gizmodo.com/bitcoin-takes-major-step-toward-securing-itself-against-quantum-ai-attacks-2000859286",
       "desc": "A revised plan indicates many Bitcoin developers aren’t ready to fully trust vague NSA warnings.",
       "img": "https://gizmodo.com/app/uploads/2026/05/Crypto-Wallet-Bitcoin-1280x853.jpg"
-    },
-    {
-      "title": "Deflating New Tesla Cybercab Details Emerge, Clarifying What ‘Owners’ Actually Own",
-      "link": "https://gizmodo.com/deflating-new-tesla-cybercab-details-emerge-clarifying-what-owners-actually-own-2000859284",
-      "desc": "They own a lot of hassles, that's for sure.",
-      "img": "https://gizmodo.com/app/uploads/2025/12/cybercab-1280x960.jpg"
-    },
-    {
-      "title": "Everything to Remember About ‘3 Body Problem’ Ahead of Season 2",
-      "link": "https://gizmodo.com/everything-to-remember-about-3-body-problem-ahead-of-season-2-2000857380",
-      "desc": "Season one of the Netflix series revealed aliens will invade Earth in 400 years unless humanity can ...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/3_Body_Problem_s2-2-1280x853.jpg"
     }
   ]
 }
