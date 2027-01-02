@@ -39,6 +39,30 @@
   ],
   "movies": [
     {
+      "title": "There's A Scene In Pendulum I'm Still Fixated On, And Norman Reedus Said Scotch Tape Was Involved",
+      "link": "https://www.cinemablend.com/movies/scene-pendulum-cant-stop-thinking-norman-reedus-scotch-tape-involved",
+      "desc": "I didn't expect tape to be part of this story...",
+      "img": "https://cdn.mos.cms.futurecdn.net/iB7dPYWQTRw96PKjHz4bPj-1920-80.jpg"
+    },
+    {
+      "title": "It Feels Like Stephen Colbert Is In The 'I'm Doing What I Want' Portion Of His Career",
+      "link": "https://www.cinemablend.com/television/it-feels-like-stephen-colbert-is-in-the-im-doing-what-i-want-portion-of-his-career",
+      "desc": "Maybe the Late Show ending is not so bad after all?",
+      "img": "https://cdn.mos.cms.futurecdn.net/rtyWEsamtAKWJCougzoSFh-1920-80.jpg"
+    },
+    {
+      "title": "I Took My Daughter Who Has Never Seen A Marvel Film To See Doomsday. Her Thoughts",
+      "link": "https://www.cinemablend.com/superheroes/marvel-cinematic-universe/took-daughter-never-seen-marvel-film--doomsday-her-thoughts",
+      "desc": "My daughter doesn't know her Doctor Doom from her Doctor Strange",
+      "img": "https://cdn.mos.cms.futurecdn.net/4ctyTyv9aDiT2Gmr2nA6ag-1920-80.png"
+    },
+    {
+      "title": "The Candid Confession Tom Cruise Made To Emily Blunt During Their Rough Edge Of Tomorrow Shoot",
+      "link": "https://www.cinemablend.com/movies/candid-confession-stunts-beach-tom-cruise-made-to-emily-blunt-rough-edge-of-tomorrow-shoot",
+      "desc": "The actress recalls the miserable month filming Edge of Tomorrow.",
+      "img": "https://cdn.mos.cms.futurecdn.net/8ceSwMLSU6f9EUnTuTCcYM-1920-80.jpg"
+    },
+    {
       "title": "With Bob Iger Stepping Away, I Wonder If Disney Will Take His Brutal Honesty About Marvel To Heart",
       "link": "https://www.cinemablend.com/movies/bob-iger-marvel-honesty-advice-mcu",
       "desc": "Let's talk about his take on the MCU.",
@@ -49,33 +73,15 @@
       "link": "https://www.cinemablend.com/movies/understand-why-digger-divides-critics-heres-you-need-to-watch-it-tom-cruise",
       "desc": "It's a masterpiece, but I understand why some don't like it.",
       "img": "https://cdn.mos.cms.futurecdn.net/5eooTEJbv5pbWwaKEa3TKB-1920-80.jpg"
-    },
-    {
-      "title": "One Of My All-Time Favorite Matt Damon Movies Is Streaming For Free Right Now",
-      "link": "https://www.cinemablend.com/streaming-news/favorite-matt-damon-the-martian-streaming-free",
-      "desc": "One of Matt Damon's best films and it's so rewatchable!",
-      "img": "https://cdn.mos.cms.futurecdn.net/eTeyRR7fSbFXGYEK8vry7o-1920-80.jpg"
-    },
-    {
-      "title": "Legally Blonde Had To Use CGI To Undo An Elle Woods Prank",
-      "link": "https://www.cinemablend.com/movies/legally-blonde-reese-witherspoon-cgi-elle-woods-prank",
-      "desc": "Due to a cut scene where Elle got some revenge.",
-      "img": "https://cdn.mos.cms.futurecdn.net/EMiRzLWghWoBaRQovJ6Ab7-1920-80.jpg"
-    },
-    {
-      "title": "Amanda Seyfried Revealed Gross Way She Pulled Off Her Viral Chapped Lips In You Can See Everything",
-      "link": "https://www.cinemablend.com/movies/amanda-seyfried-gross-viral-chapped-lips-you-can-see-everything",
-      "desc": "Who knew chapped lips could make such an impression?",
-      "img": "https://cdn.mos.cms.futurecdn.net/S663PBRaqV2wiHJ5eVgw96-1920-80.jpg"
-    },
-    {
-      "title": "I’ve Seen Doomsday, And It Continues A Time-Honored Thor & Spider-Man Tradition",
-      "link": "https://www.cinemablend.com/movies/avengers-doomsday-continues-time-honored-thor-spider-man-tradition-chris-hemsworth-tom-holland",
-      "desc": "Did you notice this?",
-      "img": "https://cdn.mos.cms.futurecdn.net/QccWX9NuS8HSaYApADbV73-1920-80.png"
     }
   ],
   "tech": [
+    {
+      "title": "Samsung's massive 49-inch Odyssey OLED G9 drops to an all-time low of $745 at Amazon",
+      "link": "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-massive-49-inch-odyssey-oled-g9-drops-to-an-all-time-low-of-usd745-at-amazon-save-usd554-on-this-qd-oled-ultrawide",
+      "desc": "With a 43% price drop, it's hard to say no to this enormous Samsung display.",
+      "img": "https://cdn.mos.cms.futurecdn.net/F8gayzzghBibksvkgULepY-1920-80.png"
+    },
     {
       "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192",
       "link": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
@@ -105,12 +111,6 @@
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
       "desc": "Anthropic's ongoing privacy firestorm opens up an important question that's embroiled in regulatory ...",
       "img": "https://cdn.mos.cms.futurecdn.net/ZXkBPmZUbuQHKXSw6sdp2k-1920-80.png"
-    },
-    {
-      "title": "Frore fanless AirJet Mini G3 doubles airflow with its revamped solid-state MEMS design",
-      "link": "https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab",
-      "desc": "Redesign of MEMS increases net heat dissipation of 3rd Generation AirJet Mini by 107% at the cost of...",
-      "img": "https://cdn.mos.cms.futurecdn.net/79scr7btg5nCvb4Sg2oSTa-1920-80.jpg"
     }
   ],
   "crypto": [
@@ -153,6 +153,18 @@
   ],
   "various": [
     {
+      "title": "US Says It’s Giving Nearly $475 Million of the Crypto It Seized From Iran to Terrorism Victims",
+      "link": "https://gizmodo.com/us-says-its-giving-nearly-475-million-of-the-crypto-it-seized-from-iran-to-terrorism-victims-2000859408",
+      "desc": "Stablecoin-issuer Tether has worked with Washington to freeze and redistribute the associated funds.",
+      "img": "https://gizmodo.com/app/uploads/2026/01/iran-btc-1280x854.jpg"
+    },
+    {
+      "title": "Anthropic Apologizes for Another Privacy Mishap While Everyone’s Celebrating the New Year",
+      "link": "https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371",
+      "desc": "Anthropic’s Chief Technology Officer and head of engineering admitted that the company communicated ...",
+      "img": "https://gizmodo.com/app/uploads/2026/12/Anthropic-1280x853.jpeg"
+    },
+    {
       "title": "Virginia Becomes the Latest State to Declare a State of Emergency Over Cyberattacks",
       "link": "https://gizmodo.com/virginia-becomes-the-latest-state-to-declare-a-state-of-emergency-over-cyberattacks-2000859372",
       "desc": "That's at least five states now. Where's the federal response?",
@@ -162,7 +174,7 @@
       "title": "The Films and Shows You Should Be Streaming in January 2027",
       "link": "https://gizmodo.com/the-films-and-shows-you-should-be-streaming-in-january-2027-2000857399",
       "desc": "We've picked out the best horror, sci-fi, and genre titles coming to Netflix, Hulu, Disney+, and mor...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Nerds-Watch-Jan-2027-1280x853.jpg"
+      "img": "https://gizmodo.com/app/uploads/2027/01/Nerds-Watch-Jan-2027-a-1280x853.jpg"
     },
     {
       "title": "Trump’s Ban on Chinese EVs Surely Is a Win for Detroit, Right?",
@@ -175,18 +187,6 @@
       "link": "https://gizmodo.com/77-new-sci-fi-fantasy-and-horror-books-releasing-in-january-2000856315",
       "desc": "Get 2027 started off right by digging into this towering pile of titles from Sarah J. Maas, Chuck Pa...",
       "img": "https://gizmodo.com/app/uploads/2026/12/Jan_books_top_art-1280x853.jpg"
-    },
-    {
-      "title": "Historian Finds Unknown Lawsuit Against Shakespeare, Filling a ‘Crucial Gap’ in His Life Story",
-      "link": "https://gizmodo.com/historian-finds-unknown-lawsuit-against-shakespeare-filling-a-crucial-gap-in-his-life-story-2000859022",
-      "desc": "Not even the greats could escape the common fate of an early-career writer.",
-      "img": "https://gizmodo.com/app/uploads/2026/12/William_Shakespeare_memorial_at_Southwark_Cathedral_detail-1280x853.jpg"
-    },
-    {
-      "title": "We Visited a Galaxy Far, Far, Away: The Set of ‘Ahsoka’ Season 2",
-      "link": "https://gizmodo.com/we-visited-a-galaxy-far-far-away-the-set-of-ahsoka-season-2-2000857296",
-      "desc": "io9 was among a small group of journalists who visited the 'Star Wars' set outside of London. Here's...",
-      "img": "https://gizmodo.com/app/uploads/2026/12/Ahsoka-S2-set-visit-1-1280x853.jpg"
     }
   ]
 }
